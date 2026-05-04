@@ -1,0 +1,40 @@
+{
+  "stage": "cognition",
+  "schema_version": 1,
+  "emergence_occurred": "boolean — did cognition (in the sense of representational, communicative, technologically-capable minds) actually emerge? If false, plateau likely.",
+  "time_to_emergence_myr": "number — Myr after stage-4 complex life stabilized before cognition emerged. -1 if no emergence.",
+  "cognitive_substrate": "string — what is thinking made of? Neural networks, distributed chemical signaling, electromagnetic community pulse, mineral-templated computation, hybrid system. Be specific to this world.",
+  "cognitive_lineage": "string — which stage-4 body plan(s) gave rise to cognition? Why them?",
+  "intelligence_distribution": "one of: solitary, small-group, large-group, networked-collective, hive-superorganism, distributed-non-bodied",
+  "communication_modes": ["array of strings — e.g. 'compositional vocal language', 'pheromone-cipher', 'electromagnetic field modulation', 'gestural sign system', 'chemical-trace writing'"],
+  "representational_capacity": {
+    "reference": "boolean — can their signals refer to absent things?",
+    "composition": "boolean — can signals combine into novel meanings?",
+    "self_model": "boolean — do they model themselves as agents?",
+    "other_model": "boolean — do they model other minds (theory of mind)?",
+    "abstract_categories": "boolean — do they reason in categories beyond concrete instances?"
+  },
+  "technology_classes": [
+    {
+      "name": "string — give a name, e.g. 'Knapping', 'Bone-weaving', 'Phosphor-gardening', 'Vent-tap'",
+      "description": "string — what is this technology and what does it do?",
+      "energy_basis": "string — what energy source does it depend on?",
+      "complexity_grade": "one of: pre-tool (use-only), simple-tool (modify), composite-tool (combine), agriculture-equivalent (cultivate energy), industry-equivalent (concentrate work), information-equivalent (store/transmit symbols), beyond"
+    }
+  ],
+  "social_structure": "string — describe the basic unit of cognition's social organization",
+  "settlement_pattern": "string — solitary, nomadic, semi-permanent, urban-equivalent, networked, none. Describe.",
+  "worldview": "string — one paragraph: how do they understand themselves, their world, the cosmos? What stories do they tell? What questions do they ask?",
+  "relationship_to_environment": "one of: extractive, symbiotic, custodial, intentional-engineering, locked-out (cannot reshape environment); plus a one-sentence rationale",
+  "civilizational_trajectory": "one paragraph — where is this civilization headed in the next ~10,000 of their generations? Stable? Expanding? Collapsing? Transforming?",
+  "existential_threats": ["array of strings — environmental, internal-conflict, technological, biological, etc."],
+  "external_detectability": {
+    "would_radiate": "boolean — would this civilization produce radio/electromagnetic emissions a hypothetical observer could detect from another star system?",
+    "would_modify_atmosphere": "boolean — biosignatures or technosignatures",
+    "modes": ["array of strings — what specific signals could be detected"]
+  },
+  "alien_collision_dynamics": "string — IMPORTANT: this civilization emerged with no reference to humanity or Earth analogues. If it met another alien civilization, what would the collision dynamics look like? Be honest about its strangeness.",
+  "unresolved_tensions": ["array of strings — what the agents disagreed on"],
+  "plateau": "boolean — if true, world halts at pre-cognitive complex life or at a partial cognitive plateau",
+  "plateau_reason": "string"
+}

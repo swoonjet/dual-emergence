@@ -1,0 +1,17 @@
+{
+  "seed": 256,
+  "worldId": "000074",
+  "star": {
+    "spectralType": "F",
+    "massSolar": 1.212,
+    "ageGyr": 12.18
+  },
+  "orbit": {
+    "semiMajorAxisAU": 2.448,
+    "eccentricity": 0.257
+  },
+  "body": {
+    "protoMassEarth": 1.679
+  },
+  "rngSeed": 738516646
+}

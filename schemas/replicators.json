@@ -1,0 +1,35 @@
+{
+  "stage": "replicators",
+  "schema_version": 1,
+  "emergence_occurred": "boolean — did self-replicating systems actually stabilize? If false, plateau is likely.",
+  "time_to_emergence_myr": "number — order-of-magnitude wall-clock time after stage-2 conditions came online before the first replicators appeared. -1 if no emergence.",
+  "replicator_classes": [
+    {
+      "name": "string — give it a specific identifier, e.g. 'Spire-9', 'Vent Coral', 'Dustlace'",
+      "chemistry_class": "one of: rna-like, peptide-like, hybrid-rna-peptide, mineral-template, lipid-compartmental, autocatalytic-network, alien (specify)",
+      "physical_description": "string — what does this replicator look/feel like? Where does it live? Make it specific.",
+      "characteristic_size": "string — e.g. '40-80 nt oligomer cloud', '50nm vesicle population', 'mm-scale mineral patch with autocatalytic film'",
+      "replication_mechanism": "string — how does it copy? Templating, mineral surface, vesicle fission, network closure?",
+      "fidelity_regime": "one of: cloud (near error threshold, quasispecies), intermediate, lineage (high-fidelity, durable inheritance)",
+      "energy_source": "string — what does it eat? UV photons, redox couples, hydrothermal H2, organic feedstock?",
+      "ecological_niche": "string — environment it dominates",
+      "abundance": "one of: rare, common, dominant",
+      "emerged_from": "string — what stage-2 chemistry seeded this? Be specific."
+    }
+  ],
+  "competitive_dynamics": "string — one paragraph: who outcompetes whom for what resources? Are there parasites? Cooperators? Hypercycles?",
+  "selection_pressures_active": ["array of strings — pressures actively shaping current replicators"],
+  "selection_pressures_emerging": ["array of strings — pressures these replicators are likely to face next, given environmental trends"],
+  "proto_metabolism": {
+    "energy_currency": "string — e.g. 'thioesters', 'phosphoanhydrides', 'redox gradient at vent walls', 'none yet'",
+    "carbon_source": "string — fixed or scavenged?",
+    "key_cycles": ["array — short descriptors of cycled species, e.g. 'CO2 -> formate -> acetate', 'sulfide -> sulfate'"]
+  },
+  "diversity_score_0_10": "number — population variance / phenotype space coverage",
+  "stability_score_0_10": "number — durability of lineages over geological time",
+  "evolvability_score_0_10": "number — capacity to explore new phenotypes without collapse",
+  "emergent_phenomena": ["array of strings — surprises: parasites, cooperation, spatial pattern, oscillations, autopoietic closure, etc."],
+  "unresolved_tensions": ["array of strings — what the agents disagreed on"],
+  "plateau": "boolean — if true, no replicators emerged or none can persist; world halts at chemistry/proto-life",
+  "plateau_reason": "string — required if plateau true, else empty"
+}

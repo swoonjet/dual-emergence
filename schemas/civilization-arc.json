@@ -1,0 +1,46 @@
+{
+  "stage": "civilization-arc",
+  "schema_version": 1,
+  "species_portrait": {
+    "common_name": "string — what does this civilization call itself? Plural noun.",
+    "anatomy_detailed": "string — 2-3 paragraphs describing body morphology in concrete detail: symmetry, segment count, appendage count and function, armour or skin, sensory organs (and their locations/modalities), digestive layout, locomotion at the world's gravity, size range across life stages, sex/reproduction system, lifespan in their generations.",
+    "senses": ["array of sensory modalities, each as a short string with what it perceives — e.g. 'chemoreception via paired anterior patches: ph, redox, dissolved-organic identity', 'low-frequency acoustic via plate-percussion, 5-200 Hz', 'magnetic field gradient via internal magnetite organ, used for vent-field navigation'"],
+    "lifecycle": "string — egg/seed/spore stages, juvenile, adult, late-life. Roles in each. How they teach across stages.",
+    "social_basic_unit": "string — solitary, pair, family, clade, manifold-team, etc.",
+    "communication_default": "string — what mode is used for ordinary daily speech, vs ceremonial vs technical"
+  },
+  "eras": [
+    {
+      "name": "string — short name, e.g. 'Apex-Predator', 'First-Plate', 'Manifold-Plumbing'",
+      "depth_kyr_ago": "number — kyr before the civilization's present",
+      "duration_kyr": "number — how long this era lasted",
+      "technology_grade": "one of: pre-tool, simple-tool, composite-tool, agriculture-equivalent, industry-equivalent, information-equivalent, beyond",
+      "energy_basis": "string — what energy source dominates",
+      "social_state": "string — settlement pattern, group size, division of labor, leadership model",
+      "key_innovations": ["array — what NEW capabilities appeared in this era"],
+      "key_artifacts": ["array — named artifacts/structures/practices that index this era"],
+      "daily_life_vignette": "string — one paragraph: a slice of ordinary life. What does a member do across a day? Who do they touch, eat, talk to, worship, fear?",
+      "conflict": "string — what tensions or struggles defined this era",
+      "mythology": "string — what stories did they tell themselves about origin, purpose, the world",
+      "art_form": "string — what was their characteristic medium for non-utilitarian making",
+      "transition_to_next": "string — what triggered the move to the next era"
+    }
+  ],
+  "modern_state": {
+    "population_estimate": "string — order-of-magnitude population today",
+    "settlement_pattern": "string — distribution across the planet",
+    "core_institutions": ["array — durable groupings that organise behaviour: archives, manifold-tending guilds, deep-tap collectives, etc."],
+    "current_concerns": ["array — what occupies the average member of this civilization right now"],
+    "knowledge_state": "string — what do they understand about themselves, their world, their cosmology? What is still mysterious to them?",
+    "internal_diversity": "string — are there cultures, factions, schisms? Or is the civilization unified?",
+    "external_awareness": "string — do they wonder about other minds elsewhere? What forms does that take?"
+  },
+  "trajectory": "string — one paragraph: where is this civilization going in the next 1-100 generations? Stable, expanding, transforming, fracturing, going dark?",
+  "an_individual": {
+    "name_or_archetype": "string — name a specific Carapix-equivalent, or sketch a typical archetype",
+    "story": "string — one paragraph from their life — what they care about, what they make, who they argue with, what they fear, what they hope. The reader should leave with this individual in their head."
+  },
+  "unresolved_tensions": ["array — what the agents disagreed on"],
+  "plateau": "boolean — if true, civilization has frozen at some pre-modern grade",
+  "plateau_reason": "string"
+}

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Dual-Emergence Worlds</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+         background: #0a0a0a; color: #e8e8e8; margin: 0;
+         padding: 5rem 2rem 6rem; line-height: 1.55; }
+  header { max-width: 1180px; margin: 0 auto 4rem; }
+  h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600;
+       font-size: 3rem; letter-spacing: -0.02em; margin: 0 0 0.4em; }
+  .subtitle { color: #888; max-width: 60ch; font-size: 0.95rem; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 3.5rem;
+          max-width: 1180px; margin: 0 auto; }
+  @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
+  .card { display: flex; flex-direction: column; }
+  .card .hero { display: block; aspect-ratio: 4 / 3; overflow: hidden;
+                border-radius: 2px; background: #111; }
+  .card .hero img { width: 100%; height: 100%; object-fit: cover; display: block;
+                    transition: transform 0.4s ease; }
+  .card:hover .hero img { transform: scale(1.02); }
+  .card .meta { padding: 1.25rem 0 0; }
+  .card h2 { font-family: 'Space Grotesk', system-ui, sans-serif;
+             font-size: 1.6rem; font-weight: 600; letter-spacing: -0.01em;
+             margin: 0 0 0.4em; }
+  .card .row { color: #888; font-size: 0.82rem; }
+  .card .row.star { color: #777; }
+  .card .row .dot { margin: 0 0.5em; }
+  .card .verdict { color: #c9a962; }
+  .card .headline { font-size: 1rem; margin: 0.7em 0 0.9em;
+                    color: #d6d6d6; max-width: 60ch; }
+  .card .links { margin-top: 0.9em; display: flex; gap: 1.5rem; }
+  .card .links a { color: #c9a962; text-decoration: none;
+                   font-size: 0.85rem; border-bottom: 1px solid transparent; }
+  .card .links a:hover { border-bottom-color: #c9a962; }
+  footer { max-width: 1180px; margin: 5rem auto 0; color: #666;
+           font-size: 0.78rem; border-top: 1px solid #1f1f1f; padding-top: 1.5rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Dual-Emergence Worlds</h1>
+  <p class="subtitle">A staged emergent world generator. Two opposed agents negotiate at each evolutionary stage; only a locked JSON artifact passes forward. Each world below is the result of a different seed, run through up to seven stages — formation, chemistry, replicators, complex life, cognition, civilization arc, deep future. Some plateau early. Some reach civilization. None reference humanity by design.</p>
+</header>
+<section class="grid">
+
+    <article class="card" id="00000h">
+      <a class="hero" href="./fieldguide/00000h.html"><img src="./renders/00000h/civilization-arc-02.png" alt="Karn hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Karn</h2>
+        <div class="row">
+          <span class="seed">seed 17 · 00000h</span>
+          <span class="dot">·</span>
+          <span class="verdict">Plateaued at cognition</span>
+        </div>
+        <p class="headline">Home of the the Threnkin.</p>
+        <div class="row star">G-class · 0.939 M☉ · 6.74 Gyr</div>
+        <div class="row star">1.078 AU · e=0.031</div>
+        <div class="links">
+          <a href="./fieldguide/00000h.html">field guide →</a>
+          <a href="./artifacts/00000h.html">artifact gallery →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" id="0004we">
+      <a class="hero" href="./fieldguide/0004we.html"><img src="./renders/0004we/civilization-arc-02.png" alt="Tharn hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Tharn</h2>
+        <div class="row">
+          <span class="seed">seed 6350 · 0004we</span>
+          <span class="dot">·</span>
+          <span class="verdict">Reached Deep Future</span>
+        </div>
+        <p class="headline">Home of the the Vel-Hask.</p>
+        <div class="row star">K-class · 0.651 M☉ · 3.26 Gyr</div>
+        <div class="row star">0.647 AU · e=0.025</div>
+        <div class="links">
+          <a href="./fieldguide/0004we.html">field guide →</a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="card" id="00003t">
+      <a class="hero" href="./fieldguide/00003t.html"><img src="./renders/00003t/civilization-arc-02.png" alt="Khovar hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Khovar</h2>
+        <div class="row">
+          <span class="seed">seed 137 · 00003t</span>
+          <span class="dot">·</span>
+          <span class="verdict">Civilization fully traced</span>
+        </div>
+        <p class="headline">Home of the Vesh-Threnvar.</p>
+        <div class="row star">G-class · 0.968 M☉ · 1.07 Gyr</div>
+        <div class="row star">1.051 AU · e=0.207</div>
+        <div class="links">
+          <a href="./fieldguide/00003t.html">field guide →</a>
+          <a href="./artifacts/00003t.html">artifact gallery →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" id="0001b1">
+      <a class="hero" href="./fieldguide/0001b1.html"><img src="./renders/0001b1/civilization-arc-02.png" alt="Khoros hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Khoros</h2>
+        <div class="row">
+          <span class="seed">seed 1693 · 0001b1</span>
+          <span class="dot">·</span>
+          <span class="verdict">Civilization fully traced</span>
+        </div>
+        <p class="headline">Home of the the Lodebound.</p>
+        <div class="row star">G-class · 0.902 M☉ · 0.33 Gyr</div>
+        <div class="row star">1.512 AU · e=0.023</div>
+        <div class="links">
+          <a href="./fieldguide/0001b1.html">field guide →</a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="card" id="0001j4">
+      <a class="hero" href="./fieldguide/0001j4.html"><img src="./renders/0001j4/complex-life-02.png" alt="Iskel hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Iskel</h2>
+        <div class="row">
+          <span class="seed">seed 1984 · 0001j4</span>
+          <span class="dot">·</span>
+          <span class="verdict">Reached complex life</span>
+        </div>
+        <p class="headline">10 body plans across 5 trophic layers.</p>
+        <div class="row star">M-class · 0.552 M☉ · 3.38 Gyr</div>
+        <div class="row star">0.931 AU · e=0.215</div>
+        <div class="links">
+          <a href="./fieldguide/0001j4.html">field guide →</a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="card" id="000074">
+      <a class="hero" href="./fieldguide/000074.html"><img src="./renders/000074/replicators-02.png" alt="Kyrn hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Kyrn</h2>
+        <div class="row">
+          <span class="seed">seed 256 · 000074</span>
+          <span class="dot">·</span>
+          <span class="verdict">Plateaued at chemistry</span>
+        </div>
+        <p class="headline">Kyrn halts at chemistry. Drift opened by arguing that work-function-biased silicate-ice interfacial sliver chemistry, GCR thermal-spike kinetics, and AGB-delivered HAC/PAH feedstock under a C-rich pro</p>
+        <div class="row star">F-class · 1.212 M☉ · 12.18 Gyr</div>
+        <div class="row star">2.448 AU · e=0.257</div>
+        <div class="links">
+          <a href="./fieldguide/000074.html">field guide →</a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="card" id="000016">
+      <a class="hero" href="./fieldguide/000016.html"><img src="./renders/000016/chemistry-02.png" alt="Korv hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Korv</h2>
+        <div class="row">
+          <span class="seed">seed 42 · 000016</span>
+          <span class="dot">·</span>
+          <span class="verdict">Plateaued at chemistry</span>
+        </div>
+        <p class="headline">Two chemically alive reservoirs accumulated genuine prebiotic inventory over 9 Gyr — a circumpolar obliquity-belt deposit of nitrogen-rich macromolecules at 1-10 kg/m^2 from atmospheric photochemistry</p>
+        <div class="row star">G-class · 0.99 M☉ · 10.69 Gyr</div>
+        <div class="row star">3.448 AU · e=0.061</div>
+        <div class="links">
+          <a href="./fieldguide/000016.html">field guide →</a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="card" id="0000ff">
+      <a class="hero" href="./fieldguide/0000ff.html"><img src="./renders/0000ff/chemistry-02.png" alt="Karrek hero render" loading="lazy" /></a>
+      <div class="meta">
+        <h2>Karrek</h2>
+        <div class="row">
+          <span class="seed">seed 555 · 0000ff</span>
+          <span class="dot">·</span>
+          <span class="verdict">Reached chemistry</span>
+        </div>
+        <p class="headline">rocky-silicate world.</p>
+        <div class="row star">K-class · 0.637 M☉ · 6.05 Gyr</div>
+        <div class="row star">0.332 AU · e=0.154</div>
+        <div class="links">
+          <a href="./fieldguide/0000ff.html">field guide →</a>
+          
+        </div>
+      </div>
+    </article>
+</section>
+<footer>8 worlds · generated 2026-04-27</footer>
+</body>
+</html>

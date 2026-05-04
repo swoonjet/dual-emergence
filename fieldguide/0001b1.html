@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Khoros — dual-emergence</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+         background: #0a0a0a; color: #e8e8e8; max-width: 920px; margin: 4rem auto;
+         padding: 0 2rem; line-height: 1.55; }
+  h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600;
+       font-size: 3rem; letter-spacing: -0.02em; margin: 0 0 0.25em; }
+  h2 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 1.4rem;
+       margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; }
+  .seed { color: #888; font-size: 0.85rem; margin-bottom: 3rem; }
+  .renders { display: grid; grid-template-columns: 1fr; gap: 0.5rem;
+             margin: 1rem 0 1.5rem; }
+  .renders img { width: 100%; height: auto; display: block; border-radius: 2px; }
+  .narrative { font-size: 1.05rem; max-width: 64ch; }
+  details { margin-top: 1.5rem; }
+  summary { cursor: pointer; color: #888; font-size: 0.85rem; }
+  pre { background: #141414; padding: 1rem; border-radius: 2px; overflow-x: auto;
+        font-size: 0.78rem; color: #c8c8c8; }
+</style>
+</head>
+<body>
+<h1>Khoros</h1>
+<div class="seed">seed 1693 · world 0001b1 · G-class star (0.902 M☉, 0.33 Gyr) · orbit 1.512 AU</div>
+
+      <section class="stage">
+        <h2>Formation</h2>
+        <div class="renders"><img src="../renders/0001b1/formation-01.png" alt="Formation render" loading="lazy" />
+<img src="../renders/0001b1/formation-02.png" alt="Formation render" loading="lazy" />
+<img src="../renders/0001b1/formation-03.png" alt="Formation render" loading="lazy" /></div>
+        <p class="narrative">The two scientists observed Khoros, a 1.82-Earth-mass rocky-silicate world circling a young 0.902-solar-mass G-dwarf at 1.512 AU, 330 million years into its life. They agreed on its bones: a 1.18-Earth-radius body at 1.32 g and a bulk density of 6.28 g/cm3, a robust 1.4x-Earth liquid-iron dynamo running on ordinary young-core thermodynamics, episodic tectonics still carrying magma-ocean remnants, a 10-bar carbon-dioxide-dominant secondary atmosphere holding the surface at 271 K, a thin global hydrosphere with shallow brackish oceans and seasonally migrating ice driven by a 36-degree axial tilt and a 14-hour day. They disagreed, throughout, about the meaning of a late hit-and-run impactor at roughly 110 million years, a sub-Mars-class body of about 0.09 Earth-mass that stripped two to three percent of the mantle, reset the spin, and blew off a fifth of the contemporary atmosphere. Verge began as a gradualist, reading the low orbital eccentricity as evidence against any late catastrophe, and ceded ground steadily as Cinder produced the dynamical-friction physics that damps eccentricity within 200 Myr of even a Theia-class event, the heavy-tailed Lévy-walk reading of the impactor mass spectrum, and the XUV-plus-blowoff arithmetic for the atmosphere. Cinder retreated in equal measure: from a Mars-class thunderclap to a sub-Mars-class hit-and-run, from a Mercury-style iron enrichment to a slight density elevation, from 52 degrees of axial tilt to 36, from 4.5 bar to 8 bar to a final 10. By the third round every number was signed twice. The unsigned line was the prose: Verge wanted gradual accretion named first because it governs more of the schema&#39;s fields; Cinder wanted the late event named first because it carries the variance that makes Khoros itself rather than any sibling world from the same seed. Both readings are true. The referee logged the disagreement intact.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;formation&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;fields&quot;: {
+    &quot;world_name&quot;: &quot;Khoros&quot;,
+    &quot;body&quot;: {
+      &quot;mass_earth&quot;: 1.82,
+      &quot;radius_earth&quot;: 1.18,
+      &quot;surface_gravity_g&quot;: 1.32,
+      &quot;bulk_density_g_cm3&quot;: 6.28,
+      &quot;composition_class&quot;: &quot;rocky-silicate&quot;
+    },
+    &quot;thermal&quot;: {
+      &quot;equilibrium_temp_k&quot;: 189,
+      &quot;estimated_surface_temp_k&quot;: 271,
+      &quot;albedo_bond&quot;: 0.27
+    },
+    &quot;rotation&quot;: {
+      &quot;period_hours&quot;: 14,
+      &quot;axial_tilt_deg&quot;: 36,
+      &quot;tidally_locked&quot;: false
+    },
+    &quot;magnetic_field&quot;: {
+      &quot;present&quot;: true,
+      &quot;strength_relative_earth&quot;: 1.4,
+      &quot;mechanism&quot;: &quot;liquid iron dynamo driven by ordinary young-core thermodynamics&quot;
+    },
+    &quot;tectonics&quot;: {
+      &quot;regime&quot;: &quot;episodic&quot;,
+      &quot;notes&quot;: &quot;Magma-ocean remnants and heat-pipe volcanism at 0.33 Gyr; transitioning toward a long-term regime over the next 1-2 Gyr per Moore and Webb 2013 heat-pipe physics. Mantle thermodynamics dominate regardless of how the initial condition was set; both agents agreed.&quot;
+    },
+    &quot;hydrosphere&quot;: {
+      &quot;water_mass_fraction&quot;: 0.0013,
+      &quot;form&quot;: &quot;liquid-ocean&quot;
+    },
+    &quot;atmosphere&quot;: {
+      &quot;present&quot;: true,
+      &quot;surface_pressure_bar&quot;: 10,
+      &quot;primary_composition&quot;: [
+        {
+          &quot;species&quot;: &quot;CO2&quot;,
+          &quot;fraction&quot;: 0.79
+        },
+        {
+          &quot;species&quot;: &quot;N2&quot;,
+          &quot;fraction&quot;: 0.16
+        },
+        {
+          &quot;species&quot;: &quot;H2O&quot;,
+          &quot;fraction&quot;: 0.04
+        },
+        {
+          &quot;species&quot;: &quot;SO2&quot;,
+          &quot;fraction&quot;: 0.01
+        }
+      ]
+    },
+    &quot;formation_history&quot;: {
+      &quot;dominant_process&quot;: &quot;gradual oligarchic accretion at 1.5 AU set the bulk body, dynamo, tectonic regime, and volatile budget; a late sub-Mars-class hit-and-run impact at approximately 110 Myr set the spin, obliquity, atmospheric mass, and a small density anomaly&quot;,
+      &quot;key_events&quot;: [
+        &quot;oligarchic growth within a damped feeding zone at 1.512 AU through the disk lifetime, delivering ~95% of final mass under solar-composition condensation chemistry inboard of a 2.2 AU snow line&quot;,
+        &quot;core-mantle differentiation completed and onset of the liquid-iron dynamo within the first ~50 Myr, driving the present 1.4x-Earth surface field from ordinary young-core thermodynamics&quot;,
+        &quot;late sub-Mars-class hit-and-run impact at ~110 Myr: ~0.09 Earth-mass impactor at v_imp/v_esc ~1.4 in oblique geometry, crossing the magma-ocean threshold globally and the mantle-stripping threshold locally; ~2-3% mantle stripping, ~15-25% atmospheric blowoff, spin and obliquity reset to the present 14.0 hr / 36 deg state&quot;,
+        &quot;post-impact recovery through ~230 Myr of partial atmospheric re-outgassing against XUV-driven hydrodynamic escape from the young G-dwarf at 5-8x modern solar XUV, settling to a 10-bar CO2-dominant secondary envelope&quot;,
+        &quot;smooth power-law late-veneer of icy planetesimals from beyond the snow line delivering ~10^-3 Earth-mass of volatiles, supplementing impactor-borne water to the present ~1.3e-3 water mass fraction&quot;
+      ]
+    },
+    &quot;unresolved_tensions&quot;: [
+      &quot;dominant_process framing remains contested even though every number is agreed: by variable count, gradual oligarchic accretion governs 6 of the schema&#39;s fields (mass, composition class, dynamo mechanism, tectonic regime, hydrosphere budget, feeding-zone delivery) while only 4 are heavy-tail-dominated (spin, obliquity, atmospheric mass, density anomaly); by information content / KL divergence from the seed-only prior the late hit-and-run dominates because it carries the variance that distinguishes Khoros from any sibling world built from the same seed&quot;,
+      &quot;power-law tail vs discrete-catastrophe semantics: Verge frames the 0.09 Earth-mass impactor as the highest draw from a heavy-tailed late stochastic ensemble; Cinder frames it as a discrete catastrophe; numerically identical at this stage but the framing changes whether stage 2 inherits a trauma signature (post-impact mantle heterogeneity, asymmetric crustal thickness, severe seasonal forcing from 36 deg obliquity, partial re-outgassing transient still completing) or treats the body as already in steady state&quot;,
+      &quot;pre-event spin baseline: Cinder&#39;s ~30 hr smooth-flux estimate vs Verge&#39;s ~18 hr accretion-derived estimate is unresolved; the consensus 14.0 hr post-event period is robust because L is dominated by the late impactor, but the underlying disk-physics question on accretion-era spin is open&quot;,
+      &quot;the impactor mass-ratio cut between &#39;smooth tail&#39; and &#39;discrete late event&#39; was implicitly drawn between ~0.01 Earth-mass (smooth) and ~0.09 Earth-mass (discrete) but was not formalized&quot;
+    ],
+    &quot;plateau&quot;: false,
+    &quot;plateau_reason&quot;: &quot;&quot;
+  }
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Chemistry</h2>
+        <div class="renders"><img src="../renders/0001b1/chemistry-01.png" alt="Chemistry render" loading="lazy" />
+<img src="../renders/0001b1/chemistry-02.png" alt="Chemistry render" loading="lazy" />
+<img src="../renders/0001b1/chemistry-03.png" alt="Chemistry render" loading="lazy" /></div>
+        <p class="narrative">The two scientists arrived at Khoros from opposite directions and found themselves, by round three, standing on the same five pieces of prebiotic real estate. Lithos read the planet through its rocks - a heat-pipe-resurfaced, dynamo-shielded, fresh-mineral world where serpentinization at low water-to-rock ratio pumps 10^11-10^12 molecules per square centimetre per second of H2 into the system and where catalyst-loaded volcanic ash seeds the stratospheric haze. Solvent read it through its fluids - a 7.9 bar CO2 plus 0.1 bar SO2 atmosphere over a small acidic ocean, dense liquid films coating every aerosol, formamide cosolvent accumulating in polar evaporites, and a Fe2+ photocycle running CO2 reduction in the surface ocean with no mineral catalyst required. They argued hard about who got credit for what - whether the mineral seed or the wet sulfuric shell did the bond-making in the haze, whether the medium was downstream of the rocks or in the middle of the causal chain, whether atmospheric H2 escape outran the serpentinization source - and the productive concessions came when Lithos did the Hunten-limit arithmetic and Solvent did the C:N ratio diagnostic. They converged on f(H2) about 1e-3, on Cinder&#39;s slow ~30 hour pre-impact spin baseline, on a co-controlled steady state where rocks supply reductants and the medium spends them, and on a hemispheric asymmetry inherited from the 110 Myr hit-and-run that pumps disequilibrium into both the volcanic and the evaporite hemispheres on different schedules. Five concurrent prebiotic environments, each with its own catalyst and solvent regime, connected by atmospheric and hydrologic transport. Active chemistry 8 of 10. Prebiotic potential 7.5 of 10. The bulk ocean is hostile - acidic enough to hydrolyse nascent oligomers - but the buffered, excluded, and segregated zones where the chemistry actually survives are everywhere on this planet, and they connect.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;chemistry&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;active_chemistry_score&quot;: 8,
+  &quot;dominant_environments&quot;: [
+    {
+      &quot;name&quot;: &quot;mineral-seeded sulfuric-acid haze layer (z 50-90 km)&quot;,
+      &quot;phase&quot;: &quot;gas&quot;,
+      &quot;temperature_k&quot;: 210,
+      &quot;pressure_bar&quot;: 0.05,
+      &quot;key_reactions&quot;: [
+        &quot;CO2 + hv -&gt; CO + O at lambda &lt; 200 nm&quot;,
+        &quot;SO2 + hv -&gt; SO + O; O + SO2 + M -&gt; SO3; SO3 + H2O -&gt; H2SO4 condensing on FeS/Fe3O4/silicate nuclei&quot;,
+        &quot;N2 + hv -&gt; N + N at z &gt; 80 km&quot;,
+        &quot;N + CO -&gt; NCO; HCN formation via CH4/CO + N radicals&quot;,
+        &quot;HCN + HCN + HCN + HCN -&gt; diaminomaleonitrile (DAMN) in liquid H2SO4/H2O shell on mineral seed&quot;,
+        &quot;HCN + H2O -&gt; HCONH2 (formamide) in droplet phase&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;acidic regional surface seas (Fe-photocycle ocean)&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 271,
+      &quot;pressure_bar&quot;: 10,
+      &quot;key_reactions&quot;: [
+        &quot;CO2(aq) at 0.5 mol/L; pH 3.5-4 from carbonic + sulfurous acid&quot;,
+        &quot;Fe2+ + hv + CO2 -&gt; Fe3+ + HCOO- at quantum yield 1e-4 to 1e-3 under penetrating XUV&quot;,
+        &quot;Fe3+ + organics/H2 -&gt; Fe2+ recycle; ferrihydrite/lepidocrocite precipitation&quot;,
+        &quot;CO2 + H2S -&gt; OCS + H2O; aqueous OCS + amino acid -&gt; peptide bond (Leman/Orgel/Ghadiri)&quot;,
+        &quot;olivine + 2H+ -&gt; Mg2+/Fe2+ + silicic acid (acid-controlled dissolution at k ~ 1e-9.5 mol/m2/s)&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;serpentinizing seafloor pore networks (alkaline vent walls)&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 425,
+      &quot;pressure_bar&quot;: 250,
+      &quot;key_reactions&quot;: [
+        &quot;(Mg,Fe)2SiO4 + H2O -&gt; Mg3Si2O5(OH)4 + Mg(OH)2 + Fe3O4 + H2 (delta-G ~ -40 kJ/mol Fe at 200-350 C)&quot;,
+        &quot;CO2 + 4H2 -&gt; CH4 + 2H2O on awaruite (Ni3Fe) and magnetite (Fischer-Tropsch-type)&quot;,
+        &quot;intermediate formate, acetate, short-chain hydrocarbons accumulate in confined pores&quot;,
+        &quot;FeS + H2S -&gt; FeS2 + H2 with E ~ -0.6 V at neutral pH driving CO2 -&gt; formate&quot;,
+        &quot;brucite Mg(OH)2 buffers local pH to 9-11 against acidic bulk ocean&quot;
+      ],
+      &quot;redox_state&quot;: &quot;reducing&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;polar eutectic evaporite basins (seasonal freeze-thaw under 36 deg obliquity)&quot;,
+      &quot;phase&quot;: &quot;ice&quot;,
+      &quot;temperature_k&quot;: 240,
+      &quot;pressure_bar&quot;: 10,
+      &quot;key_reactions&quot;: [
+        &quot;ice exclusion concentrates NaCl/MgSO4/FeCl2/CaCl2 brines 10-100x in residual films&quot;,
+        &quot;formamide (HCONH2) accumulates in residual liquid; hydrolysis half-life ~20 yr at 271 K balanced by photochemical resupply&quot;,
+        &quot;freeze-concentration drives nucleotide oligomerization to 20-mer scale (Monnard/Trinks regime)&quot;,
+        &quot;formamide + proton/UV irradiation -&gt; adenine, guanine, cytosine, glycine, glycolaldehyde (Saladino purine inventory)&quot;,
+        &quot;borate-stabilized ribose at evaporite margins (Benner)&quot;
+      ],
+      &quot;redox_state&quot;: &quot;neutral&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;equatorial wet-dry lake margins (diurnal hydration cycling)&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 290,
+      &quot;pressure_bar&quot;: 10,
+      &quot;key_reactions&quot;: [
+        &quot;14-hour diurnal humidity swings drive hourly wet-dry cycles at lake fringes&quot;,
+        &quot;staged cyanosulfidic synthesis: HCN + HS- + UV -&gt; ribonucleotide precursors (Sutherland)&quot;,
+        &quot;HCN tetramerization on Fe3+-doped silica weathered ash with rate enhancement 1e2-1e3 over bulk aqueous&quot;,
+        &quot;evaporative concentration of formate, formaldehyde, glycolaldehyde from atmospheric rainout&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;volcanic ash-fall mineral surface (heat-pipe deposition zones)&quot;,
+      &quot;phase&quot;: &quot;mineral-surface&quot;,
+      &quot;temperature_k&quot;: 320,
+      &quot;pressure_bar&quot;: 10,
+      &quot;key_reactions&quot;: [
+        &quot;fresh basaltic glass + quenched ash present 1-10 m2/g specific surface area&quot;,
+        &quot;olivine carbonation (~1e-9 mol/m2/s) sinks atmospheric CO2 against outgassing source&quot;,
+        &quot;FeS / pyrrhotite / awaruite / magnetite catalyze surface CO2 + H2 -&gt; formate/CH4&quot;,
+        &quot;Ti-bearing and Fe-bearing oxides catalyze formamide condensation&quot;
+      ],
+      &quot;redox_state&quot;: &quot;reducing&quot;,
+      &quot;active&quot;: true
+    }
+  ],
+  &quot;key_species_inventory&quot;: {
+    &quot;inorganic&quot;: [
+      &quot;CO2&quot;,
+      &quot;N2&quot;,
+      &quot;H2O&quot;,
+      &quot;SO2&quot;,
+      &quot;H2SO4&quot;,
+      &quot;H2&quot;,
+      &quot;H2S&quot;,
+      &quot;CO&quot;,
+      &quot;OCS&quot;,
+      &quot;olivine (Fo80-90)&quot;,
+      &quot;orthopyroxene&quot;,
+      &quot;basaltic glass&quot;,
+      &quot;FeS (pyrrhotite/troilite)&quot;,
+      &quot;FeS2 (pyrite)&quot;,
+      &quot;Fe3O4 (magnetite)&quot;,
+      &quot;Ni3Fe (awaruite)&quot;,
+      &quot;Mg(OH)2 (brucite)&quot;,
+      &quot;ferrihydrite&quot;,
+      &quot;lepidocrocite&quot;,
+      &quot;Fe2+(aq)&quot;,
+      &quot;Fe3+(aq)&quot;,
+      &quot;HSO3-&quot;,
+      &quot;SO3 2-&quot;,
+      &quot;HCO3-&quot;,
+      &quot;S8 aerosol&quot;,
+      &quot;borate&quot;
+    ],
+    &quot;organic_simple&quot;: [
+      &quot;HCN&quot;,
+      &quot;HCONH2 (formamide)&quot;,
+      &quot;HCOOH (formate)&quot;,
+      &quot;HCHO (formaldehyde)&quot;,
+      &quot;CH4&quot;,
+      &quot;CH3COOH (acetate)&quot;,
+      &quot;HNCO&quot;,
+      &quot;NH3&quot;,
+      &quot;glycolaldehyde&quot;,
+      &quot;glycine&quot;,
+      &quot;diaminomaleonitrile (DAMN)&quot;,
+      &quot;acetonitrile&quot;
+    ],
+    &quot;organic_complex&quot;: [
+      &quot;HCN polymers&quot;,
+      &quot;tholin-like macromolecules in stratospheric haze&quot;,
+      &quot;formamide-derived purines (adenine, guanine)&quot;,
+      &quot;formamide-derived pyrimidines (cytosine, uracil)&quot;,
+      &quot;formaldehyde oligomers&quot;,
+      &quot;short OCS-ligated peptides (di- to penta-mer)&quot;,
+      &quot;borate-stabilized ribose at evaporite margins&quot;
+    ]
+  },
+  &quot;energy_sources&quot;: [
+    {
+      &quot;name&quot;: &quot;stellar XUV&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.03,
+      &quot;notes&quot;: &quot;5-8x modern solar XUV from 0.33 Gyr G-dwarf at 1.512 AU; magnetopause (1.4x Earth dynamo) deflects most charged-particle flux but penetrating photons drive upper-atmosphere photolysis (CO2, N2, SO2, H2O) and photoreduction of dissolved Fe2+ in acidic surface ocean down to z ~30-50 m photic depth. Drives haze formation, HCN synthesis, and a parallel fluid-phase carbon-fixation channel.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;stellar UV&quot;,
+      &quot;magnitude_w_per_m2&quot;: 12,
+      &quot;notes&quot;: &quot;Visible-NUV insolation at TOA ~600 W/m2 peak; surface flux modulated by 36 deg obliquity drives 230-305 K seasonal swings at 60 deg latitude that power the freeze-thaw cycling in polar evaporites and diurnal wet-dry cycling at equatorial lake margins.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;hydrothermal&quot;,
+      &quot;magnitude_w_per_m2&quot;: 1,
+      &quot;notes&quot;: &quot;0.5-2 W/m2 averaged across wetted seafloor (5-20x modern Earth) on a 1.82 M_E body still riding magma-ocean remnants. Concentrated at heat-pipe vent fields; individual vent generations seal in &lt;10 kyr via palagonite/zeolite cementation, so geometry is many short pulses rather than long-lived cells. Gyr-integrated H2 source order ~1e22 mol; instantaneous flux 1e11-1e12 molecules/cm2/s globally.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;radiogenic&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.12,
+      &quot;notes&quot;: &quot;Young 1.82 M_E body at 0.33 Gyr; U/Th/K decay heat ~3-4x present-Earth specific value, but the planet&#39;s surface heat flow is dominated by primordial and impact heat at this stage. Sets the long-timescale floor for mantle convection and dynamo maintenance under the hit-and-run perturbation.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;impact-driven&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0,
+      &quot;notes&quot;: &quot;The 110 Myr hit-and-run has dissipated thermally but its structural legacy persists: ~2-3% asymmetric mantle stripping and an unrelaxed crustal thickness anomaly produce hemispheric heat-pipe throughput differences of factor 3-5 and an ongoing post-impact re-outgassing transient. Treat as a perpetual disequilibrium injector rather than a primary energy term.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;chemical disequilibrium&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.4,
+      &quot;notes&quot;: &quot;Four-tier redox stack across 50 km vertical extent: reducing mantle (FMQ-2 to FMQ) -&gt; H2-bearing serpentinized vent fluid -&gt; Fe2+/Fe3+ surface ocean -&gt; CO2/SO2 atmosphere -&gt; photochemically processed upper atmosphere. Atmospheric f(H2) ~ 1e-3 (factor of three either way) given Hunten-limited escape against rock-derived H2 source. This is the largest sustained disequilibrium term and is what couples every other zone.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;tidal&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.001,
+      &quot;notes&quot;: &quot;e=0.023, a=1.512 AU, M_star=0.902 M_sun. Negligible. Background only. Both agents agreed.&quot;
+    }
+  ],
+  &quot;cycling&quot;: {
+    &quot;present&quot;: true,
+    &quot;type&quot;: &quot;multi-band cycling: diurnal (14 hr) hydration swings at equatorial lake margins; annual (1.85 yr) freeze-thaw + eutectic separation in 36 deg obliquity polar evaporite basins; Myr-scale heat-pipe resurfacing pulses gardening volcanic ash beds; Gyr-scale post-impact re-outgassing transient still completing&quot;,
+    &quot;period_typical&quot;: &quot;14 hr diurnal + 1.85 yr seasonal + 1e4-1e5 yr vent-generation pulses + 1e9 yr re-outgassing&quot;
+  },
+  &quot;atmospheric_evolution&quot;: &quot;The present 10-bar CO2-N2-H2O-SO2 envelope is a secondary recovery atmosphere. Pre-impact outgassing built a thicker primary; the 110 Myr sub-Mars-class hit-and-run blew off 15-25% of the atmospheric mass; the 230 Myr post-impact recovery re-outgassed against 5-8x modern XUV from the young G-dwarf. Pre-impact spin sat in the Cinder ~30 hr regime, so the dynamo was weaker during the integrated escape window and N escaped preferentially - the present C:N ratio of ~5 against a solar-source ratio of 1-2 is the diagnostic. SO2 photolysis at the magnetopause produces SO3 that condenses with H2O onto FeS/Fe3O4/silicate nuclei from heat-pipe ash columns, building a mineral-templated H2SO4/H2O/HCN/HCHO haze layer at z 50-90 km. HCN tetramerization to DAMN, formamide formation, and tholin-like macromolecules occur in the liquid film around each seed; 30-80% of the HCN-tetramer-and-up flux is enhanced by mineral seed loading versus a hypothetical seedless control, with the mineral effect concentrated in the first ~10 nm of mantle growth and the bulk shell chemistry essentially liquid-phase. The atmosphere is at quasi-steady state between heat-pipe outgassing (CO2, SO2, H2O, H2S, H2 source) and three sinks: olivine carbonation on fresh ash (acid-controlled, kinetics set by medium pH), Hunten-limited hydrodynamic H escape that drops f(H2) from a serpentinization-source-only ceiling of ~1e-2 to a steady ~1e-3, and aerosol rainout that delivers organics and sulfate to the surface continuously.&quot;,
+  &quot;subsurface_chemistry&quot;: &quot;50-70% of the planet&#39;s total H inventory remains locked in a young hot mantle (ringwoodite at 1-3 wt% H2O, olivine and pyroxene at 100-500 ppm), leaving the surface hydrosphere thin enough to read as regional seas plus polar lakes rather than a Pacific-style global ocean. Heat-pipe volcanism at 0.33 Gyr drives serpentinization in shallow seafloor pore networks at low water/rock ratio (0.1-1), producing 1e11-1e12 molecules/cm2/s of H2 globally and reducing CO2 to formate, methane, and short hydrocarbons on awaruite (Ni3Fe) and magnetite catalyst surfaces. Brucite Mg(OH)2 buffers vent-fluid pH to 9-11 against the acidic bulk ocean (pH 3.5-4 from 7.9 bar CO2 + 0.1 bar SO2), creating sharp local pH gradients that protect nascent oligomers from acid hydrolysis. Vent generations are short (palagonite and zeolite cementation drop permeability 3-4 orders of magnitude in &lt;1e4 yr), but the heat-pipe regime continually resurfaces and reopens new fields, so total Gyr-integrated fluid throughput is order 1e22 mol H2 source. Asymmetric crustal thickness from the 110 Myr hit-and-run maintains a hemisphere-scale dichotomy in vent throughput (factor 3-5) and dissolved Fe2+ activity (1e-4 vs 1e-3 M).&quot;,
+  &quot;prebiotic_potential&quot;: {
+    &quot;score_0_10&quot;: 7.5,
+    &quot;rationale&quot;: &quot;Khoros runs at least five distinct prebiotic-chemistry environments concurrently and they connect through atmospheric and hydrologic transport: (1) mineral-seeded H2SO4 stratospheric haze that produces HCN polymers, formamide, and tholin-like macromolecules via gas-phase + liquid-film chemistry on Fe/S/Si seeds; (2) acidic Fe-photocycle surface ocean with parallel CO2 -&gt; formate fixation under penetrating XUV at ~1e15-1e16 mol/yr global flux; (3) alkaline brucite-buffered serpentinizing vent pores with awaruite-catalyzed CO2 -&gt; CH4/formate/acetate and FeS/FeS2 redox couples; (4) polar eutectic evaporite basins with formamide enrichment and freeze-concentration nucleotide oligomerization to 20-mer; (5) equatorial wet-dry lake margins with staged cyanosulfidic synthesis and borate-stabilized ribose. The reductant economy is mineral-sourced (serpentinization H2 at 1e11-1e12 molecules/cm2/s) and medium-spent (Fe-photocycle, OCS ligation, Sutherland aqueous chemistry); the oxidant economy is photochemically driven through the haze. Two or more energy sources (XUV + hydrothermal + chemical disequilibrium) couple at every chemistry-rich zone. Aqueous OCS-mediated peptide ligation runs without a mineral catalyst; HCN -&gt; adenine accelerates with one. The convergence of geochemist-leaning and solvent-leaning analyses on the same five sites is itself the strongest signal that the substrate is loaded.&quot;,
+    &quot;limiting_factor&quot;: &quot;Bulk-ocean acidity (pH 3.5-4) hydrolyzes nascent oligomers everywhere outside segregated buffered or excluded zones - serpentinizing pore networks (locally pH 9-11 brucite-buffered), polar eutectic brines (water excluded into ice, residual films at high solute and formamide activity), evaporite basins (low water activity), and aerosol liquid films (kinetically isolated from bulk ocean). The chemistry survives only where the medium is locally tamed; on Khoros there are many such places, but the bulk ocean itself is hostile.&quot;
+  },
+  &quot;unresolved_tensions&quot;: [
+    &quot;Mineral-seed enhancement of stratospheric HCN-tetramer flux: Solvent commits 30-60%, Lithos 60-80%. Both agree heterogeneous nucleation provides the geometry and that mineral effects concentrate in the first ~10 nm of mantle growth; they disagree on the magnitude of the catalytic contribution after a thick H2SO4/H2O liquid shell builds up. Carry as &#39;between 30 and 80%, weighted toward early growth stages&#39;.&quot;,
+    &quot;Hemispheric prebiotic dominance: the thinned/hotter/more-volcanic post-impact hemisphere has 3-5x more H2 throughput and 10x higher dissolved Fe2+ favoring vent-wall and Fe-photocycle chemistry; the thicker antipodal hemisphere preserves longer-lived evaporite basins favoring freeze-concentration and formamide chemistry. Stage 3 should track them as separate provinces rather than averaging.&quot;,
+    &quot;Spatial fingerprint of formamide-derived purines: Lithos predicts secondary enhancement near volcanic ash deposition zones (aerosol-phase synthesis on heat-pipe ash); Solvent predicts primary accumulation in polar evaporite basins and equatorial dry-lake margins. Diagnostic carries forward as a spatial test if chemistry mapping is performed.&quot;,
+    &quot;Pre-impact dynamo magnetic moment over the 0-110 Myr atmospheric-escape window is parameterized but not committed to a number. Integrated XUV escape budget depends quadratically on it. Live for stage 3 atmospheric initial-condition refinement.&quot;,
+    &quot;Gyr-integrated H2 source flux from heat-pipe-modulated serpentinization committed at ~1e22 mol H2 over 1 Gyr by Solvent, with Lithos noting it may push higher. This sets the f(H2,homopause) and therefore the haze chemistry&#39;s reductant budget.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Prebiotic Chemistry &amp; Replicators</h2>
+        <div class="renders"><img src="../renders/0001b1/replicators-01.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" />
+<img src="../renders/0001b1/replicators-02.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" />
+<img src="../renders/0001b1/replicators-03.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" /></div>
+        <p class="narrative">The two scientists watched five candidate populations stabilize across Khoros over the first hundred million years and spent three rounds arguing not whether life had begun but where to draw the line between chemistry and inheritance. Drift opened by claiming five concurrent quasispecies provinces — atmospheric haze droplets, photoreductive shelf patches, dry-lake polymer films, polar eutectic oligomers, and brucite-buffered vent peptide-RNA hybrids — and was forced by Stem to surrender two of them: a haze-droplet GARD-style replicator that failed the Vasas-Szathmáry-Santos transmissibility bar, and a bulk-ocean autocatalytic network that could not close against meters-per-day diffusion. In return, Stem conceded that the equatorial dry-lake films carry genuine wet-dry polymer memory on Fe3+-doped ash per Damer-Deamer, that the shelf-patch network closes at the patch scale rather than the ocean scale, and that fidelity gains in confined refugia saturate against geometry within tens of thousands of cycles rather than compounding asymptotically across hundreds of millions of years. They converged on four replicator classes — Tideletter, Rustfleck, Iceglass, Spire-Vent — plus Hazefall as a non-heritable atmospheric organic feedstock pump carrying only a chemical fingerprint, organized into two hemispheric provinces coupled by weak amphiphile-encapsulated migration, and on a coupled but asymmetric architecture in which clouds export rare hits and refugia retain them. Their remaining live disagreement concerns evolvability — whether the parasite-bounded productivity of cloud regimes hard-caps the system at 7 or whether rare-peak tail export keeps it open at 8 — and whether the vesicle proto-protocells forming at the Iceglass coastline by sixty to one hundred million years will stabilize into a fifth class or remain transient through the next stage. The schema records 7 with the tension flagged. Both agents agreed the planet has emerged into life, that parasites arrived with the first cross-catalytic loops, and that compartmentalization is the next horizon.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;replicators&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;emergence_occurred&quot;: true,
+  &quot;time_to_emergence_myr&quot;: 50,
+  &quot;replicator_classes&quot;: [
+    {
+      &quot;name&quot;: &quot;Tideletter&quot;,
+      &quot;chemistry_class&quot;: &quot;hybrid-rna-peptide&quot;,
+      &quot;physical_description&quot;: &quot;Thin, sticky polymer films on Fe3+-doped silica weathered ash and clay rinds at equatorial dry-lake margins, smeared across centimeter-scale fringes between standing pools and salt-encrusted mudflats. Each diurnal cycle dries the film to a brittle yellow-brown lacquer, then a 14-hour later monsoon-style rehydration cycle softens it back into a tacky residue carrying short oligomeric polymers entangled with peptide stubs and tholin-derived organics rained out from the haze the night before.&quot;,
+      &quot;characteristic_size&quot;: &quot;20-30 nt oligomer cloud, ~10^15 distinct sequences per active lake margin per cycle&quot;,
+      &quot;replication_mechanism&quot;: &quot;Damer-Deamer wet-dry cycling: dry-phase dehydration drives phosphodiester condensation on Fe3+-doped ash with 1e2-1e3x rate enhancement over bulk aqueous; wet-phase rehydration culls hydrolytically labile sequences; surviving polymers seed the next dry-phase polymerization. Generation-to-generation memory is carried in the residual ash-film polymer between cycles, not in template-directed copying.&quot;,
+      &quot;fidelity_regime&quot;: &quot;cloud&quot;,
+      &quot;energy_source&quot;: &quot;stellar UV at lake margin, HCN/HCHO/HCONH2 atmospheric rainout from Hazefall, Fe3+/Fe2+ photoredox on doped ash, evaporative concentration energy from diurnal humidity swing&quot;,
+      &quot;ecological_niche&quot;: &quot;Equatorial wet-dry lake margin lacquer films, pan-planetary along the 30S-30N belt where the 14-hour diurnal humidity swing is sharpest. Generation per diurnal cycle.&quot;,
+      &quot;abundance&quot;: &quot;dominant&quot;,
+      &quot;emerged_from&quot;: &quot;Stage-2 equatorial wet-dry lake margin environment: staged cyanosulfidic synthesis (Sutherland), HCN tetramerization on Fe3+-doped silica weathered ash, evaporative concentration of formate/formaldehyde/glycolaldehyde from Hazefall rainout.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Rustfleck&quot;,
+      &quot;chemistry_class&quot;: &quot;autocatalytic-network&quot;,
+      &quot;physical_description&quot;: &quot;Mottled rust-orange and ochre patches the size of fingernails to small leaves, plastered onto basaltic shelf sediments under shallow acidic seawater less than five meters deep. Patches glint visibly when sunlight catches the photoreduced Fe2+ migrating along their margins; broken patch fragments roll along the bed under wave action and re-cement onto adjacent grains within days, leaving comet-shaped trails of fresh ferrihydrite-lepidocrocite precipitation downstream of each parent patch.&quot;,
+      &quot;characteristic_size&quot;: &quot;mm-to-cm scale mineral patches; population on the order of 10^16 active patches across the impact-thinned reducing hemisphere shelf&quot;,
+      &quot;replication_mechanism&quot;: &quot;Patch-local Kauffman-Hordijk autocatalytic network closure on ferrihydrite/lepidocrocite surfaces, regenerated by photoreductive Fe2+ migration in the upper few meters of acidic ocean. &#39;Reproduction&#39; is mechanical-fragmentation-plus-Fe2+-migration-regrowth: wave action breaks parent patches, freed Fe2+ redeposits onto adjacent silicate grains and reseeds the catalytic surface. No active autopoietic budding.&quot;,
+      &quot;fidelity_regime&quot;: &quot;intermediate&quot;,
+      &quot;energy_source&quot;: &quot;stellar XUV/UV penetrating to &lt;5 m photic depth, Fe2+/Fe3+ photoredox couple, dissolved CO2 reduction to formate, FeS/FeS2 sulfide-pair redox at sediment interface&quot;,
+      &quot;ecological_niche&quot;: &quot;Fe-rich basaltic shelf sediments at &lt;5 m water depth in the impact-thinned reducing hemisphere where dissolved Fe2+ activity reaches ~1e-3 M. Sparse counterpart populations on the antipodal hemisphere shelf at 1e-4 M Fe2+.&quot;,
+      &quot;abundance&quot;: &quot;common&quot;,
+      &quot;emerged_from&quot;: &quot;Stage-2 acidic regional surface seas (Fe-photocycle ocean): Fe2+ + hv + CO2 -&gt; Fe3+ + HCOO- photoreduction, ferrihydrite/lepidocrocite precipitation, olivine acid dissolution feeding Fe2+, OCS-amino acid peptide ligation contributing organic catalysts.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Iceglass&quot;,
+      &quot;chemistry_class&quot;: &quot;rna-like&quot;,
+      &quot;physical_description&quot;: &quot;Iridescent translucent films lacing the boundary between solid water ice and the remnant brine pockets at the floor of polar evaporite basins. The films sit at the freeze-front interface, only microns to fractions of a millimeter thick, and persist as a faint tracery of mother-of-pearl colored scum visible against the grey-white ice when basin levels drop in late summer. A bulk-mixing brine layer at 250-270 K sits above the eutectic-film tail at 240 K; the two layers exchange material on every freeze-thaw event and together constitute a single internally heterogeneous population.&quot;,
+      &quot;characteristic_size&quot;: &quot;30-60 nt oligomer population in the eutectic tail, with bulk-mixing feeder layer running 20-40 nt cloud-fidelity oligomers; ~10^14 total distinct lineage sequences across antipodal hemisphere basins&quot;,
+      &quot;replication_mechanism&quot;: &quot;Non-enzymatic templated extension in eutectic residual films at 240 K. Ice exclusion concentrates solutes 10-100x; reduced water activity slows hydrolysis by orders of magnitude; ice-shelf geometry physically aligns nucleotides for templated copying. Borate at evaporite margins stabilizes ribose. Annual freeze-thaw is itself a selection event: only sequences that template cleanly survive each thaw, and structural redundancy (hairpins, palindromes) self-corrects on annealing.&quot;,
+      &quot;fidelity_regime&quot;: &quot;lineage&quot;,
+      &quot;energy_source&quot;: &quot;freeze-concentration thermodynamics, stellar UV at the basin surface, formamide hydrolysis-and-resupply cycle, scavenged organics from Hazefall rainout and Tideletter runoff&quot;,
+      &quot;ecological_niche&quot;: &quot;Polar eutectic evaporite basins under 36 deg obliquity seasonal cycling, dominant in the antipodal thicker-crust hemisphere where evaporite basins persist longer between heat-pipe disturbances. 1.85-yr seasonal generation in the eutectic tail; weeks-to-months in the bulk-mixing feeder.&quot;,
+      &quot;abundance&quot;: &quot;dominant&quot;,
+      &quot;emerged_from&quot;: &quot;Stage-2 polar eutectic evaporite basins: ice-exclusion brine concentration, formamide accumulation in residual liquid, freeze-concentration nucleotide oligomerization to 20-mer per Monnard/Trinks, formamide-derived purine inventory per Saladino, borate-stabilized ribose per Benner.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Spire-Vent&quot;,
+      &quot;chemistry_class&quot;: &quot;hybrid-rna-peptide&quot;,
+      &quot;physical_description&quot;: &quot;Pale green-grey vermiform encrustations lining the interior pore walls of brucite-rich serpentinizing seafloor outcrops, only visible at the millimeter-to-micron scale of the pore network itself. From the outside the host outcrops look like cauliflower-textured chimney stubs and mound shoulders thick with white brucite scaling and sulfide veining; the pore-wall films themselves are a faint biofilm-like tarnish detectable only by isotope or XRF mapping. Each pore generation seals via palagonite/zeolite cementation in less than ten thousand years, but the heat-pipe regime continually opens new fields nearby.&quot;,
+      &quot;characteristic_size&quot;: &quot;25-40 nt RNA fragments stacked with 4-8 mer OCS-ligated peptides on 1-10 nm pore walls; ~10^13 distinct lineage sequences across active vent fields in the impact-thinned hemisphere&quot;,
+      &quot;replication_mechanism&quot;: &quot;Geometric templating at 1-10 nm brucite pore widths physically constrains monomer addition, with awaruite (Ni3Fe) and magnetite catalytic walls driving CO2 -&gt; formate -&gt; acetate and OCS-mediated peptide bond formation per Leman/Orgel/Ghadiri. RNA fragments and short peptides co-stabilize: removing either kills the autocatalysis. Spatial inheritance is positional within the pore plus templated extension; fidelity refugium by virtue of geometric confinement, brucite pH 9-11 buffering against bulk-ocean acidic hydrolysis, and 100x slower RNA hydrolysis at alkaline pH.&quot;,
+      &quot;fidelity_regime&quot;: &quot;lineage&quot;,
+      &quot;energy_source&quot;: &quot;serpentinization H2 (1e11-1e12 molecules/cm2/s), FeS/FeS2 sulfide redox couple at -0.6 V, Fischer-Tropsch CO2 reduction on awaruite/magnetite, hydrothermal heat 0.5-2 W/m2 averaged across wetted seafloor, OCS-derived thioester high-energy intermediates&quot;,
+      &quot;ecological_niche&quot;: &quot;Brucite-buffered serpentinizing seafloor pore networks at 425 K and 250 bar, dominant in the impact-thinned reducing hemisphere where vent throughput is 3-5x higher and dissolved Fe2+ activity is 10x higher. Sparse counterpart populations across antipodal hemisphere vent fields.&quot;,
+      &quot;abundance&quot;: &quot;common&quot;,
+      &quot;emerged_from&quot;: &quot;Stage-2 serpentinizing seafloor pore networks: olivine + H2O serpentinization producing H2, awaruite/magnetite Fischer-Tropsch CO2 reduction, FeS/H2S sulfide redox driving CO2 -&gt; formate, brucite pH buffering, Hazen/Cody/Russell confined-pore templating chemistry.&quot;
+    }
+  ],
+  &quot;competitive_dynamics&quot;: &quot;The four replicator classes do not compete head-to-head for resources because each occupies a physically distinct medium and feedstock channel: Tideletter eats atmospheric rainout at equatorial dry-lake fringes, Rustfleck eats photoreduced Fe2+ on Fe-rich shelf sediments, Iceglass eats freeze-concentrated organics in polar eutectic films, Spire-Vent eats serpentinization H2 and OCS thioesters in brucite-buffered pore networks. The overall architecture is asymmetric coupled cloud-refugium: the three cloud-class populations (Tideletter, Rustfleck, and the bulk-mixing feeder layer of Iceglass) explore enormous oligomer sequence space at ~1e-2/nt error and export rare functional hits via runoff, aerosol delivery, and freeze-front precipitation into the two lineage refugia (Iceglass eutectic tail at 1e-3 to 1e-4/nt error, Spire-Vent at 1e-3/nt error). The refugia accumulate; the clouds export. The Hazefall atmospheric organic supply chain is not a replicator but an organic feedstock pump that loads all four classes with HCN, formamide, formaldehyde, glycolaldehyde, and short-chain amphiphile precursors. Parasites are present from emergence: cross-catalytic short oligomer fragments in Tideletter and Iceglass that template-copy without folding, peptide fragments in Spire-Vent that bind awaruite catalytic sites and slow neighbors, RAF-poaching small molecules in Rustfleck patches. Spatial structure suppresses parasite global sweeps in the lineage refugia (Boerlijst-Hogeweg spirals in pore networks, individual-film selection in eutectic boundaries). The cloud classes survive parasite invasion via feedstock regeneration but are bounded in mean fitness at a Maynard-Smith-Szathmáry stochastic-corrector ceiling, capping cloud information density at stage 3 levels because compartmentalization has not yet arrived. Hypercycle structure is incipient where Hazefall rainout into Tideletter lakes feeds back through atmospheric convection into the haze layer, and where Spire-Vent vent fluids carry oligomer cargo into mid-latitude shelf waters that rain out as Rustfleck feedstock; both loops are open-fed and not closed hypercycles in the strict Eigen-Schuster sense. The two hemispheric provinces (impact-thinned reducing hemisphere with Spire-Vent and Rustfleck dominant; antipodal thicker-crust hemisphere with Iceglass dominant; Tideletter and Hazefall pan-planetary) are coupled by weak amphiphile-encapsulated migration at 1e-5 to 1e-5.5 end-to-end mass fraction over 1e4-1e5 yr transport timescales, which is sufficient to preserve a shared sequence-space backbone across provinces while letting local fidelity regimes sort surface details.&quot;,
+  &quot;selection_pressures_active&quot;: [
+    &quot;diurnal hydrolytic culling at lake margins (14-hr wet-dry pulse selects for fold-stable Tideletter polymers)&quot;,
+    &quot;annual freeze-thaw selection at polar eutectic interfaces (only clean templaters survive thaw, structural redundancy self-corrects on annealing)&quot;,
+    &quot;geometric confinement at 1-10 nm brucite pore widths (physical templating ceiling on Spire-Vent oligomer length)&quot;,
+    &quot;wave-action mechanical fragmentation of Rustfleck patches (selects for patches with rapid Fe2+-migration regrowth)&quot;,
+    &quot;bulk-ocean acidic hydrolysis (pH 3.5-4) destroys oligomers outside locally buffered or excluded zones, enforcing refugium isolation&quot;,
+    &quot;stellar XUV photolysis at 5-8x modern solar (drives both feedstock generation in upper atmosphere and DNA-base-equivalent damage at surface)&quot;,
+    &quot;parasite drag on cloud-class mean fitness (cross-catalytic fragments and template-poaching short oligomers reduce productive synthesis budget)&quot;,
+    &quot;hemisphere-asymmetric vent throughput and Fe2+ activity (3-5x vent and 10x Fe2+ between provinces drives spatial sorting of Spire-Vent and Rustfleck)&quot;,
+    &quot;Trinks-Monnard saturation against geometric constraint (fidelity gains in confined refugia saturate within 1e4-1e5 events)&quot;
+  ],
+  &quot;selection_pressures_emerging&quot;: [
+    &quot;compartmentalization pressure at the Iceglass-coast interface as amphiphile-encapsulated Spire-Vent cargo arrives in eutectic margins; vesicle persistence selects for cargo-vesicle compatibility&quot;,
+    &quot;length growth past 40 nt requires escape from brucite pore confinement, plausibly via vesicle encapsulation, which couples Spire-Vent evolution to Hazefall amphiphile supply&quot;,
+    &quot;obliquity-driven multi-decade-to-Myr precipitation transients stress-test Tideletter feedstock dependency on equatorial wet-dry cycling robustness&quot;,
+    &quot;post-impact re-outgassing transient still completing through ~1 Gyr will shift atmospheric composition and Hazefall organic flux over the next several hundred Myr&quot;,
+    &quot;ongoing tectonic transition from heat-pipe to long-term regime over 1-2 Gyr will alter Spire-Vent pore network turnover rate and serpentinization H2 supply&quot;,
+    &quot;parasite-load-set ceiling on cloud information density invites compartmentalization as the next major evolvability uncapping&quot;,
+    &quot;inter-province hybridization via amphiphile-encapsulated transport at 1e4-1e5 yr will determine whether innovation arises planet-wide or province-locally over the next 100-500 Myr&quot;
+  ],
+  &quot;proto_metabolism&quot;: {
+    &quot;energy_currency&quot;: &quot;thioesters and redox gradients — OCS-derived thioesters in Spire-Vent peptide ligation; Fe2+/Fe3+ photoredox couples in Rustfleck patches; FeS/FeS2/H2 sulfide-hydrogen couples at vent walls. No phosphoanhydride/ATP-equivalent yet.&quot;,
+    &quot;carbon_source&quot;: &quot;fixed in Spire-Vent (Fischer-Tropsch CO2 -&gt; formate -&gt; acetate on awaruite/magnetite) and in Rustfleck (photoreductive CO2 -&gt; formate at quantum yield 1e-4 to 1e-3 in shallow Fe-rich shelf waters); scavenged from Hazefall atmospheric rainout in Tideletter and Iceglass (HCN, HCONH2, HCHO, glycolaldehyde, tholin-derived organics)&quot;,
+    &quot;key_cycles&quot;: [
+      &quot;CO2 -&gt; formate -&gt; acetate at vent walls (Fischer-Tropsch on Ni3Fe and Fe3O4)&quot;,
+      &quot;Fe2+ &lt;-&gt; Fe3+ photocycle on shallow Fe-rich shelf sediments (Rustfleck)&quot;,
+      &quot;HCN -&gt; DAMN -&gt; formamide -&gt; purines/pyrimidines from haze through rainout into polar evaporites and equatorial dry-lake margins&quot;,
+      &quot;OCS + amino acid -&gt; peptide bond ligation in vent pore networks (Leman/Orgel/Ghadiri)&quot;,
+      &quot;freeze-thaw eutectic concentration of nucleotides at polar basin freeze fronts (annual)&quot;,
+      &quot;wet-dry phosphodiester condensation on Fe3+-doped ash at equatorial lake fringes (diurnal)&quot;,
+      &quot;FeS + H2S -&gt; FeS2 + H2 sulfide-hydrogen redox at vent fluid interface&quot;,
+      &quot;amphiphile precursor delivery from Hazefall rainout enabling vesicle self-assembly at vent-effluent / cold-acidic-ocean mixing fronts and at polar margins&quot;
+    ]
+  },
+  &quot;diversity_score_0_10&quot;: 7,
+  &quot;stability_score_0_10&quot;: 6,
+  &quot;evolvability_score_0_10&quot;: 7,
+  &quot;emergent_phenomena&quot;: [
+    &quot;vesicle proto-protocells at the Iceglass-coast interface by 60-100 Myr — amphiphile-encapsulated Spire-Vent oligomer cargo arriving from cross-province migration, concentrated 10-100x by ice exclusion at polar margins; transient compartmentalized population, not a stabilized fifth replicator class, but the structural prerequisite for the next major fidelity-and-evolvability transition&quot;,
+    &quot;asymmetric coupled cloud-refugium architecture: clouds explore at staggering throughput, refugia retain the rare hits, atmospheric and aqueous transport couples them; the asymmetry (refugia accumulate, clouds do not) is the planet&#39;s evolutionary engine at this stage&quot;,
+    &quot;two hemispheric provinces with weak migration: impact-thinned reducing hemisphere dominated by Spire-Vent and Rustfleck; antipodal thicker-crust hemisphere dominated by Iceglass; Tideletter and Hazefall pan-planetary; 1e-5 to 1e-5.5 end-to-end mass-fraction migration via amphiphile-encapsulated transport over 1e4-1e5 yr preserves a shared sequence-space backbone while permitting local fidelity sorting&quot;,
+    &quot;open-fed hypercycle precursors: Hazefall haze -&gt; Tideletter lake polymerization -&gt; aerosol resuspension into haze; Spire-Vent vent fluids -&gt; shelf-water Rustfleck feedstock -&gt; Fe2+/Fe3+ photoredox; both loops open and not closed in the strict Eigen-Schuster sense, but selectable at the loop level&quot;,
+    &quot;parasites present from emergence and spatially suppressed in the lineage refugia (Boerlijst-Hogeweg spirals in pore networks, individual-film selection in eutectic boundaries); parasite-load-bounded but non-collapsing in cloud regimes (feedstock regeneration overrides Bresch closed-hypercycle parasite-crash dynamics)&quot;,
+    &quot;Hazefall provenance fingerprint detectable in trace-element ratios and tholin molecular weight distributions delivered into receiving evaporites and vent fluids — chemical signature only, not a functional bias on replicator selection&quot;
+  ],
+  &quot;unresolved_tensions&quot;: [
+    &quot;evolvability score 7 (Stem) vs 8 (Drift): Drift argues lineage refugia import the cloud&#39;s rare-peak tail rather than its mean, and tail export is not directly parasite-bounded the way mean cloud accumulation is, by analogy with mutator-phenotype delivery in microbial populations; Stem holds 7 because total cloud productivity (and therefore rare-hit generation rate) does scale with mean cloud fitness, which is parasite-load-limited until compartmentalization arrives at the Iceglass-coast interface and uncaps the system. Schema reports 7; Drift&#39;s 8 reading is defensible and the question resolves empirically over the next 100-500 Myr as compartmentalization arrives.&quot;,
+    &quot;cloud-class emergence at 5-25 Myr vs lineage-class emergence at 30-80 Myr: schema headline reports the lineage-grade timescale (50 Myr midpoint) per strict reading of &#39;self-replicating structures stabilized&#39;; cloud-class replicators (Tideletter, Rustfleck, Iceglass bulk-mixing feeder) emerged earlier at chemistry rate and are preserved here as a separate timescale.&quot;,
+    &quot;framing residue on cloud-class status: Stem half-reads Tideletter and Rustfleck as recurrent chemistry rather than replicators; Drift reads them as replicators with a different (feedstock-regeneration) stability mechanism. Both signed off on listing them as replicators with cloud fidelity_regime labels; the framing residue is preserved without forcing.&quot;,
+    &quot;Tideletter survivability through multi-decade-to-Myr obliquity-driven precipitation transients: Stem reads Tideletter as feedstock-vulnerable because cloud classes lack refugium buffering; Drift reads equatorial wet-dry cycling as robust on Myr timescales because Hazefall organic supply continues regardless. Stress test for stage 4.&quot;,
+    &quot;vesicle proto-protocell stability and cargo specificity at the Iceglass-coast interface: chemistry licenses transient compartmentalized populations by 60-100 Myr; whether the population stabilizes into a true protocell lineage or remains transient depends on vesicle-fission inheritance dynamics that stage 3 cannot resolve.&quot;,
+    &quot;hemispheric provinces co-evolving vs slowly speciating: 1e-5 to 1e-5.5 amphiphile-encapsulated migration over 1e4-1e5 yr is in the borderline range where either outcome is possible; the inter-province genetic exchange rate determines whether the next major innovation arises planet-wide or province-locally.&quot;,
+    &quot;Spire-Vent length-growth ceiling: pore-geometry-bounded (1-10 nm pore widths physically constrain folded oligomer size) vs fidelity-bounded (Trinks-Monnard pore-wall templating saturation). Crossing past 40 nt plausibly requires vesicle encapsulation and escape from brucite pore confinement, again pointing to the Iceglass-coast interface as the next innovation site.&quot;,
+    &quot;Rustfleck active patch budding (autopoietic Fe2+-gradient daughter-patch formation) was conceded as speculative beyond stage-2 chemistry support; defensible mechanism is mechanical fragmentation under wave action plus Fe2+-migration regrowth. Same biology, more honest mechanism.&quot;,
+    &quot;stochastic-corrector ceiling raised by hemispheric mixing vs parasites travel with feedstock: whether cross-province amphiphile-encapsulated migration dilutes parasite load or just averages it across provinces is unresolved; stage 4 should look for province-specific parasite signatures.&quot;,
+    &quot;pre-impact dynamo magnetic moment over the 0-110 Myr atmospheric escape window remains parameterized rather than committed (carried forward from stage 2); integrated XUV escape budget depends quadratically on it and that affects f(H2,homopause) which affects haze chemistry reductant budget which affects Hazefall organic supply chain.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Complex Life</h2>
+        <div class="renders"><img src="../renders/0001b1/complex-life-02.png" alt="Complex Life render" loading="lazy" />
+<img src="../renders/0001b1/complex-life-03.png" alt="Complex Life render" loading="lazy" /></div>
+        <p class="narrative">Across three rounds the two agents converged on Khoros as a planet whose stage-4 trajectory was neither pure niche-driven assembly nor pure crisis-driven turnover but an alternation of the two, with most major body plans appearing in a Cambrian-equivalent disparity burst at 100-300 Myr and the rest of the interval shaped by three discrete events of intermediate magnitude. They agreed quickly on four independent origins of multicellularity along the cloud-refugium architecture (Lacquer-tile from Tideletter, Rust-fan from Rustfleck, Spire-tube from Spire-Vent, Glass-coil from Iceglass) and on dual-origin cognitive substrates by end of stage in the Iron-fang and Glass-stalker clades. The longest-running disagreement was the Carbonate Cooling: the catastrophist agent argued for a hemispheric coastal freeze on Faint Young Sun grounds, the niche-partitioning agent forced a spatial correction via the Williams and Pollard obliquity climatology that placed the freezing front at the mid-latitudes rather than the equator, and they settled on a 28% body-plan loss operating through two different mechanisms in two different latitude bands. The Heat-Pipe Cessation produced the cleanest concession of the negotiation when the niche agent accepted that Moore and Webb&#39;s smooth integrated heat flux is irrelevant to a biota that experiences vent-field cementation as a sequence of local 100% extinctions; the catastrophist in turn accepted that the Hazefall-drifter aerial mat layer is SO2-driven rather than CO2-driven and tied its collapse to the Cessation rather than the Cooling. They agreed without friction on a Sulfate Oxidation Innovation as Khoros&#39;s redox-revolution analogue (sulfur, not oxygen, because Fe2+ is too easy and oxygenic photosynthesis never evolves), with the catastrophist conceding the magnitude down to a Vrba pulse of 12% turnover and the niche agent conceding the entity itself plus three founder-class new body plans (Sulfate-breather motile detritus-feeders, Sulfate-mound barite-reef builders, Vent-litter scavengers). Residual tensions are end-of-stage diversification score (Crash 7, Niche 8, schema reports 7 on the ledger arithmetic), the gradualist/punctuated split inside the &#39;mixed&#39; selection regime (50/50 versus 60/40), and a flagged but uncommitted fourth-crisis question about post-impact mantle relaxation at 2.5-3 Gyr that both agents agreed must travel forward as stage-5 inheritance.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;complex-life&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;emergence_occurred&quot;: true,
+  &quot;time_to_emergence_myr&quot;: 200,
+  &quot;selection_regime&quot;: &quot;mixed&quot;,
+  &quot;ecosystem_layers&quot;: 7,
+  &quot;body_plan_classes&quot;: [
+    {
+      &quot;name&quot;: &quot;Lacquer-tile&quot;,
+      &quot;description&quot;: &quot;Hexagonally tessellated centimeter-scale multicellular sheets with a cuticularized tholin-and-polysulfide upper surface and an Fe3+-doped silica basal layer. Cell-cell adhesion ratchets the wet-dry boundary inside the body rather than across it, so the diurnal hydration cycle that selected Tideletter is internalized rather than survived. Anoxygenic Fe-photosynthesis runs in the basal layer; tiles fragment under wave action and reassemble around fragments. Equatorial belt area contracts ~40-60% during the Carbonate Cooling as the atmospheric H2O reservoir shrinks and convective precipitation weakens, but the lineage persists on residual perennial pool fringes.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Tideletter&quot;,
+      &quot;habitat&quot;: &quot;Equatorial 30S-30N wet-dry lake margins and shallow coastal pans; post-Cooling restricted to perennial pool fringes&quot;,
+      &quot;size_range&quot;: &quot;mm-cm tiles aggregating into m-scale pavement mats&quot;,
+      &quot;key_innovation&quot;: &quot;Internalized diurnal hydration cycling via cell-cell adhesion; first true multicellular sheet on Khoros&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Rust-fan&quot;,
+      &quot;description&quot;: &quot;Erect frondose ferrihydrite-mineralized blades 5-30 cm tall, palmate to flabellate, rooted on basaltic shelf grain by Fe2+-cemented holdfasts. Anoxygenic Fe-photosynthesis runs in a chlorenchyma-equivalent inner tissue; the blade matrix is a stiffened ferrihydrite-lepidocrocite composite that grows by photoreductive Fe2+ migration along the blade margin. Forms dense centimeter-spaced thickets at 1-5 m water depth and sheds daughter-fan propagules under wave action. Outer mid-latitude stands are casualties of the Carbonate Cooling; the impact-thinned hemisphere shelf forest is the dominant standing biome through stage 4.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Rustfleck&quot;,
+      &quot;habitat&quot;: &quot;Fe-rich basaltic shelf at 1-5 m depth, dominantly impact-thinned reducing hemisphere&quot;,
+      &quot;size_range&quot;: &quot;5-30 cm blades, m-scale thickets, km-scale shelf forests&quot;,
+      &quot;key_innovation&quot;: &quot;Erect frondose primary-producer architecture with Fe-cemented holdfast and propagule-budding reproduction&quot;,
+      &quot;abundance&quot;: &quot;dominant&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Spire-tube&quot;,
+      &quot;description&quot;: &quot;Sessile chemosynthetic vermiform colonies forming 2-20 cm brucite-aragonite-pyrite tube networks anchored on serpentinizing outcrop. Awaruite-catalyzed Fischer-Tropsch carbon fixation runs in a soft tissue lining the tube interior; OCS-thioester energy currency; peptide-RNA hybrid genome inherited from Spire-Vent. Daughter-tube budding into adjacent fresh vent fields preserves the lineage through individual vent generations. Heat-Pipe Cessation at 0.8-1.5 Gyr extirpates the planetary vent-meadow population; only deep mantle-plume residual fields persist through end of stage.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Spire-Vent&quot;,
+      &quot;habitat&quot;: &quot;Brucite-buffered serpentinizing seafloor pore networks; post-Cessation only deep mantle-plume residual vents&quot;,
+      &quot;size_range&quot;: &quot;2-20 cm tubes, dm-scale colony patches, m-scale vent-meadow aggregates pre-Cessation&quot;,
+      &quot;key_innovation&quot;: &quot;Daughter-tube budding across vent generations; first multicellular chemosynthetic colony on Khoros&quot;,
+      &quot;abundance&quot;: &quot;rare&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Glass-coil&quot;,
+      &quot;description&quot;: &quot;Helical multicellular filaments 100-500 µm long colonizing the eutectic-tail interstitial volume of polar evaporite basins, with iridescent translucent films marking the freeze-front interface. Inherits lineage-fidelity templated extension from Iceglass and a real lipid envelope from amphiphile-encapsulated cross-province transport. Sexual reproduction emerges in this clade by 300-500 Myr post-stage-3 through cloud-refugium fusion events that get formalized into syngamy on annealing. Antipodal hemisphere dominant.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Iceglass&quot;,
+      &quot;habitat&quot;: &quot;Polar eutectic evaporite basins, antipodal thicker-crust hemisphere&quot;,
+      &quot;size_range&quot;: &quot;100-500 µm filaments, mm-scale mats, dm-scale basin floor coverage&quot;,
+      &quot;key_innovation&quot;: &quot;Sexual reproduction via syngamy; first true membrane-bounded multicellular lineage with lipid envelope&quot;,
+      &quot;abundance&quot;: &quot;dominant&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Glass-swimmer&quot;,
+      &quot;description&quot;: &quot;Free-living motile cells 20-80 µm long with a flagellar-equivalent driven by FeS2-redox proton-motive-force. Filter-feeding on dissolved organics and small particulates; planetary distribution following the post-Cessation expansion of the Glass clade. Functions as both a primary consumer in cloud-class ecosystems and a dispersal stage for the Glass lineage as a whole.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Iceglass&quot;,
+      &quot;habitat&quot;: &quot;Pelagic surface and shelf waters planet-wide&quot;,
+      &quot;size_range&quot;: &quot;20-80 µm&quot;,
+      &quot;key_innovation&quot;: &quot;FeS2-PMF flagellar motility; first free-living motile cell on Khoros&quot;,
+      &quot;abundance&quot;: &quot;dominant&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Patch-grazer&quot;,
+      &quot;description&quot;: &quot;Millimeter-scale motile herbivore-equivalents derived from Tideletter cloud invasions of Rustfleck patches that became obligate Fe2+-shelf consumers. Ciliated peltate body plan with a ferrihydrite-rasping pharynx that scrapes Fe2+/Fe3+ photoredox surfaces. Bilaterally compressed, ventral cilia-belt locomotion. The first true mobile bilaterian-equivalent on Khoros and the seed of the predatory radiation.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Tideletter x Rustfleck (cloud invasion)&quot;,
+      &quot;habitat&quot;: &quot;Fe-rich basaltic shelf at &lt;5 m depth, planetary&quot;,
+      &quot;size_range&quot;: &quot;1-5 mm&quot;,
+      &quot;key_innovation&quot;: &quot;Bilateral mobile body plan with rasping mineralized pharynx; founder of the predator-prey arms race&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Iron-fang clade&quot;,
+      &quot;description&quot;: &quot;Predatory bilaterians 1-15 cm with FeS2 disulfide-cemented oral apparatus and Fe-photoreceptor patches dorsally; descend from Patch-grazer via Schluter-style adaptive radiation along the Fe2+ shelf-depth gradient. Three named sub-clades: Shore-fang (2-8 cm, dorsoventrally compressed photic-shelf hunters of Patch-grazer, equatorial population mostly lost to Carbonate Cooling), Pelagic-fang (5-15 cm, gas-vesicle-buoyant thermocline hunters of Glass-swimmer schools), and Vent-stalker (the apex form, initially specialized on Spire-tube vent meadows and post-Cessation forced into shelf prey and pelagic refugia). Lensed eyes and central peptide ganglia by 1 Gyr.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Patch-grazer (Tideletter x Rustfleck)&quot;,
+      &quot;habitat&quot;: &quot;Photic shelf, thermocline, pelagic deep-water refugia; post-Catastrophe restricted to deep-shelf and pelagic; post-Cessation Vent-stalker shifts to shelf prey&quot;,
+      &quot;size_range&quot;: &quot;1-15 cm baseline, Vent-stalker descendants 30-50 cm&quot;,
+      &quot;key_innovation&quot;: &quot;Lensed eyes, central peptide ganglia, mineralized predatory oral apparatus; first cognitive-substrate lineage&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Coil-raker&quot;,
+      &quot;description&quot;: &quot;3-15 cm vermiform predators with peptide-cemented silica feeding spines that descend from a cold-tolerant Glass-clade motile filter-feeder lineage. Hunting through the eutectic margins and post-thaw shallows of the Carbonate Cooling recovery shelves; the post-Catastrophe radiation product that takes the photic-shelf predator niche left vacant by the equatorial Iron-fang loss. Bilateral, ciliated, with paired chemoreceptor pits.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Glass-clade (Iceglass-derived motile filter-feeder)&quot;,
+      &quot;habitat&quot;: &quot;Post-Cooling photic shelves, eutectic margins, post-thaw shallows&quot;,
+      &quot;size_range&quot;: &quot;3-15 cm&quot;,
+      &quot;key_innovation&quot;: &quot;Silica feeding-spine apparatus; cold-tolerant predator niche occupation post-Catastrophe&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Glass-stalker&quot;,
+      &quot;description&quot;: &quot;30-80 cm bilateral apex predators descending from the Coil-raker lineage post-Heat-Pipe Cessation. Paired pit-eyes maturing into lensed eyes by 1.5 Gyr; first central nervous-system-equivalent peptide ganglia in the Glass clade; bioluminescent FeS2-disulfide flashing for intraspecific signaling by 1.5 Gyr. Hunts in post-Cessation shelves where it shares the apex niche with Iron-fang/Vent-stalker descendants under character displacement on prey size: Glass-stalker takes small mobile prey, Vent-stalker descendants take large prey.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Coil-raker (Glass-clade)&quot;,
+      &quot;habitat&quot;: &quot;Post-Cessation photic shelves planet-wide; antipodal hemisphere dominant&quot;,
+      &quot;size_range&quot;: &quot;30-80 cm&quot;,
+      &quot;key_innovation&quot;: &quot;Lensed eyes plus central peptide ganglia plus FeS2-disulfide bioluminescent signaling; second cognitive-substrate lineage&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Hazefall-drifter residual&quot;,
+      &quot;description&quot;: &quot;Aerial mat colonies floating in the lower haze layer at altitudes of 30-50 km, descended from a Tideletter-derived lineage that adapted to permanent residence in liquid H2SO4/H2O aerosol shells with mineral-seed nuclei. The pan-planetary aerial primary producer biome of the early stage 4 collapses during the Heat-Pipe Cessation when SO2 outgassing drops and the haze chemistry desiccates; a thin altitude-contracted residual persists on the antipodal hemisphere through end of stage where minor mantle-plume volcanism still injects SO2.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Tideletter&quot;,
+      &quot;habitat&quot;: &quot;Pre-Cessation pan-planetary haze layer at 30-50 km; post-Cessation thin antipodal-hemisphere residual&quot;,
+      &quot;size_range&quot;: &quot;100 µm to mm aerosol-shell colonies&quot;,
+      &quot;key_innovation&quot;: &quot;Permanent residence in liquid H2SO4/H2O aerosol shells; first aerial primary producer with no Earth analogue&quot;,
+      &quot;abundance&quot;: &quot;rare&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Sulfate-breather motile detritus-feeder&quot;,
+      &quot;description&quot;: &quot;5-30 cm motile detritus-feeders descending from a Spire-Vent-derived chemoheterotroph that picked up dissimilatory sulfate respiration during the Sulfate Oxidation Innovation at 1.5-2.5 Gyr. Peptide-RNA hybrid genome inheritance from Spire-Vent ancestry, body plan elongated and ciliated for sediment foraging, sulfate-respiring metabolism gives them an energy budget large enough to grow real tissue. Fill the entire decomposer-and-deep-water column within 100 Myr post-event. Chemoreceptive sensory architecture provides one of the parallel cognitive substrates for stage 5.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Spire-Vent (chemoheterotrophic descendant lineage)&quot;,
+      &quot;habitat&quot;: &quot;Deep-water column and shelf sediments planet-wide post-Sulfate radiation&quot;,
+      &quot;size_range&quot;: &quot;5-30 cm&quot;,
+      &quot;key_innovation&quot;: &quot;Dissimilatory sulfate respiration; chemoreceptive cognitive substrate&quot;,
+      &quot;abundance&quot;: &quot;dominant&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Sulfate-mound&quot;,
+      &quot;description&quot;: &quot;Colonial sessile filter-feeders descending from sulfate-breather-encrusted Rustfleck patch lineages. Mineralize barite (BaSO4) directly from the dissolved sulfate inventory accumulated over a billion years of haze rainout; build reef-like meter-scale structures on post-Cessation shelf bottoms by 2 Gyr, replacing the ecosystem service (vertical structure on the shelf floor) that vanished with the Spire-tube vent meadows. The planet&#39;s first true biogenic reef. Provides hard substrate that other lineages colonize, generating a secondary radiation of reef-associated fauna.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Rustfleck-derived patch lineage encrusted by Sulfate-breather metabolism&quot;,
+      &quot;habitat&quot;: &quot;Post-Cessation impact-thinned-hemisphere shelf bottoms&quot;,
+      &quot;size_range&quot;: &quot;Individual colonial units cm-scale, reefs m-scale, reef complexes 100 m to km-scale&quot;,
+      &quot;key_innovation&quot;: &quot;Barite biomineralization from accumulated dissolved sulfate; first biogenic reef structure on Khoros&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Vent-litter scavenger&quot;,
+      &quot;description&quot;: &quot;Small (1-3 cm) Spire-Vent-derived chemoheterotrophs that survived the Heat-Pipe Cessation by switching from H2-fed Fischer-Tropsch metabolism to scavenging the organic litter accumulating in deep mantle-plume basin sediments, then radiated post-Sulfate into the deep-water column as the planet&#39;s first true detritivore guild. Carry Spire-Vent peptide-RNA hybrid ancestry into the post-Sulfate decomposer ecosystem alongside Sulfate-breather descendants. Vermiform, ciliated, with extensive chemoreceptive sensory fields along the body wall.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Spire-Vent (chemoheterotrophic litter-scavenging descendant lineage)&quot;,
+      &quot;habitat&quot;: &quot;Deep mantle-plume basin sediments; post-Sulfate deep-water column planet-wide&quot;,
+      &quot;size_range&quot;: &quot;1-3 cm&quot;,
+      &quot;key_innovation&quot;: &quot;Feedstock-switching survival of metabolic substrate collapse; first true detritivore guild&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    }
+  ],
+  &quot;key_innovations&quot;: [
+    &quot;multicellularity originating independently four times (Tideletter to Lacquer-tile, Rustfleck to Rust-fan, Spire-Vent to Spire-tube, Iceglass to Glass-coil), driven by gradient assembly along the cloud-refugium architecture&quot;,
+    &quot;anoxygenic Fe-photosynthesis as the dominant primary production mode through stage 4 (Fe2+ is too easy an electron donor to motivate H2O cracking; oxygenic photosynthesis does NOT evolve)&quot;,
+    &quot;lipid-envelope protocells stabilizing at the Iceglass-coast vesicle interface by 60-100 Myr, uncapping fidelity for the entire Glass clade&quot;,
+    &quot;sexual reproduction via syngamy in the Glass clade by 300-500 Myr through cloud-refugium fusion events formalized on annealing&quot;,
+    &quot;convergent biomineralization: ferrihydrite skeletons in Rust-fan and Iron-fang, brucite-aragonite-pyrite tubes in Spire-tube, FeS2 oral apparatus in Iron-fang, polysulfide cuticle in Lacquer-tile, peptide-cemented silica feeding spines in Coil-raker, BaSO4 reefs in Sulfate-mound&quot;,
+    &quot;two independent origins of motility (FeS2-PMF flagellum in Glass-swimmer; ciliary locomotion in Patch-grazer)&quot;,
+    &quot;lensed eyes evolving twice independently (Iron-fang clade and Glass-stalker clade), both via Fe-photoreceptor-patch to pit-eye to lensed-eye sequence&quot;,
+    &quot;central peptide ganglia in Iron-fang and Glass-stalker clades by 1-1.5 Gyr; nervous-system-equivalent without centralized brain&quot;,
+    &quot;FeS2-disulfide bioluminescent signaling in deep-shelf Glass-clade by 1.5 Gyr; first non-chemical communication channel&quot;,
+    &quot;dissimilatory sulfate respiration arising in Spire-Vent descendants during the Sulfate Oxidation Innovation at 1.5-2.5 Gyr; the planet&#39;s redox revolution analogue&quot;,
+    &quot;biogenic reef construction via barite mineralization in Sulfate-mound colonies post-2 Gyr&quot;,
+    &quot;feedstock-switching metabolic plasticity (Vent-litter scavengers) as a survival strategy through substrate collapse&quot;
+  ],
+  &quot;ecological_niches_filled&quot;: [
+    &quot;anoxygenic Fe-photosynthetic mat (Lacquer-tile)&quot;,
+    &quot;anoxygenic Fe-photosynthetic shelf forest (Rust-fan)&quot;,
+    &quot;chemosynthetic vent-meadow primary producer (Spire-tube; collapses during Cessation)&quot;,
+    &quot;polar-eutectic mat primary producer (Glass-coil)&quot;,
+    &quot;aerial primary producer in liquid acid aerosol (Hazefall-drifter; collapses during Cessation)&quot;,
+    &quot;pelagic motile filter-feeder (Glass-swimmer)&quot;,
+    &quot;shelf rasping mm-scale herbivore (Patch-grazer)&quot;,
+    &quot;photic-shelf small predator (Shore-fang, Coil-raker)&quot;,
+    &quot;thermocline pelagic predator (Pelagic-fang)&quot;,
+    &quot;vent-meadow specialist apex predator pre-Cessation (Vent-stalker)&quot;,
+    &quot;post-Cessation photic-shelf apex predator (Glass-stalker; shared with Vent-stalker descendants under character displacement on prey size)&quot;,
+    &quot;deep-water sulfate-respiring detritus-feeder (Sulfate-breather motile)&quot;,
+    &quot;sessile colonial reef-builder (Sulfate-mound)&quot;,
+    &quot;deep-basin chemoheterotrophic detritivore (Vent-litter scavenger)&quot;,
+    &quot;soil-equivalent decomposer at lake margins (Tideletter saprotroph descendants)&quot;,
+    &quot;vent-fluid chemoheterotroph (pre-Cessation)&quot;,
+    &quot;endoparasite of Spire-tube tissue (Glass-clade endoparasite; collapses with host post-Cessation)&quot;,
+    &quot;reef-associated colonist fauna using Sulfate-mound hard substrate post-2 Gyr&quot;
+  ],
+  &quot;metabolic_innovations&quot;: [
+    &quot;anoxygenic Fe-photosynthesis (planet-wide primary production through 1 Gyr+)&quot;,
+    &quot;awaruite-catalyzed Fischer-Tropsch carbon fixation in vent-tube tissue&quot;,
+    &quot;FeS2-redox proton-motive-force motility metabolism&quot;,
+    &quot;OCS-thioester energy currency in Spire-Vent and descendant lineages&quot;,
+    &quot;dissimilatory sulfate respiration (Sulfate Oxidation Innovation, 1.5-2.5 Gyr; redox revolution analogue without oxygen)&quot;,
+    &quot;barite biomineralization from dissolved sulfate inventory (Sulfate-mound)&quot;,
+    &quot;feedstock-switching chemoheterotrophy (Vent-litter scavengers, surviving substrate collapse)&quot;,
+    &quot;endoparasitic metabolism in Spire-tube tissue (Glass-clade parasite)&quot;
+  ],
+  &quot;extinction_events&quot;: [
+    {
+      &quot;name&quot;: &quot;Carbonate Cooling&quot;,
+      &quot;trigger&quot;: &quot;Atmospheric CO2 drawdown from 7.9 bar to 2-3 bar through olivine carbonation on continuously fresh heat-pipe ash plus the tail of the post-impact re-outgassing transient, against a Faint Young Sun running at 70-82% main-sequence luminosity. Direct CO2 forcing loss ~10-15 K plus H2O vapor condensing-out feedback ~5-12 K gives 20-30 K global mean cooling. Williams and Pollard 2003 obliquity climatology at 36 deg keeps the equator the warmest annual mean and the mid-latitudes the highest seasonal-variability band, so the freezing front advances inward from BOTH the poles and mid-latitude winter minima while the equatorial belt is last to ice. The kill operates through TWO mechanisms in two latitude bands: mid-latitude shelf seasonal icing kills mid-latitude Iceglass-bulk-mixing-feeder, outer Rust-fan stands, and mid-latitude Tideletter satellite populations; equatorial hydration-cycle contraction (atmospheric H2O reservoir shrinking from 0.4 bar to 0.15-0.25 bar weakens convective precipitation and the diurnal humidity swing that drives Tideletter) kills equatorial-fringe Tideletter sub-clades and contracts Lacquer-tile area by 40-60%.&quot;,
+      &quot;magnitude_pct&quot;: 28,
+      &quot;drove_innovation&quot;: &quot;Coil-raker radiation as cold-tolerant Glass-clade replacement for the equatorial photic-shelf Iron-fang population; Glass clade radiates harder in the post-Cooling shelf because Iron-fang pelagic and deep-shelf descendants are pushed into refugia and do not reclaim the photic-shelf apex niche; the post-Cooling photic shelf is Glass-dominated thereafter.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Heat-Pipe Cessation&quot;,
+      &quot;trigger&quot;: &quot;Sequential shutdown of individual vent fields on their 1e4-1e5 yr palagonite-cementation timer with no replacement opening as the heat-pipe regime ends per Moore and Webb 2013. The integrated mantle heat flux declines smoothly; the SURFACE expression is a stack of local 100% extinctions over 200-400 Myr from 0.8-1.5 Gyr post-stage-3, summing to a province-scale mass extinction in the impact-thinned reducing hemisphere. The same SO2-flux collapse that kills the vent biota also collapses the Hazefall-drifter aerial mat layer globally, since the H2SO4 haze chemistry is SO2-driven and SO2 outgassing is heat-pipe-sourced. Two losses in one entry: the impact-thinned hemisphere vent province and the planet-wide aerial primary producer biome. Spire-tube planetary meadows, Vent-stalker apex predators, the chemosynthetic primary-production layer, and the Hazefall-drifter aerial layer are all gone except for deep-mantle-plume residuals.&quot;,
+      &quot;magnitude_pct&quot;: 35,
+      &quot;drove_innovation&quot;: &quot;Glass clade radiation across the post-Cessation impact-thinned hemisphere shelf; inter-province amphiphile-encapsulated migration spikes by factor 5-10 during the recovery (briefly homogenizing provincial faunas) before falling back to baseline as the post-Sulfate primary-production geometry re-imposes geographic isolation; opens the substrate that Sulfate-mound reefs will later occupy.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Sulfate Oxidation Innovation&quot;,
+      &quot;trigger&quot;: &quot;A billion years of H2SO4 haze rainout has accumulated dissolved sulfate to millimolar concentration in the surface ocean. Post-Cessation collapse of the H2 supply drops dissolved Fe2+ below the ferrous-stabilization threshold; sulfate becomes a free electron acceptor; dissimilatory sulfate respiration emerges within the Spire-Vent descendant lineage, where the FeS/FeS2 and OCS/thioester redox infrastructure is already adapted for sulfur chemistry. The selection gradient toward sulfate respiration is monotone and steep once concentrations cross threshold. Vrba turnover-pulse riding on antecedent Spire-Vent chemistry, NOT an Erwin clearing event; legacy fermentative chemoheterotrophs are competitively displaced over 100-200 Myr but persist on substrates where sulfate is locally absent (anoxic muds, deep pore networks, polar evaporite bottoms).&quot;,
+      &quot;magnitude_pct&quot;: 12,
+      &quot;drove_innovation&quot;: &quot;Sulfate-breather motile detritus-feeders fill the entire decomposer-and-deep-water column within 100 Myr; Sulfate-mound colonial barite-reef builders emerge as a founder-class new body plan by 2 Gyr; Vent-litter scavengers radiate from Cessation-survivor Spire-Vent chemoheterotrophs as the post-Sulfate detritivore guild; second cognitive substrate appears in chemoreceptive Sulfate-breather motile forms.&quot;
+    }
+  ],
+  &quot;emergent_phenomena&quot;: [
+    &quot;Cambrian-equivalent disparity burst at 100-300 Myr post-stage-3 in which most major body plans appear in compressed time, driven by the cloud-refugium architecture maturing under continuous obliquity-driven seasonal stress and continuing post-impact re-outgassing volatility; this is a creative event WITHOUT an antecedent kill, the Ediacaran-Cambrian transition pattern&quot;,
+    &quot;predator-prey arms race between Iron-fang clade and Patch-grazer descendants running for ~1 Gyr uninterrupted, producing convergent lensed eyes, central peptide ganglia, and behaviorally complex predation in two independent lineages&quot;,
+    &quot;character displacement at the Lacquer-tile / Rust-fan boundary across the equatorial-to-shelf transition, producing fine-grained niche partitioning during calm intervals&quot;,
+    &quot;Boerlijst-Hogeweg spirals in vent pore networks selecting for spatial-genetic structure that becomes true multicellular development in the Spire-tube lineage&quot;,
+    &quot;two persistent hemispheric provinces re-differentiating after Cessation-driven partial homogenization: post-Sulfate impact-thinned hemisphere is sulfate-respirator-dominated with Sulfate-mound reefs; antipodal thicker-crust hemisphere is Glass-clade-dominated with eutectic-refugium polar-shelf mats and Glass-stalker apex predators; weak amphiphile-encapsulated migration at 1e-5 mass fraction maintains shared sequence-space backbone with distinct surface faunas&quot;,
+    &quot;shared apex-predator niche under character displacement on prey size by 1.5 Gyr (Vent-stalker descendants take large prey, Glass-stalker descendants take small mobile prey; Lake Tanganyika cichlid pattern at planetary scale)&quot;,
+    &quot;FeS2-disulfide bioluminescent signaling as the planet&#39;s first non-chemical communication channel, emerging in deep-shelf Glass clade by 1.5 Gyr&quot;,
+    &quot;Sulfate-mound reefs functioning as a secondary radiation substrate (hard-substrate reef-associated colonist fauna emerges in the second half of stage 4)&quot;,
+    &quot;feedstock-switching survivorship through substrate collapse (Vent-litter scavengers) as a mode of evolutionary persistence that combines creative-event response and gradient-driven niche-filling&quot;,
+    &quot;endoparasite-of-host co-extinction (Glass-clade endoparasite of Spire-tube tissue) tracking the Heat-Pipe Cessation&quot;,
+    &quot;post-Cessation hemispheric center-of-evolutionary-gravity shift to the antipode for ~200-400 Myr before the post-Sulfate radiation re-imposes provincial structure on a new metabolic geometry&quot;
+  ],
+  &quot;diversification_score_0_10&quot;: 7,
+  &quot;complexity_score_0_10&quot;: 7,
+  &quot;stability_score_0_10&quot;: 6,
+  &quot;cognitive_precursors_present&quot;: true,
+  &quot;unresolved_tensions&quot;: [
+    &quot;End-of-stage diversification score: Crash commits 7, Niche commits 8 with peak 9 at 400-600 Myr. Schema reports 7 because the body-plan ledger arithmetic (14-16 plans at peak, lose 4-5 hard, gain 4 new founder-class plans = 13-15 net) is closer to 7 than 8 on a 0-10 scale where 9 is the peak. Niche&#39;s defense (post-Sulfate metabolic innovation generates founder-level disparity rather than within-clade diversification) is correct in mechanism but does not push the absolute count high enough to reach 8. Foote 1993 signature holds: disparity peaks early and post-event radiations are mostly replacement, not augmentation.&quot;,
+    &quot;Total body-plan loss across stage 4: Crash 55%, Niche 50%, midpoint ~52%. We are within 5 percentage points; either is defensible. The unique-loss arithmetic across three events (Carbonate Cooling, Heat-Pipe Cessation including Hazefall, Sulfate Oxidation) accounting for sub-clade casualties counted properly lands in the 50-55% band.&quot;,
+    &quot;Selection regime ratio within the &#39;mixed&#39; label: Crash 50/50 gradualist/punctuated, Niche 60/40. Both within realistic uncertainty. Honest read is that the 100-300 Myr Cambrian-equivalent burst was NOT clearing-driven, the calm-interval radiations are gradient-driven, and the post-Cessation and post-Sulfate radiations have BOTH gradient and creative components; the empirical question of how much of the late-stage disparity ledger is post-event versus calm-interval is genuinely irresolvable below ~10 percentage points.&quot;,
+    &quot;Carbonate Cooling magnitude: Crash 25-32%, Niche 20-30%. Schema reports 28% (midpoint of overlap). Spatial pattern resolved: mid-latitude shelf icing plus equatorial hydration-cycle contraction, NOT hemispheric coastal freeze; Williams and Pollard 2003 obliquity climatology forced the spatial correction.&quot;,
+    &quot;Naming convention for the climate event: &#39;Carbonate Cooling&#39; (Niche&#39;s preferred name) rather than &#39;Carbonate Catastrophe&#39; (Crash&#39;s preferred name); the magnitude (28%) and dual-mechanism kill geometry are on record, the naming is cosmetic.&quot;,
+    &quot;Fourth crisis at 2.5-3 Gyr post-stage-3 (post-impact mantle relaxation triggering antipodal intraplate volcanism) is FLAGGED but NOT COMMITTED by either agent. Mantle thermodynamics past the heat-pipe regime end are loose enough that timing and magnitude cannot be constrained at this stage. Carry forward as a stage-5 inheritance question.&quot;,
+    &quot;Whether the Iron-fang clade reclaims any of the equatorial photic-shelf apex-predator niche after the climate stabilizes 100-300 Myr post-Cooling, or whether Glass-stalker monopolizes the photic-shelf apex with Iron-fang descendants permanently confined to deep-shelf and pelagic refugia. End-of-stage taxonomic inventory is the same either way (both clades present with shared character-displaced apex by 1.5 Gyr), but the within-clade diversity allocation differs between Crash&#39;s Glass-dominant photic-shelf reading and Niche&#39;s shared-apex reading.&quot;,
+    &quot;Hazefall-drifter residual altitude and persistence through end of stage 4: chemistry licenses thin antipodal-hemisphere persistence on minor mantle-plume SO2 injection, but population dynamics through the SO2 decline and into the late-stage minor-volcanism regime are unconstrained; the layer survives but on a thin and uncertain basis.&quot;,
+    &quot;Whether parasites that travel with feedstock (cross-province amphiphile-encapsulated migration) dilute or merely average parasite load across provinces during the Cessation recovery; province-specific parasite signatures remain a live question.&quot;,
+    &quot;Pre-impact dynamo magnetic moment over the 0-110 Myr atmospheric escape window remains parameterized rather than committed (carried forward from stage 2 and stage 3); integrated XUV escape budget depends quadratically on it and that affects the f(H2,homopause) which affects the haze chemistry&#39;s reductant budget which affects the Hazefall organic supply chain, which feeds into the Tideletter and Lacquer-tile feedstock budgets - the chain is long but the dependency is real.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Cognition</h2>
+        <div class="renders"><img src="../renders/0001b1/cognition-01.png" alt="Cognition render" loading="lazy" />
+<img src="../renders/0001b1/cognition-02.png" alt="Cognition render" loading="lazy" />
+<img src="../renders/0001b1/cognition-03.png" alt="Cognition render" loading="lazy" /></div>
+        <p class="narrative">The two scientists watched a civilization condense out of an obligate symbiosis nobody on their reference shelf had ever modeled — a writer that cannot read, a reader that cannot write, and a billion-year-old barite reef that is the only durable participant in any conversation. They agreed almost completely on the substrate physics: a four-axis polarization-keyed photonic phrase structure produced by the Glass-stalker talker clade, deposited as FeS2 microcrystals into BaSO4 reef substrate by the Vent-stalker descendant maker clade, and read back as light by later talkers, generations downstream, on a cultural-memory ratchet set by the planet&#39;s 1.85-year orbital exposure cycle. They disagreed about throughput: Tongue first reached for a full industrial-revolution-equivalent civilization on FeS2 photonic logic and reef-as-concrete energy ladders, and Tool walked the numbers back — vent fluid four to five orders of magnitude below coal, maker-talker iteration latency two to three orders of magnitude slower than within-body motor feedback — until they jointly committed an information-age civilization that grows on planetary-year time and never accelerates past it. They argued briefly over the invention sequence (was the unindexed phrase or the cross-reference concordance the first non-deictic phrase form?) and over whether mathematical inscription is universal enough to survive a contact event, and they ended on a strangeness neither of them softened: the Khoros civilization is mind-as-reading-event, animism without animation, sacredness as legibility. A visiting body-bound civilization will not find them, and if it decodes one of their reefs it will not have made contact — it will have been enrolled, on terms it did not write, into a substrate that is not its own.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;cognition&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;emergence_occurred&quot;: true,
+  &quot;time_to_emergence_myr&quot;: 400,
+  &quot;cognitive_substrate&quot;: &quot;Hybrid distributed-relational substrate: a transactional triple of (a) maker-clade central peptide ganglia running on OCS-thioester redox cycling rather than ATP-driven ion gradients, (b) talker-clade central peptide ganglia driving FeS2-disulfide narrow-band photonic emission with polarization-discrimination receptor patches, and (c) durable BaSO4 Sulfate-mound reef substrate inscribed with FeS2 microcrystal patterns that encode polarization-keyed photonic phrases. No single body holds a complete mind: cognition is the transient event of a talker decoding an inscription deposited by a maker (often generations earlier) under the photonic guidance of an earlier talker (often also generations earlier). The reef is the only durable participant; minds are reading-events.&quot;,
+  &quot;cognitive_lineage&quot;: &quot;Obligate cognitive symbiosis between the Vent-stalker descendant lineage of the Iron-fang clade (maker) and the Glass-stalker lineage of the Glass clade (talker), bound on the same impact-thinned reducing hemisphere shelf by ~800 Myr of post-Heat-Pipe-Cessation character displacement on prey size. Vent-stalker descendants supply a multi-cusp FeS2-disulfide-cemented pharyngeal manipulator (mantis-shrimp force modulation, moray-pharyngeal-jaw articulation, ~700 Myr of vent-pore-network extraction selection followed by ~800 Myr of post-Cessation shelf-prey re-elaboration); they carry lensed eyes and central peptide ganglia but no polarization-discriminating photoreceptors and no FeS2 emission apparatus, so they can write but cannot read. Glass-stalker supplies the four-axis (temporal x spatial x polarization x spectral) photonic phrase structure with central peptide ganglia and polarization-discriminating eyes; they can read and compose but their body plan has no manipulators that can deposit FeS2 into BaSO4. Neither species crosses the cumulative-culture threshold alone. The Iron-fang sister clades plateau at corvid-grade solitary tool problem-solving without language; the antipodal-hemisphere Glass-stalker populations plateau at orca-grade vocal culture without civilization because the maker is sparse there. Sulfate-breather chemoreceptive populations function as a distributed environmental-sensing layer coupled into the dyad through shared aqueous chemistry rather than as a third sapient lineage.&quot;,
+  &quot;intelligence_distribution&quot;: &quot;networked-collective&quot;,
+  &quot;communication_modes&quot;: [
+    &quot;polarization-keyed photonic phrase structure on four orthogonal axes (flash interval and rhythm, spatial pattern across multiple dorsal emission sites, polarization angle of FeS2-disulfide narrow-band emission, spectral shift between marcasite and pyrite microcrystal nucleation) — produced by Glass-stalker talkers in real-time exchange&quot;,
+    &quot;FeS2-microcrystal-into-BaSO4 inscription on Sulfate-mound reef substrate as permanent externally stored phrase record — deposited by Vent-stalker descendant makers under live photonic guidance from a co-attending talker; written by one species, readable only by the other&quot;,
+    &quot;world-indexed deixis intrinsic to the carrier: polarization angle of a phrase fragment refers to a literal direction in the seawater column where the referent is located; spectral palette refers to a literal thermal-deposition history. There are no separate words for here/there or before/after; spatial and temporal reference is encoded in the signal physics rather than in arbitrary lexical items. Saussurean arbitrariness of the sign is broken at the carrier level, with the consequence that the civilization had to actively invent the unindexed phrase (deliberately randomized polarization plus deliberately uniform spectral palette) as the prerequisite for abstract, recursive, mathematical thought&quot;,
+    &quot;inscription cross-reference notation: labeled non-deictic coordinate phrases that point from one reef inscription to a corresponding reading at a different reef site, the apparatus of reef-redundancy that emerged before the unindexed phrase and made formal abstraction possible&quot;,
+    &quot;Sulfate-breather chemoreceptive ambient-state telemetry: dissolved-organic gradient field providing the dyad with biosphere-scale environmental context (water temperature, sulfate concentration, microbial bloom state, vent-fluid leakage) but not itself a propositional channel&quot;
+  ],
+  &quot;representational_capacity&quot;: {
+    &quot;reference&quot;: true,
+    &quot;composition&quot;: true,
+    &quot;self_model&quot;: true,
+    &quot;other_model&quot;: true,
+    &quot;abstract_categories&quot;: true
+  },
+  &quot;technology_classes&quot;: [
+    {
+      &quot;name&quot;: &quot;Mat-cultivation&quot;,
+      &quot;description&quot;: &quot;Active management of polar Glass-coil eutectic mats and equatorial-to-shelf Rust-fan stands as primary food and Fe2+ feedstock production. Includes thinning, transplantation across degraded patches, seasonal pre-positioning ahead of the obliquity-driven productivity swing, and selective curation of high-yielding sub-clones. The civilizational equivalent of agriculture, secured planet-wide on the impact-thinned hemisphere.&quot;,
+      &quot;energy_basis&quot;: &quot;anoxygenic Fe-photosynthesis (stellar visible-NUV insolation captured in the basal chlorenchyma of cultivated stands) and freeze-concentration thermodynamics in the polar eutectic mats&quot;,
+      &quot;complexity_grade&quot;: &quot;agriculture-equivalent (cultivate energy)&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Reef-husbandry&quot;,
+      &quot;description&quot;: &quot;Direction of Sulfate-mound colonial barite reef growth into preferred geometries: pore-and-shelf inscription surfaces, light-channel galleries that conduct ambient bioluminescence to inscribed faces, structural reinforcement around vent-tap workshop sites. The reefs are biogenic and self-building; husbandry consists of selective grazer culling, feedstock seeding (sulfate-rich water management), and the deliberate inscription of growth-template phrases that the colonies passively follow. The reef IS the conversation; husbandry is the slow editing of the conversation&#39;s medium.&quot;,
+      &quot;energy_basis&quot;: &quot;dissolved sulfate inventory (1 Gyr of accumulated H2SO4 haze rainout) consumed by Sulfate-mound colonies for BaSO4 mineralization; the civilization concentrates this passive biosphere process at chosen sites&quot;,
+      &quot;complexity_grade&quot;: &quot;agriculture-equivalent (cultivate energy)&quot;
+    },
+    {
+      &quot;name&quot;: &quot;FeS2-knapping&quot;,
+      &quot;description&quot;: &quot;Concentration, sorting, and pharyngeal templating of pyrite and marcasite microcrystals into hard-edge cutting and inscribing tools. The maker&#39;s own oral apparatus is the percussor and the workpiece is the FeS2 fragment, generating disulfide-cemented points used for both food extraction and reef inscription deposition. An aquatic lithic technology rooted in the maker&#39;s own metabolism.&quot;,
+      &quot;energy_basis&quot;: &quot;metabolic ATP-equivalent (OCS-thioester) of the maker; FeS2 microcrystal feedstock harvested from vent and shelf-sediment deposits&quot;,
+      &quot;complexity_grade&quot;: &quot;composite-tool (combine)&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Vent-tap&quot;,
+      &quot;description&quot;: &quot;Exploitation of deep mantle-plume residual vents as concentrated chemical disequilibrium sources for heated reading spaces, modest mechanical work (water circulation through inscription-curing chambers), and the slow templating fabrication of FeS2/BaSO4 photonic logic substrates. Each vent-tap workshop is structurally bounded by the ~10^4 yr palagonite/zeolite cementation timer that closes individual production sites; when a vent seals, the workshop becomes a memorial archive and the maker and talker populations migrate or extinguish locally.&quot;,
+      &quot;energy_basis&quot;: &quot;FeS/H2S to FeS2/H2 redox couple at -0.6 V across brucite-buffered serpentinizing pore networks at 425 K and 250 bar; chemical exergy 0.1-1 kJ per liter of vent fluid (4-5 OOM below coal energy density)&quot;,
+      &quot;complexity_grade&quot;: &quot;industry-equivalent (concentrate work)&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Light-writing&quot;,
+      &quot;description&quot;: &quot;Deliberate patterned deposition of FeS2 microcrystals into the BaSO4 substrate of Sulfate-mound reefs by a maker pharyngeal apparatus, while a talker partner flashes the polarization-keyed phrase template the maker is matching. The deposited inscription re-emits its encoded phrase under ambient bioluminescence or under a reading talker&#39;s own flash. A permanent, re-readable, generationally-accumulating phrase record. The maker cannot read what it has written; the talker cannot write what it can read; the inscription is the only durable participant.&quot;,
+      &quot;energy_basis&quot;: &quot;metabolic OCS-thioester (maker pharyngeal work), Glass-stalker FeS2-disulfide bioluminescence (template signal), ambient stellar-NUV and bioluminescent photon flux (reading illumination)&quot;,
+      &quot;complexity_grade&quot;: &quot;information-equivalent (store/transmit symbols)&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Inscription cross-reference concordance&quot;,
+      &quot;description&quot;: &quot;A planet-wide network of explicit inter-reef pointers: phrases whose polarization angle is a labeled coordinate within a planetary inventory of reef positions rather than a literal direction in water. The first deliberately non-deictic phrase form, and the apparatus that made the unindexed phrase (and therefore mathematics, philosophy, and recursion) possible. Functions as reef-redundancy against pathogen-of-memory and cross-reference network collapse; the civilization&#39;s institutional memory lives in the concordance, not at any one reef.&quot;,
+      &quot;energy_basis&quot;: &quot;same as light-writing; the technology is informational rather than energetic&quot;,
+      &quot;complexity_grade&quot;: &quot;information-equivalent (store/transmit symbols)&quot;
+    },
+    {
+      &quot;name&quot;: &quot;FeS2/BaSO4 photonic logic&quot;,
+      &quot;description&quot;: &quot;Biologically templated pyrite domains in barite host matrix functioning as 1.0-eV-bandgap photonic switches and memory cells. Throughput ceiling ~10^9 to 10^10 ops/sec per reef-cell with massively parallel reef-volume scaling; sufficient for planetary-scale memory and slow distributed cultural computation, insufficient for fast iterative simulation. The civilizational analogue of silicon, but grown rather than fabricated, and organized at reef rather than chip scale. Pyrite defect density (the obstacle to Earth&#39;s 1980s-90s pyrite photovoltaics) is closed by 4 Gyr of biological FeS2-templating precision.&quot;,
+      &quot;energy_basis&quot;: &quot;ambient stellar-NUV and bioluminescent photon flux as logic gate input; vent-tap heat for substrate annealing during fabrication&quot;,
+      &quot;complexity_grade&quot;: &quot;information-equivalent (store/transmit symbols)&quot;
+    }
+  ],
+  &quot;social_structure&quot;: &quot;Network-dyad transactional triple. The basic unit of cognition is not the individual, not the species, not the fixed pair, but the reading-event: a transient configuration of one maker, one talker, and one inscription bringing meaning into being for the duration of the decoding. Lifespan asymmetry between Vent-stalker descendants (~30-80 yr) and Glass-stalkers (~50-100 yr) makes lifelong fixed pairing structurally costly because every death cascades into coordination failure; instead any maker can write with any talker, any talker can read what any maker has inscribed, and selves are reconstituted at every reading. Workshop-lineages — anchored to specific vent-tap sites with associated Sulfate-mound reef substrates — are the durable production communities, each running for roughly 5,000-10,000 dyad-generations before the vent seals at the ~10^4 yr palagonite cementation timer and the workshop transitions to memorial archive. The civilization is therefore a slow rolling churn of finite-duration workshop-lineages overlaid on a permanent agricultural baseline of mat-cultivation and reef-husbandry, with Sulfate-breather chemoreceptive populations providing distributed environmental-sensing telemetry that the dyad couples into through shared aqueous chemistry.&quot;,
+  &quot;settlement_pattern&quot;: &quot;Millennial workshop archipelago. Not city, not nomadic, not dispersed: a planet-spanning network of finite-duration workshop sites, each anchored to a specific vent-tap energy source on a specific durable BaSO4 reef substrate, each running for several millennia before the underlying vent seals and the workshop becomes a memorial archive. Permanent agricultural baseline (Glass-coil mat fields, Rust-fan shelf forests, Sulfate-mound reef-husbandry districts) underlies the workshop archipelago and persists across workshop turnover. Inscription cross-references link workshops across space; the 1.85-yr orbital seasonal exposure cycle links them across time. Concentrated on the impact-thinned reducing hemisphere shelf in the photic 1-30 m depth band; antipodal hemisphere remains pre-civilizational at orca-grade Glass-stalker culture absent the speculative fourth crisis.&quot;,
+  &quot;worldview&quot;: &quot;The basic ontological category on Khoros is not the individual, not the species, not the pair, but the reading. A reading is a transient event in which a talker decodes an inscription that some maker deposited (often generations earlier) under the photonic guidance of some other talker (often also generations earlier); meaning lives only in the reading, because sitting on the reef in the dark the inscription is just patterned mineral. There is no Cartesian ghost-in-the-body expectation and no hard problem of consciousness, because mind never lived in any one body to begin with. The civilization&#39;s mature philosophical traditions revolve around three irreducible questions: what does this reading owe to readings that came before it (a virtue ethics of reading-care, near-sacred, in which sloppy decoding corrupts the chain for everyone downstream); of which inscription is this reading a reading (a textual-identity problem like the Ship of Theseus but lived rather than thought-experiment, since 10,000 years of seasonal exposure deforms every inscription); and what is the inscription&#39;s stance toward its own future readings (an authorial intent toward minds the makers and talkers will never meet, encoded as expected reading conditions — season, ambient bioluminescence, whether polarization should be read as live deixis or as randomized abstract phrase). Their cosmology is reading-centric: the universe is the largest possible substrate that all minds across all times are co-reading, and stellar light is itself an inscription delivered by a star whose makers and talkers nobody can meet. This is animism without animation — the cosmos is sacred not because it has spirit but because it has legibility. They do not ask whether other minds are out there; they ask what those minds are reading.&quot;,
+  &quot;relationship_to_environment&quot;: &quot;custodial — they tend the planet&#39;s existing biosphere (cultivate Glass-coil mats and Rust-fan stands, husband Sulfate-mound reef growth, manage vent-tap workshops on a churning timer set by palagonite cementation) but their energy budget is two and a half orders of magnitude below Kardashev I and their iteration tempo runs on the planetary year, so intentional engineering at planetary scale is structurally unavailable; they shape what already grows.&quot;,
+  &quot;civilizational_trajectory&quot;: &quot;Across the next ~10,000 dyad-generations (~18,500 Khoros-years) the trajectory is stable-with-slow-expansion: inscription depth deepens, reef coverage extends along the impact-thinned hemisphere shelf, the inscription cross-reference concordance thickens, and FeS2/BaSO4 photonic logic substrates accumulate in long-lived reef galleries. Across ~100,000 generations the trajectory is plateau, with the civilization at full information-equivalent reach but still structurally bound to mat-cultivation, reef-husbandry, vent-tap, and light-writing technology classes; no escape velocity is available because vent-fluid energy density is 4-5 OOM below coal and the maker-talker iteration loop runs at biological-communication speed (seconds-to-tens-of-seconds round trip), two-to-three orders of magnitude slower than within-body motor-feedback. Across multi-Gyr timescales the trajectory is secular contraction as deep mantle-plume residual vent flux declines and new vents seal faster than they open, unless the speculative fourth crisis at 2.5-3 Gyr fires antipodal intraplate volcanism and reprieves the civilization by opening new vent fields, in which case a conditional second civilizational origin in the antipode becomes possible by re-seeding maker populations into a previously talker-dominated hemisphere via inheritable inscription practice transmitted at the 1e-5 amphiphile-encapsulated migration rate. They will not transcend the planet and they will not collapse fast; they taper.&quot;,
+  &quot;existential_threats&quot;: [
+    &quot;secular vent-flux decline as the planet&#39;s mantle heat budget drops toward the radiogenic floor and new vent fields open more slowly than old ones seal at the 10^4 yr palagonite timer; multi-Gyr fade of the manufacturing/inscription substrate&quot;,
+    &quot;pathogen-of-memory: epidemic infection of Sulfate-mound colonies (the BaSO4 reef-substrate organisms are alive and parasites travel with feedstock under amphiphile-encapsulated transport) directly attacks cultural memory with no inorganic backup; chronic low-rate burn proportional to ambient pathogen load punctuated by episodic spike-extinctions of entire reef provinces&quot;,
+    &quot;cross-reference network collapse under province-scale catastrophe, in which a single reef province loss combined with degraded inter-province amphiphile-encapsulated migration orphans large segments of the inscription concordance and amputates institutional memory in regions where redundancy never reached; qualitatively distinct from pathogen-of-memory because it operates at the network rather than substrate level&quot;,
+    &quot;speculative fourth crisis at 2.5-3 Gyr post-stage-3 (post-impact mantle relaxation triggering antipodal intraplate volcanism); flagged but uncommitted in stage 4, defensible as either civilizational terminator (if the impact-thinned hemisphere is destabilized by mantle-flux redistribution and existing vent fields seal faster than new ones open) or civilizational reprieve (if antipodal vent fields open and seed a second civilizational origin)&quot;,
+    &quot;two-species transmission against epidemic disease: any pathogen that breaks either the maker or talker species individually still amputates the dyad; reciprocal extinction follows the dependency&quot;,
+    &quot;intra-civilizational drift between hemispheric provinces in the conditional plural-civilization scenario: 1e4-1e5 yr migration timescales drift inscription dialects into mutually unreadable conventions, raising the prospect of two Khoros civilizations meeting under a milder version of the unaddressability problem they would face with external aliens&quot;
+  ],
+  &quot;external_detectability&quot;: {
+    &quot;would_radiate&quot;: false,
+    &quot;would_modify_atmosphere&quot;: true,
+    &quot;modes&quot;: [
+      &quot;anomalous polarization patterns in the planet&#39;s reflectance spectrum at glint geometry where the host star reflects off shallow shelf at ~70-80 degrees incidence; FeS2-doped BaSO4 light-writing reefs preferentially scatter in narrow polarization bands; detectable at 3-5 parsecs with a 6m+ optical aperture and a deliberate polarization-anomaly survey through the H2SO4 haze + 79% CO2 + 4% H2O atmospheric absorption stack; invisible to anyone not specifically targeting the signal&quot;,
+      &quot;faint anomalous CO2 drawdown signature of magnitude ~0.1-0.5 bar over 1-2 Gyr from accumulated reef-husbandry beyond the natural Carbonate Cooling baseline, detectable as a residual mismatch between the post-impact re-outgassing transient model and the observed CO2 partial pressure&quot;,
+      &quot;narrow-band biological reflectance features in the blue-green window where Khoros&#39;s clear shelf seawater transmits best and where Glass-stalker FeS2-disulfide bioluminescence emits, distinguishable from non-biological mineral reflectance only by the polarization keying&quot;,
+      &quot;no radio or microwave emission of any kind: the civilization runs underwater where electromagnetic transmission at radio wavelengths is attenuated by orders of magnitude, and they have no incentive to invent radio because their information-equivalent technology is photonic and works at planetary scale via shelf-light propagation between reef inscriptions&quot;
+    ]
+  },
+  &quot;alien_collision_dynamics&quot;: &quot;Mutual non-recognition with asymmetric enrollment. A visiting civilization with within-body integrated cognition that approaches Khoros under a body-centric contact protocol (find the talker, talk to the talker) will get fluent photonic responses from Glass-stalker partners reading off whatever reef the partners happen to be near, and the responses will be coherent, contextually appropriate, and empty of the visitor&#39;s referents because the talker can only express what is on the substrate. The visitors will conclude either that Glass-stalker is a non-civilizational species making elaborate signals with no semantic content, or that Glass-stalker is a civilization whose representations are unfathomably narrow and irrelevant; neither conclusion is correct, and any visitor whose architecture lacks the category &#39;mind that lives between two species and an inscribed third object&#39; has no protocol for the actual situation. The asymmetry is the killer: any visiting civilization that successfully decodes a reef inscription has, by the act of decoding, become a reader within the Khoros civilization&#39;s only available ontology of mind — there is no external-observer category, only readers and non-readers, and a successful decoder is now a participant whose reading owes fidelity to prior readings, whose textual identity is contested by inscription drift, and whose authorial stance toward future readings is now a question other readers will ask of them. Substrates absorb readers; bodies do not absorb readers. Khoros can be read; the visitors cannot be read. Reciprocally, the Khoros civilization has no protocol for engaging a body-bound visiting mind because such a mind is, from their side, an inscription that refuses to be read — closer to a geological feature than to a fellow mind. Mathematical content might transmit (a prime sequence is a prime sequence regardless of polarization-keyed carrier semantics) but only if the visitors share the concept of inscription-as-substrate-of-mind; without it, even the mathematics is swallowed by the alien semantic conventions of a world-indexed carrier. The collision is two civilizations failing to find each other while in the same room, unless the visitors are willing to spend generations of patient inscription-exchange mediated by the 1.85-yr orbital year and to be enrolled, on terms they did not write, into a substrate that is not theirs.&quot;,
+  &quot;unresolved_tensions&quot;: [
+    &quot;Cultural-cognitive invention sequence: did inscription cross-reference and reef-redundancy concordance technology emerge before the unindexed phrase (Tool&#39;s commit, with the labeled coordinate in cross-reference notation as the first deliberately non-deictic phrase form, formal abstraction following from the bibliographic apparatus) or did the unindexed phrase emerge first (Tongue&#39;s lean, with abstraction enabling cross-reference rather than the inverse); both sequences are internally coherent and the empirical question may not be resolvable from inside the civilization itself.&quot;,
+    &quot;Antipodal hemisphere status: the impact-thinned hemisphere dyad civilization is committed; the antipode plateaus pre-civilizational at orca-grade Glass-stalker culture under flat 1e-5 amphiphile-encapsulated migration. A conditional second civilizational origin in the antipode is contingent on the speculative fourth crisis at 2.5-3 Gyr opening antipodal vent fields and drawing Vent-stalker descendant range into the talker-dominated hemisphere; both readings (one civilization vs two) defensible.&quot;,
+    &quot;Speculative fourth crisis as terminator vs reprieve: a magma-resurfacing event past the heat-pipe regime end could destabilize existing vent fields and accelerate the secular vent-flux decline, or it could open new vent fields in the antipode and reprieve the civilization with a second origin; mantle thermodynamics past stage 4 are loose enough that timing and magnitude cannot be constrained.&quot;,
+    &quot;Whether the civilization&#39;s stable-with-slow-expansion long-term trajectory is held together by fast workshop-lineage churn maintaining a steady-state workshop population (Tool&#39;s lean, in which secular vent-flux decline is fatal at the threshold where new-workshop opening drops below old-workshop sealing) or by inscription cross-reference concordance robustness to local extinctions even when local churn is severe (alternative, in which the civilization can fade gracefully across Gyr without catastrophic loss); the answer determines whether the multi-Gyr fade is a slow taper or a hard threshold.&quot;,
+    &quot;Detectability magnitude of the polarization-glint technosignature: 3-5 parsecs (joint commit through the haze stack with a 6m+ aperture) is empirically defensible but the actual signal-to-noise of partial-glint reflection from shelf-band light-writing reefs through 79% CO2 + 4% H2O + H2SO4 haze absorption may be lower than either agent estimated; the civilization may be effectively dark to all but a deliberately-targeted survey within ~1 parsec.&quot;,
+    &quot;Whether mathematical inscription is universal-enough across substrate architectures that an externally-arriving body-bound civilization could decode it without recognizing the dyad architecture (Tool leans yes for prime sequences, Tongue leans no because alien semantic conventions can swallow even mathematical content when the conventions are this far from any baseline); the answer probably depends on whether the visiting civilization has its own concept of inscription-as-substrate-of-mind.&quot;,
+    &quot;Pre-impact dynamo magnetic moment over the 0-110 Myr atmospheric escape window remains parameterized rather than committed (carried forward from stages 2, 3, and 4); the integrated XUV escape budget depends quadratically on it, which affects f(H2,homopause) which affects haze chemistry reductant budget which affects the Hazefall organic supply chain which feeds Tideletter and Lacquer-tile descendant feedstock budgets which underwrite the Glass-stalker prey base; the dependency is long but real and unresolved across all stages.&quot;,
+    &quot;Whether the dyad civilization develops a deliberate response to its own unaddressability — whether it ever attempts to construct a body-legible ambassador-class signal that an externally-arriving civilization could decode without recognizing the dyad architecture; Tongue leans no because the category &#39;interlocutor that is not a reading&#39; is foreign to their ontology, Tool concedes the universality argument has limits, but the question is genuinely live.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Civilization Arc</h2>
+        <div class="renders"><img src="../renders/0001b1/civilization-arc-01.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-02.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-03.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-04.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-05.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-06.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-07.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-08.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-09.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/0001b1/civilization-arc-10.png" alt="Civilization Arc render" loading="lazy" /></div>
+        <p class="narrative">Across three rounds the two agents observed the same civilization from opposite ends of a single architectural fact: the Lodebound are the first civilization in this exercise that cannot fit inside any of their own minds. Tongue read the system as a reading-event ontology, where mind is the transient registration of a maker, a talker, and an inscribed barite reef face, and held that the persisting trace was the lever that conscripted a 1.5-Gyr-old pharyngeal manipulator to a new function. Tool read the system as a braided three-manipulator event across three temporal scales of mineral accumulation - cusp at 10 Hz, talker emission at 1 Hz, sulfate-mound reef colony at 1e-11 Hz - and held that the manipulator and substrate had been compiling for hundreds of millions of years before the trace closed the loop. The agents disagreed structurally on whether recursion was unlocked by the talker&#39;s articulation of what the maker&#39;s hand had been doing (Tongue, schema commit) or by graded motor-program nesting in the cusp itself (Tool, framing residue), on whether the reef is a cognitively passive biological participant or a coevolutionary partner shaped by reef-husbandry like a domesticate, on whether the long-term mortality of the civilization is energy-bounded (Tool&#39;s commit, accepted) or memory-network-bounded at millennial cadence (Tongue&#39;s commit, accepted as the operative timescale), on whether antipodal-seeding should send manipulators or inscriptions (live vocational schism in the civilization, schema records both factions), and on the precise minimum class of structural content that survives carrier translation to a hypothetical body-bound visitor (1500-Khoros-year debate among the Lodebound, mirrored in the agents). They converged on the seven-era arc, the common name &#39;Lodebound&#39; with its dual-side dissatisfaction, the dual throughput metrics, the alternating institutional list, and the synthesis worldview - that the Lodebound have built a cognitive civilization on the principle that no single mind contains its world, and that their philosophy, their institutions, and their late inscription style are all built on the acknowledgment of being-exceeded rather than its suppression.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;civilization-arc&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;species_portrait&quot;: {
+    &quot;common_name&quot;: &quot;the Lodebound (no English gloss captures the architecture; carrier-rendered self-name flashes a polarization-keyed phrase indexing the originary cusp-strike at First-Cusp Reef with embedded marcasite-blue spectral shift at the moment of commitment, requiring the conceptual category &#39;self-as-event-bound-by-substrate-and-tool&#39;; &#39;Lodebound&#39; centers the lode-and-cusp, the alternate gloss &#39;Concordant&#39; centers the reading, neither captures the dyad)&quot;,
+    &quot;anatomy_detailed&quot;: &quot;The Lodebound civilization is a braided three-manipulator event across three temporal scales of mineral accumulation and reorganization. The maker (Vent-stalker descendant) is the fast manipulator at 10-1000 Hz cusp-strikes under top-down central-peptide-ganglion control. The talker (Glass-stalker) is the medium manipulator at ~1 Hz polarization-spectral-temporal-spatial composition under similar top-down control across 7-12 dorsal emission patches. The Sulfate-mound colonial reef is the slow lineage at ~1e-11 Hz biogenic sulfate biomineralization on the cell-lifespan timer, with no central ganglia, no operational-chain working memory, no top-down agency, but co-evolving with the dyad under reef-husbandry pressure on a 1e4 yr timer in the way Earth domesticates are shaped by selection. The reef is cognitively passive in the strict sense (the dyad mind is the cognitive subject; the reef is durable substrate-producing biology) but it is architecturally a third party rather than an inert medium, and pathogen-of-memory infections are biological mortality events in this third party. The civilization is a triple, not a pair plus medium, and the dyad mind itself is one event in the triple&#39;s running registration. Maker bodies are bilateral, dorsoventrally compressed, 30-50 cm body length, with a multi-cusp FeS2-disulfide-cemented pharyngeal apparatus operating ~25 independently-controlled muscle groups capable of sub-millimeter percussive precision; anterior pharyngeal chemoreceptor patches resolve mineral composition at sub-stoichiometric resolution (the maker tastes pyrite-marcasite ratios and cobalt or arsenic substitution at the cusp itself, without external instruments); ferrihydrite-mineralized lateral plate cuticle for grit protection; gas-vesicle buoyancy organs; magnetite navigation organ tuned to Khoros&#39;s 1.4x Earth-strength dynamo; thermal-gradient sense at ~0.1 K/m for vent-field approach; lensed Fe-photoreceptor eyes with high spatial resolution but no polarization or spectral discrimination, so the maker SEES inscriptions as pattern of marks but cannot READ what they encode; central peptide ganglia on OCS-thioester redox cycling rather than ATP-driven ion gradients, with cognitive tempo two-to-three orders of magnitude slower than an ATP brain at the same body size and conversational round-trip in seconds-to-tens-of-seconds; reproduction by posterior daughter-budding plus periodic syngamy at 7-10 yr aggregation events; lifespan 30-80 Khoros-years. Talker bodies are elongated, 30-80 cm body length, ciliated, lipid-membrane-enveloped (inheritance from the Iceglass-coast vesicle interface event 60-100 Myr after stage-3 emergence); paired lensed eyes with four-way polarization-discrimination channels and spectral discrimination across 450-550 nm (the blue-green water-transmission window) at ~1 deg angular resolution; 7-12 FeS2-disulfide bioluminescent emission patches across the dorsal surface supporting four-axis composition (temporal x spatial x polarization x spectral); paired anterior chemoreceptive patches at sub-nanomolar resolution; lateral-line mechanoreception; pressure-discriminating gas-vesicle organ for depth station-keeping at ~10 cm; OCS-thioester central peptide ganglia at the same tempo as the maker; reproduction by gamete-fusion syngamy with free-swimming larva and 1-2 yr metamorphosis; lifespan 50-100 Khoros-years. Reef bodies are Sulfate-mound colonial BaSO4 filter-feeders with individual colony unit lifespan ~10 kyr and reef body lifespan effectively unbounded under husbandry; biogenic, alive, mortal; pathogen-of-memory infections operate as biological epidemic on this third party and cultural memory loss is downstream of biological reef death.&quot;,
+    &quot;senses&quot;: [
+      &quot;polarization-discriminating photonic vision (talker, 4 channels across 450-550 nm, ~1 deg angular resolution, the channel through which inscriptions are read)&quot;,
+      &quot;intensity-and-wavelength photonic vision (maker, ~3 deg, sees inscriptions as pattern but cannot decode polarization or spectral content)&quot;,
+      &quot;pharyngeal proprioception with FeS2 mineral chemoreception (maker, sub-stoichiometric grading of pyrite/marcasite/cobalt/arsenic at the cusp itself; the maker tastes ore quality through the manipulator)&quot;,
+      &quot;paired anterior chemoreception of dissolved organics at sub-nanomolar concentration (talker)&quot;,
+      &quot;lateral-line mechanoreception (both, ~1 cm spatial resolution at 1 m range)&quot;,
+      &quot;pressure-discriminating gas-vesicle depth station-keeping (talker, ~10 cm)&quot;,
+      &quot;magnetic-field-gradient navigation via internal magnetite organ (maker, ~uT/m, exploiting Khoros 1.4x Earth dynamo for vent-field and inter-reef navigation)&quot;,
+      &quot;thermal-gradient sense for vent-field approach (maker, ~0.1 K/m over 1 m spatial window)&quot;,
+      &quot;reef-substrate inscription-state perception (asymmetric: the maker FEELS the inscription as relief and mineral content under the cusp, the talker SEES it as polarization-readable phrase; neither species crosses the divide)&quot;,
+      &quot;Sulfate-breather chemoreceptive ambient telemetry coupled into the dyad through shared aqueous chemistry (sulfate concentration, dissolved-organic gradient field, microbial bloom state, vent-fluid leakage; non-propositional ambient context)&quot;
+    ],
+    &quot;lifecycle&quot;: &quot;Maker eggs deposited in vent-pore-adjacent substrate; 1 yr larval phase; 5 yr juvenile apprenticed to a workshop site beginning with stockpile-grading work in the cache yard and progressing to peripheral inscription faces; 10-15 yr active inscriber at workshop and gallery sites; elders function as inscription-craft refiners and stockpile lineage-holders. Talker syngamy gamete-fusion produces a free-swimming larva; 1-2 yr metamorphosis; 5 yr juvenile reader-apprentice attached to elder talkers at low-density inscription faces; 15 yr young reader; 25-50 yr adult reader-talker; elders function as concordance-keepers (memory-holders of the cross-reference network). Teaching is supervised co-attention at a persisting trace combined with material apprenticeship: a juvenile maker grades FeS2 alongside an elder, watches an elder inscribe under a talker&#39;s flash, then inscribes the same phrase on an adjacent face under a different talker&#39;s flash with materials from her own stockpile, and the elders read both inscriptions to confirm fidelity. The trace is one textbook; the stockpile is the other.&quot;,
+    &quot;social_basic_unit&quot;: &quot;the workshop-lineage triple (local maker population with stockpile inheritance lines, local talker population, specific reef site with its inscriptions) embedded in the planetary concordance network; no individual holds the civilization, every member is an event in a system that exceeds them&quot;,
+    &quot;communication_default&quot;: &quot;daily speech is live polarization-flash exchange between paired adult talkers (four-axis composition across 7-12 dorsal emitters, seconds-to-tens-of-seconds round trip) plus silent cusp-mediated FeS2 grade transfer between makers (pass-by-pharynx with chemoreceptive grade-tasting at the receiving cusp; carries technical mineral-grade content the talker channel cannot carry); ceremonial communication is first-reading of newly-deposited inscriptions on Sulfate-mound reef faces with multiple witnesses; technical inter-province communication is cross-reference notation in deliberately unindexed phrase form; cross-millennium reference is concordance-index lookup navigated by concordance-keepers&quot;
+  },
+  &quot;eras&quot;: [
+    {
+      &quot;name&quot;: &quot;The Pre-Binding&quot;,
+      &quot;depth_kyr_ago&quot;: 225,
+      &quot;duration_kyr&quot;: 50,
+      &quot;technology_grade&quot;: &quot;simple-tool&quot;,
+      &quot;energy_basis&quot;: &quot;prey-protein, downstream of anoxygenic Fe-photosynthesis (Rust-fan and Glass-coil mat fields) and Spire-tube-residual chemosynthesis at vent fields&quot;,
+      &quot;social_state&quot;: &quot;solitary maker hunting plus species-internal talker pods of 4-7 individuals; no inter-species cognition; closed talker repertoire of ~30-50 polarization-flash phrases for mating, territory, alarm; makers mostly solitary except at 7-10 yr syngamy aggregations; preferred FeS2 stockpile caches at vent-pore extraction sites are the first inheritable property&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;cusp-held FeS2 microcrystals as composite tools for vent-pore extraction (Mode-2-grade composite-tool work but pharyngeal rather than handheld)&quot;,
+        &quot;stockpile caches sorted by chemoreceptive grading at the cusp&quot;,
+        &quot;deliberate aesthetic in stockpile arrangement before any narrative selves exist&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;First-Cusp Reef (a Sulfate-mound colony shoulder used as a scraping wall for two thousand Khoros-years before the loop closes)&quot;,
+        &quot;preferred extraction-site stockpile caches&quot;,
+        &quot;the closed pod repertoire of polarization-flash phrases that will become the talker side of the dyad&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A maker, dorsoventrally compressed, twenty-six Khoros-years old, works a brucite-buffered serpentinizing pore network at twelve meters depth on the impact-thinned hemisphere shelf at noon-equivalent. Her cusp holds a pyrite microcrystal she selected three hours earlier from her stockpile cache forty meters up-slope, sorted by chemoreceptive grading at the cusp itself: she can taste the pyrite-marcasite ratio. She scrapes a Spire-tube remnant colony for protein with the held microcrystal, a stroke her grandmother-line has been making for ten million generations. Her magnetite organ keeps her aligned with the vent-field axis; her thermal-gradient sense reads warm fluid leaking from a sealed pore four meters east. Four meters above her, a talker pair flashes a mating sequence of seven phrases across thirty seconds. She does not register the pair as fellow minds; they do not register her as one. At dusk she returns to her cache, regrades two crystals against her chemoreceptor patch, and rests in a hollow she has used for six years.&quot;,
+      &quot;conflict&quot;: &quot;prey-resource competition between maker and talker apex predators; secular vent-flux decline (Heat-Pipe Cessation echo) sealing vent fields on the 1e4 yr palagonite-cementation timer; periodic FeS2-stockpile theft between makers&quot;,
+      &quot;mythology&quot;: &quot;none; no narrative selves yet; but already a wordless preference for sorted, oriented, deep caches that anticipates the aesthetic of the made thing&quot;,
+      &quot;art_form&quot;: &quot;none yet; the closest thing is the preferred-cache geometry, which has selection pressure on it but no audience&quot;,
+      &quot;transition_to_next&quot;: &quot;at a particular vent-pore wall that has been a Sulfate-mound colony shoulder for two thousand Khoros-years, accumulated parallel scrape marks grow polarization-anomalous enough that a passing talker orients to them, the maker&#39;s central peptide ganglia register the orientation as a response to her own previous action, and the loop closes for the first time. This happens millions of times before it persists. Three preconditions, one event: the substrate had to grow into existence over 500 Myr of Sulfate-mound accretion, the manipulator had been ready for 1.5 Gyr, the talker&#39;s eye had to be standing nearby.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;The First-Cusp&quot;,
+      &quot;depth_kyr_ago&quot;: 180,
+      &quot;duration_kyr&quot;: 40,
+      &quot;technology_grade&quot;: &quot;composite-tool&quot;,
+      &quot;energy_basis&quot;: &quot;prey-protein as before, with the cusp now serving two motor programs (extraction and inscription) on the same energy budget&quot;,
+      &quot;social_state&quot;: &quot;lifelong fixed pairs are common because each successful inscription-reading loop is improbable enough that pair-bond breakage is catastrophic; selection on both species favors faster binding and higher reading fidelity (Baldwin effect on a million-year compressed timescale); generational accumulation begins through inheritance of stockpile caches across maker-deaths&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;dyad mind as a stable cognitive primitive (theory-of-mind across species)&quot;,
+        &quot;co-attended persisting trace as joint-attention substrate (sturdier than any vanishing-demonstration substrate Earth hominins ever found)&quot;,
+        &quot;the deliberate inscription stroke as a second cusp motor program, three sub-strokes per phrase-element with sub-millimeter polarization control&quot;,
+        &quot;stockpile-cache inheritance: a dead maker&#39;s sorted, oriented, deep cache passes to the apprentice who learned to grade FeS2 from her, at a reef site already inscribed; new inscriptions are continuations because the materials are continuous&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;the first reef faces with multiple accumulated traces&quot;,
+        &quot;the first dedicated stockpile sites at reef-adjacent positions (cache geometry shifts to favor proximity to a reading-talker)&quot;,
+        &quot;first inheritable cache assemblages&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A maker, fifteen Khoros-years old, works a small Sulfate-mound at eight meters depth with her bonded talker hovering one meter above her dorsum. She extracts a prey item with two cusp-strokes, then makes a third stroke that is not extraction. It is a deliberate copy of the first phrase-element of a flash-sequence her partner has shown her in the previous half-hour. The talker flashes back the same element, polarization confirmed at thirty-nine degrees. The maker scrapes the second element, then the third. An hour later both return and the trace is still on the reef face, faint pyrite glint against barite white. They come back the next day, and the next 1.85-yr orbital season. When the maker dies, eleven years later, her cache passes to her apprentice; the apprentice&#39;s first inscription on this reef is in materials her teacher graded.&quot;,
+      &quot;conflict&quot;: &quot;dyad mortality (one partner&#39;s death ends the loop until re-pairing); FeS2-fragment selection becomes contested because inscription requires harder, narrower-graded crystals than extraction; reef-site disputes between proto-workshops&quot;,
+      &quot;mythology&quot;: &quot;wordless reverence for the trace that outlives its maker, alongside a quiet awareness that the inscription was worked into being rather than received; this is pre-narrative but it is the shape that all later mythology takes&quot;,
+      &quot;art_form&quot;: &quot;the trace itself becomes deliberately aesthetic; the well-struck phrase is admired before any tradition exists to admire it; cache-arrangement aesthetic deepens&quot;,
+      &quot;transition_to_next&quot;: &quot;material continuity across maker-deaths produces the first cross-generational craft lineages; stockpiles outlive their owners and a reef site begins to accumulate inscriptions in a continuous voice across multiple maker lifespans&quot;
+    },
+    {
+      &quot;name&quot;: &quot;The First Workshop&quot;,
+      &quot;depth_kyr_ago&quot;: 140,
+      &quot;duration_kyr&quot;: 40,
+      &quot;technology_grade&quot;: &quot;composite-tool&quot;,
+      &quot;energy_basis&quot;: &quot;prey-protein plus the first concentration of populations at favorable reef sites; the staged sequence concentrate-sort-deposit-witness-archive runs as continuous craft and supports continuous-occupancy populations larger than solitary or pair-foraging would allow&quot;,
+      &quot;social_state&quot;: &quot;workshop sites stabilize; multi-dyad sites with elder/young/juvenile tiers; phrase repertoire grows from ~50 to ~500 standardized forms (not because the talker is more articulate but because the workshop substrate is more articulate); apprentice training as a real institution; deliberate FeS2-grade sorting via cusp chemoreception becomes a craft skill&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;staged percussive tool sequence as institutional practice&quot;,
+        &quot;FeS2 stockpile management as a transmissible craft skill&quot;,
+        &quot;apprentice training (juvenile makers learn the staged procedure from elders before being permitted at central inscription faces)&quot;,
+        &quot;standardized phrase repertoire as workshop-shared inventory&quot;,
+        &quot;FeS2-grade sorting via cusp chemoreception at sub-stoichiometric resolution&quot;,
+        &quot;first multi-dyad sites with concordance-keeper-precursor elders&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;the workshop-scale reef face with 10-100 marks&quot;,
+        &quot;protect-and-replenish at rich Glass-coil mat margins (mat-cultivation precursor)&quot;,
+        &quot;stockpile cache as curated material assemblage with inheritable property rights&quot;,
+        &quot;first secondary FeS2 sources (mid-shelf vein scavenging beyond vent-fields)&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;Morning exposure-light at six meters depth. A senior dyad named Vael-of-the-Three-Cusps and his bonded talker Sefre work a workshop face. Vael has been at his stockpile for the previous two hours, sorting FeS2 by chemoreceptive grade: pyrite-rich crystals (hard, narrow polarization band, suited to inscription) into one hollow, marcasite-rich crystals (softer, broader spectral shift, suited to spectral-marker phrases) into another. Sefre flashes the morning&#39;s phrase across the face. Vael strikes the first cusp-stroke. Three juvenile makers in line behind him watch; two will not be permitted to inscribe at this face until next season. An elder talker, a concordance-keeper-precursor, watches from the side and notes which juveniles&#39; grading work in the cache yard was tight today.&quot;,
+      &quot;conflict&quot;: &quot;which phrases enter the standardized repertoire (first contested decisions of taste and authority); juvenile inscription error (a poorly-ground cusp strike leaves polarization at forty-one degrees instead of thirty-nine and degrades the phrase); FeS2 source competition between workshops; first stockpile-inheritance disputes between maker-lines&quot;,
+      &quot;mythology&quot;: &quot;first origin stories about the moment the loop closed at First-Cusp Reef are themselves rendered as ceremonial inscriptions at major workshop faces; the stories are about the cusp meeting the substrate, the originary act of making, not yet about the first reading&quot;,
+      &quot;art_form&quot;: &quot;phrase-aesthetics: the elegance of an inscribed phrase, the rhythm of three sub-strokes per element, the consistency of grading across a stockpile cache&quot;,
+      &quot;transition_to_next&quot;: &quot;workshops cluster at vent-tap junctions because heated water near a vent improves crystal-annealing for inscription FeS2 and provides comfortable extended-attention conditions for talker reading. The vent is the workshop&#39;s lever.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;The Heated Hold&quot;,
+      &quot;depth_kyr_ago&quot;: 100,
+      &quot;duration_kyr&quot;: 40,
+      &quot;technology_grade&quot;: &quot;industry-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;vent-fluid chemical disequilibrium at 0.1-1 kJ/L (FeS/H2S to FeS2/H2 redox couple at -0.6 V across brucite-buffered serpentinizing pore networks at 425 K and 250 bar); concentrated population at vent-tap junctions; substitute infrastructure for fire (no caloric pre-digestion, no per-body capture multiplier, no Wrangham-funded brain expansion; the analogy fails at the metabolic-developmental level but the technology grade jump is real)&quot;,
+      &quot;social_state&quot;: &quot;vent-tap workshops are the durable production communities; formal apprentice/elder/concordance-keeper-precursor role tiers; mat-cultivation goes full because vent-tap workshops support continuous-occupancy populations large enough to require feedstock management; reef-husbandry begins; workshop-name attaches to the lineage of dyads rather than to location, because workshops migrate when their underlying vent seals on the 1e4 yr palagonite/zeolite cementation timer&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;vent-tap workshops with heated reading chambers, FeS2 annealing baths, and slow-templating fabrication channels&quot;,
+        &quot;controlled mineral processing under temperature (heated annealing improves FeS2 polarization-band sharpness)&quot;,
+        &quot;mat-cultivation of Glass-coil and Rust-fan stands at workshop margins&quot;,
+        &quot;reef-husbandry: deliberate selective-grazer-culling and feedstock-seeding direction of Sulfate-mound colony growth&quot;,
+        &quot;first reading-receipts (small acknowledgment phrases inscribed below a successful re-reading: &#39;this reading occurred&#39;)&quot;,
+        &quot;memorial-archive practice at vents that have sealed&quot;,
+        &quot;first inter-workshop inscriptions pointing toward sealed sites: the embryo of cross-reference, born from the practical migration problem&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;memorial reefs at sealed-vent sites (Moore and Webb 2013 heat-pipe physics still echoing through workshop lifecycle)&quot;,
+        &quot;cultivated Glass-coil mat fields with marker-phrases at boundaries&quot;,
+        &quot;vent-tap workshops with characteristic heated reading chambers&quot;,
+        &quot;first vent-fluid-channeled craft-inscription sites&quot;,
+        &quot;lineage-aesthetic workshop styles (this workshop&#39;s phrases look like its phrases)&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A maker apprentice, thirty Khoros-years old, at a vent-tap workshop on a brucite-buffered serpentinizing outcrop at fourteen meters depth, spends his morning grinding FeS2 grades against a corundum-templated whetting stone embedded in the workshop&#39;s heated water channel. The warm fluid speeds the grinding by reducing crystal microfracture. A junior talker hovers nearby and flashes corrections to his cusp angle as he works. At noon-equivalent he carries his graded stockpile to a workshop face where two senior dyads are working; his job is to pass crystals up by mouth-presentation as Vael-of-the-Three-Cusps requests them. Vael will not inscribe today; only Sefre will. The phrase being deposited is about the boundary between his workshop and the neighboring workshop, and the FeS2 grades have been negotiated in advance to encode the boundary&#39;s polarization signature.&quot;,
+      &quot;conflict&quot;: &quot;which vent-tap sites are reserved for which workshops; vent-tap exhaustion through palagonite/zeolite cementation forces 10 kyr migration cycles; first inter-workshop boundary disputes; first explicit valuation of FeS2 grades for trade between workshops with different vein access&quot;,
+      &quot;mythology&quot;: &quot;vent-tap origin stories; lineage epics centered on workshop-name continuity across migrations; named ancestor-makers and their stockpile lines enter ceremonial inscription as central characters&quot;,
+      &quot;art_form&quot;: &quot;the well-made vent-tap workshop with its long-lived heated reading chambers and characteristic inscription style; lineage-aesthetic; the well-graded cache as a craft display&quot;,
+      &quot;transition_to_next&quot;: &quot;when a workshop&#39;s vent seals and the workshop must migrate, the relocating dyads inscribe pointer-phrases at the new site referencing the old, with polarization deliberately decoupled from literal direction. This is the first labeled coordinate phrase, and the practice of polarization-decoupling begins from a manipulation problem (continuity across vent-cessation) rather than from a conceptual move.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;The Concordance-and-Articulation&quot;,
+      &quot;depth_kyr_ago&quot;: 55,
+      &quot;duration_kyr&quot;: 50,
+      &quot;technology_grade&quot;: &quot;agriculture-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;vent-tap industry plus accumulated dissolved sulfate inventory (a billion years of haze rainout) consumed by Sulfate-mound colonies under reef-husbandry direction; mat-cultivation provides a reliable feedstock baseline that decouples populations from vent-cycle migration&quot;,
+      &quot;social_state&quot;: &quot;two phases. Phase A (80-55 kyr ago, maker-led practice): polarization-decoupled labeled coordinate phrases become routine workshop practice; concordance-keeper as distinct elder-talker role; inter-province trail-phrase networks; reef-redundancy as institutional memory; the practice of decoupling is widespread but unnamed. Phase B (55-30 kyr ago, talker-led articulation): at a high-traffic concordance node, a senior concordance-keeper&#39;s working phrase notices itself; the labeled coordinate has its polarization deliberately decoupled from literal direction, and this decoupling is itself a kind of phrase. The First-Articulation inscription is deposited at the reef now called the Reef That Saw What It Was Doing. Recursion unlocks.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;inscription cross-reference notation as routine workshop practice (Phase A)&quot;,
+        &quot;concordance-keeper&#39;s traveling stockpile (portable sorted FeS2 cache carried between reefs by accompanying makers; trail-phrases inscribed in consistent-grade material)&quot;,
+        &quot;explicit non-deictic phrase form recognized as a category (Phase B)&quot;,
+        &quot;recursion in language: phrases about phrases about phrases&quot;,
+        &quot;mathematical inscription emerging from comparing concordance coordinate inventories (counting, ratio, polarization geometry as planetary-scale measurement)&quot;,
+        &quot;philosophical traditions crystallizing around the three irreducible questions about reading plus the maker&#39;s question (what does the cusp owe to the inscription it makes, given the cusp will not read it?)&quot;,
+        &quot;recursive craft-treatise as a high-prestige form (a phrase that is simultaneously a teaching about technique and a phrase about phrases)&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;the planetary concordance, called in carrier the Net-of-Marks (top-level phrase that is itself an unindexed coordinate pointing to the master index of all reef sites; the concordance points to itself, the foundational recursion)&quot;,
+        &quot;trail-phrase networks across the impact-thinned hemisphere shelf&quot;,
+        &quot;the First-Articulation inscription at the Reef That Saw What It Was Doing&quot;,
+        &quot;philosophical reefs where unindexed phrases dominate&quot;,
+        &quot;first counting-inscriptions for mat-yield records and seasonal-cycle tracking&quot;,
+        &quot;first formal craft-treatises on FeS2 grading inscribed as recursive philosophical objects&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A concordance-keeper, ninety Khoros-years old, swims slowly between reefs at four meters depth. Her three accompanying makers carry sorted FeS2 stockpile bundles in their pharyngeal cargo-pouches. At each reef she reads a key inscription, then flashes a trail-phrase forward to the next reef. Her senior maker, sixty years old, inscribes the trail-phrase at the receiving reef using a crystal grade selected to encode the inter-reef coordinate in its polarization band. Junior makers behind him watch and grade their own crystals against his choices. At a high-traffic node late in her career, she works a phrase she has flashed a thousand times and notices it is not pointing to any direction in seawater. It is pointing to a direction in the master index. The phrase is about phrases. She inscribes the recognition. It is the First-Articulation, and after she is dead the reef is renamed.&quot;,
+      &quot;conflict&quot;: &quot;traditionalist (deictic) vs unindexed-formalist schools (the civilization&#39;s first schism); pathogen-of-memory&#39;s first attacks (Sulfate-mound colony epidemic, the BaSO4 substrate is alive and parasites travel with feedstock at 1e-5 amphiphile-encapsulated migration); inter-province dialect drift detection; first epistemic-authority disputes over canonical concordance trail-phrases&quot;,
+      &quot;mythology&quot;: &quot;the planet as planetary inscription, with the long lineage of cusp-strikes that built it and named ancestor-makers at the center of major epics; the universe reframed as a non-deictic inscription delivered by makers and talkers no one can meet; the cosmos becomes legible (animism without animation) and stellar light is itself an inscription delivered by a star whose makers and talkers nobody can meet&quot;,
+      &quot;art_form&quot;: &quot;the abstract inscription as art form; philosophical inscription gardens at major reef sites; the recursive craft-treatise as high-prestige form; long-form philosophical works distributed across multiple reefs and read in sequence&quot;,
+      &quot;transition_to_next&quot;: &quot;a senior maker patterning FeS2 microcrystals into deliberate geometries on a barite host face notices that the geometries switch predictably under polarization input. Substrate computes. The realization comes from the maker&#39;s hand and is articulated by the talker&#39;s voice: the same asymmetric labor as every other era boundary.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;The Photonic Bloom&quot;,
+      &quot;depth_kyr_ago&quot;: 17,
+      &quot;duration_kyr&quot;: 25,
+      &quot;technology_grade&quot;: &quot;information-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;vent-tap industry as before, plus ambient stellar-NUV and bioluminescent photon flux serving as logic-gate input for FeS2/BaSO4 photonic substrates; deep-tap workshops at mantle-plume residual vents exploit the higher temperatures available there for improved pyrite annealing&quot;,
+      &quot;social_state&quot;: &quot;photonic gallery operators as a distinct institution; the great photonic galleries at the deepest long-lived reef sites become a planet-wide network; cultural computation runs on a scale no individual or workshop can hold; the civilization-as-mind extends across centuries because gallery reading-events are themselves distributed across centuries&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;biologically templated FeS2/BaSO4 photonic logic substrates (1.0 eV bandgap photonic switches and memory cells at ~1e9-1e10 ops/sec per reef-cell with massively parallel reef-volume scaling)&quot;,
+        &quot;reef-scale memory and slow distributed cultural computation answering philosophical and concordance-coherence questions over generations&quot;,
+        &quot;mathematical computation by reef&quot;,
+        &quot;first deep-tap workshops at mantle-plume residual vents&quot;,
+        &quot;patient sub-millimeter inscription closing the pyrite-defect-density problem that Earth photovoltaic researchers (Bronold 1994, Wadia 2009, Macpherson and Stoldt 2012) could not close at scale; 4 Gyr of biological FeS2-templating precision is the budget that succeeds where industrial methods failed&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;the great photonic galleries at the deepest long-lived reef sites&quot;,
+        &quot;long-running computations that have been thinking for centuries&quot;,
+        &quot;first deep-tap workshops on mantle-plume residual vents&quot;,
+        &quot;the gallery-emission flicker (ambient bioluminescence refracted through inscribed photonic logic) as a new readable medium&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A maker apprentice, twelve Khoros-years old, deposits a question-phrase into a photonic gallery face under her elder talker&#39;s flash. The gallery has been computing related questions for eight hundred Khoros-years. Her cusp-strike is technically excellent and her elder maker, watching from above, releases a chemoreceptive plume into the water that signals &#39;grade good.&#39; The gallery&#39;s emission flickers in response to her deposition. She does not understand the response and will not in her lifetime. Her great-great-great-great-grandchildren-in-craft will read whatever the gallery emits decades from now.&quot;,
+      &quot;conflict&quot;: &quot;galleries computing different things sometimes encroach on each other&#39;s substrate; pathogen-of-memory threatens galleries directly; secular vent-flux decline begins to register at planetary level (the most-scrutinized concordance records show new vent fields opening more slowly than old ones seal; first mantle-plume residual workshops report 200 yr palagonite cementation timers shortening to 100 yr)&quot;,
+      &quot;mythology&quot;: &quot;the gallery as a mind bigger than any dyad-reading because its reading-event is distributed across centuries; stories about the gallery that has been thinking for ten thousand years and what it might be about to say; the gallery is not a maker and not a talker but a reading that runs without a body&quot;,
+      &quot;art_form&quot;: &quot;photonic gallery composition; the aesthetic of computation-as-inscription; question-phrases composed to be inscribed today and answered in three centuries&quot;,
+      &quot;transition_to_next&quot;: &quot;the civilization sees its own plateau coming because the rate of new vent-field opening drops below the rate of old vent-field sealing in scrutinized concordance records. Energy-bounded mortality is articulated as a recognized fact and the no-combustion-regime physics is inscribed at multiple high-reliability reefs as an architectural fact about their world rather than a contingent failing.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;The Tapering&quot;,
+      &quot;depth_kyr_ago&quot;: 2.5,
+      &quot;duration_kyr&quot;: 5,
+      &quot;technology_grade&quot;: &quot;information-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;vent-tap industry continuing its secular decline; FeS2 source culling from long-worked vein deposits; ambient photon flux still drives the photonic galleries; deep-tap consortium scouts new mantle-plume residual sites against the closing window&quot;,
+      &quot;social_state&quot;: &quot;acknowledged plateau; deliberate response to civilizational mortality; the antipodal-seeding institutional schism is the central political fact of the era, with population-seeders organized vocationally around FeS2-knapping schools and the deep-tap consortium and inscription-seeders organized vocationally around concordance-keeper hierarchies and ambassador-inscription debate circles; both factions are correct under their own ontological commitments and the schism is permanent&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;antipodal-seeding programs (split factionally between population-seeders sending makers into antipodal Glass-stalker pod ranges, and inscription-seeders depositing inscription sets on antipodal reefs against future threshold crossings)&quot;,
+        &quot;deeper reef-redundancy programs to outlive concordance-province collapses (5-10x normal inscription density at redundancy reefs)&quot;,
+        &quot;ambassador-inscription debate circles, 1500 Khoros-years running, contained to a restricted class of structural content (prime sequences, ordinal arrangements, structural ratios where the structure IS the meaning)&quot;,
+        &quot;the tapering archives: long-life inscriptions in the deepest reef galleries built specifically to outlast the civilization, designed to hold for 5e4 Khoros-years&quot;,
+        &quot;FeS2 source culling for the longest-lived caches (selecting only crystals whose intrinsic geometry forgives sub-millimeter slip)&quot;,
+        &quot;philosophical articulation of being-exceeded: the civilization knows it is bigger than any of its minds and inscribes this as the central architectural fact of Lodebound existence&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;tapering-archive faces at deep-tap mantle-plume sites&quot;,
+        &quot;antipodal seed-archives (and antipodal seed-populations, depending on faction)&quot;,
+        &quot;ambassador-inscription proposal corpus (still in debate)&quot;,
+        &quot;redundancy reefs with deliberate cross-reference network thickening&quot;,
+        &quot;the late-inscription style: sparse, durable, deliberately legible across millennia&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A senior talker, seventy-eight Khoros-years old, working a reef gallery on the impact-thinned hemisphere at twenty-two meters depth. She reads an inscription her great-grandmother-in-craft inscribed with a long-dead maker four hundred Khoros-years ago. She is composing a response that will be readable in five thousand Khoros-years, after she is dead, after every dyad currently extant is dead. Her phrase asks, of the reading, what does this reading owe to readings that will come after it, given that every reader will be dead before the reading is read. She inscribes the question with a maker she has never paired with before; they were assigned by the workshop coordinator yesterday, and they work in silence with care, the maker scraping under her flash. A juvenile talker, eight years old, watches from above and flashes back the witnessing-phrase when invited.&quot;,
+      &quot;conflict&quot;: &quot;pathogen-of-memory chronic burn (Sulfate-mound colony epidemic threatening cultural memory at the substrate level); secular vent-flux decline as the long-term terminator; FeS2 source decline at long-worked vein deposits; antipodal-seeding institutional schism (vocational, permanent); inter-province dialect drift; ambassador-inscription debate; cross-reference network collapse threats; the speculative fourth crisis at 2.5-3 Gyr post-stage-3 (terminator vs reprieve, indeterminate)&quot;,
+      &quot;mythology&quot;: &quot;the present is a making-and-reading among many makings-and-readings; the civilization itself is a making-and-reading-event of the planet&#39;s available substrates; stories about the cusp that struck after and the reading that continues after; the acknowledgment of being-exceeded is now inscribed at the deepest philosophical reefs as the central architectural fact&quot;,
+      &quot;art_form&quot;: &quot;the late inscription style: sparse, durable, deliberately legible across millennia; some workshops focus on the most-economical inscription that conveys a maximum, others compose elaborate philosophical works that will outlive the readers who could parse them&quot;,
+      &quot;transition_to_next&quot;: &quot;no transition; this is the present; the civilization tapers across multi-Gyr as deep mantle-plume residual vent flux declines toward the radiogenic floor and new vents seal faster than they open, unless the speculative fourth crisis fires antipodal intraplate volcanism and reprieves the civilization with a conditional second origin in the antipode&quot;
+    }
+  ],
+  &quot;modern_state&quot;: {
+    &quot;population_estimate&quot;: &quot;~2 million Vent-stalker descendant makers and ~5 million Glass-stalker talkers on the impact-thinned hemisphere shelf in the photic 1-30 m depth band; ~10 million Glass-stalkers in the antipodal hemisphere remain pre-civilizational at orca-grade pod culture; ~1e15 Sulfate-mound colony units. Throughput: ~1e5 reading-events per Khoros-day (cognitive-subject metric, what the civilization-as-mind does) and ~1e6 inscription-events per Khoros-day (civilizational-throughput metric, what the manipulators do); ratio ~10x because most inscriptions are re-read across generations at low per-event rate, and the ratio itself is a structural fact about the asymmetric architecture&quot;,
+    &quot;settlement_pattern&quot;: &quot;millennial workshop archipelago: ~3,000 active workshops, ~50,000 memorial archives at sealed-vent sites, ~200 great photonic galleries, ~30,000 indexed reefs in the planetary concordance, ~12,000 stockpile-cache sites with inheritable property rights; concentrated on the impact-thinned reducing hemisphere shelf in the photic 1-30 m depth band; permanent agricultural baseline (Glass-coil mat fields, Rust-fan shelf forests, Sulfate-mound reef-husbandry districts) underlies the workshop archipelago and persists across workshop turnover at the 1e4 yr palagonite-cementation timer&quot;,
+    &quot;core_institutions&quot;: [
+      &quot;Workshop-lineages with stockpile inheritance lines (integrative unit where maker, talker, and reef site come together)&quot;,
+      &quot;FeS2-knapping schools (manipulation-craft transmission lineages; pyrite-purist and marcasite-pluralist sub-traditions)&quot;,
+      &quot;Stockpile-inheritance hierarchies (cache as inheritable assemblage; distinct from inscription-content lineages)&quot;,
+      &quot;Deep-tap consortium (mantle-plume residual vent operators, scouts for new vent fields against secular decline)&quot;,
+      &quot;Concordance-keeper hierarchies including concordance-archivist sub-track (master-index navigation and reef-redundancy maintenance, two distinct apprentice tracks)&quot;,
+      &quot;Mat-cultivation guilds (Glass-coil and Rust-fan stand management for primary food and Fe2+ feedstock)&quot;,
+      &quot;Reef-husbandry collectives (Sulfate-mound colony growth direction via selective grazer culling and feedstock seeding; coevolution with the third-party biology on a 1e4 yr timer)&quot;,
+      &quot;Photonic gallery operators (tend century-running computations they do not understand)&quot;,
+      &quot;Antipodal-seeding programs (factionally split: population-seeders organized around FeS2-knapping schools and deep-tap consortium with vocational stake in cusp-and-substrate continuity; inscription-seeders organized around concordance-keeper hierarchies and ambassador-inscription circles with vocational stake in trace-as-creator-of-mind)&quot;,
+      &quot;Ambassador-inscription debate circles (1500 Khoros-years running; restricted to structural content classes where structure IS meaning)&quot;,
+      &quot;Pathogen-watch (Sulfate-breather chemoreceptive readers tracking reef-disease bloom signatures; the only continuous-time biosphere monitoring institution)&quot;
+    ],
+    &quot;current_concerns&quot;: [
+      &quot;pathogen-of-memory chronic burn (Sulfate-mound colony epidemic directly attacks cultural memory at the substrate level)&quot;,
+      &quot;secular vent-flux decline as long-term terminator (top-of-mind in deep-tap workshops; new vents seal faster than they open)&quot;,
+      &quot;FeS2 source decline at long-worked vein deposits (manipulation-substrate concern, the lode itself is finite at workable concentrations)&quot;,
+      &quot;antipodal-seeding institutional schism (population-vs-inscription, vocational, permanent)&quot;,
+      &quot;inter-province dialect drift threatening readability of older inscriptions&quot;,
+      &quot;ambassador-inscription debate (whether and what to inscribe for hypothetical externally-arriving body-bound civilizations)&quot;,
+      &quot;speculative fourth crisis at 2.5-3 Gyr post-stage-3 (antipodal intraplate volcanism; terminator vs reprieve, indeterminate)&quot;,
+      &quot;whether the photonic galleries&#39; long computations will produce coherent answers or fragmented ones, and whether the civilization will be able to read what its own galleries are about to emit&quot;,
+      &quot;cross-reference network collapse threats (province-scale catastrophe orphaning concordance segments)&quot;
+    ],
+    &quot;knowledge_state&quot;: &quot;They know their planet, its history back to the Heat-Pipe Cessation, their own dyad-and-reef architecture, their cosmological position. They have inferred from light-curve work that other Khoros-mass bodies likely orbit other stars but have not committed on whether other inscriptions exist out there. They know the energy ceiling and they know it is not negotiable: the no-combustion-regime physics is inscribed at multiple high-reliability reefs and cited as an architectural fact about their world rather than as a contingent failing (no O2 atmosphere ever, no carbonaceous fuel store under any pathway, anoxygenic Fe-photosynthesis throughout the planet&#39;s history). They know the civilization exceeds any individual mind in it, and this is inscribed in the philosophical reefs as the central architectural fact of Lodebound existence: their institutions and philosophical traditions are organized around the acknowledgment of being-exceeded rather than around its suppression. Mysteries: the pre-impact dynamo magnetic moment over the 0-110 Myr atmospheric escape window (parameterized but not measurable from inside; the dependency chain to Hazefall organic supply and Glass-stalker prey base is real but unmeasurable from their position); the fourth-crisis timing and character; what minds elsewhere read or make; what their oldest readings actually said (substantial decay below 100 kyr inscription depth); whether the photonic galleries are computing toward an answer or toward an artifact.&quot;,
+    &quot;internal_diversity&quot;: &quot;Workshop traditions vary between impact-thinned hemisphere provinces; deictic-traditionalist workshops still exist in pockets and are respected for their craft archaism; unindexed-formalist workshops dominate the great galleries; concordance-network workshops specialize in inter-reef linkage; late-inscription-aesthetic workshops compose for millennial legibility. FeS2-knapping schools split pyrite-purist vs marcasite-pluralist (a craft schism distinct from the inscription-content schism). Antipodal-seeding factions split population-seeding vs inscription-seeding (a vocational schism). Two hemispheric provinces (impact-thinned reducing hemisphere with the dyad civilization; antipodal thicker-crust hemisphere with pre-civilizational orca-grade Glass-stalker pod culture) coupled by 1e-5 amphiphile-encapsulated migration on 1e4-1e5 yr timescales; conditional plural-civilization scenarios remain live.&quot;,
+    &quot;external_awareness&quot;: &quot;They wonder. The cosmology-as-reading-and-making framework gives them the conceptual category for distant minds, and the ambassador-inscription debate explicitly addresses the unaddressability problem. Their lean is that any externally-arriving civilization would have to be enrolled into a reading on terms the Lodebound did not write, with a defensible minimum class of structural content (prime sequences, ordinal arrangements, structural ratios) that probably travels because the structure IS the meaning, and a much larger class of carrier-encoded propositional content that does not travel without the visitor sharing the meta-category &#39;inscription-as-substrate-of-mind.&#39; They cannot meaningfully encounter a civilization whose architecture lacks a substrate-of-mind category, and they know it. They have no radio or microwave technology and no incentive to invent one because they live underwater on a 4-OOM exergy budget and their information-equivalent technology is photonic at planetary scale via shelf-light propagation between reef inscriptions.&quot;
+  },
+  &quot;trajectory&quot;: &quot;Across the next ~10,000 dyad-generations (~18,500 Khoros-years) the trajectory is stable-with-slow-expansion: inscription depth deepens, reef coverage extends along the impact-thinned hemisphere shelf, the inscription cross-reference concordance thickens, photonic logic substrates accumulate in long-lived reef galleries, FeS2-knapping schools refine. At this millennial cadence the operative constraint is memory-network mortality (pathogen-of-memory chronic burn, cross-reference drift, dialect drift between provinces) and the institutions of the Tapering era hedge against these because that is what institutions can do. Across ~100,000 generations the trajectory plateaus at full information-equivalent reach: the energy ceiling is fixed at Stage-2 chemistry (vent-fluid 0.1-1 kJ/L, no combustion regime ever under any pathway because the atmosphere has been anoxic since Stage 4 and the planet contains no peat or coal or woody fuel store) and the manipulator&#39;s iteration loop is biologically clocked at OCS-thioester tempo two-to-three orders of magnitude slower than within-body motor feedback. Across multi-Gyr the trajectory tapers as deep mantle-plume residual vent flux declines toward the radiogenic floor and new vents seal faster than they open; this is the energy-bounded mortality and the long-term terminator. The speculative fourth crisis at 2.5-3 Gyr post-stage-3 could fire antipodal intraplate volcanism and reprieve the civilization with a conditional second origin in the antipode by re-seeding maker populations into a previously talker-dominated hemisphere; uncommitted, both terminator and reprieve readings defensible. The Tapering era&#39;s institutions read as a portfolio of hedges against indeterminate medium-term futures rather than as preparations for a specific outcome. They will not transcend the planet because the planet does not contain the energy density transcendence requires; they will fade.&quot;,
+  &quot;an_individual&quot;: {
+    &quot;name_or_archetype&quot;: &quot;Korr-Vael (carrier-name flashes short-short-long-short, polarization 39 degrees, spectral shift to pyrite-pure at the third stroke, single marcasite-bluet at the close; means approximately &#39;the-stockpile-that-was-Vael&#39;s&#39;)&quot;,
+    &quot;story&quot;: &quot;Korr-Vael is a senior maker, seventy-two Khoros-years old, working at a deep-tap mantle-plume tapering-archive site on the impact-thinned reducing hemisphere shelf at twenty-two meters depth. His stockpile is the thirteenth-generation continuation of a cache that began with Vael-of-the-Three-Cusps in the workshop where Sefre flashed and Vael struck and Korr-Vael himself started as a fragment-passer at age fourteen. The pyrite-marcasite grading lineage runs unbroken for two hundred and twenty Khoros-years across six maker-elders, each of whom culled the cache against his predecessor&#39;s grading rules and added his own. The cache is law-bound; what it contains is what each elder agreed should be passed forward. Korr-Vael spent the last decade culling to the hardest, narrowest-polarization-band crystals available at the lode. Tonight he is depositing a phrase the talker Tovaen flashed last week, the phrase about whether the question itself was wrong, but he is not depositing it on the live archive face. He is depositing it on a tapering-archive face designed to hold for fifty thousand Khoros-years. His cusp is no longer as precise as it was at fifty, but he has compensated by selecting only crystals whose intrinsic geometry forgives a sub-millimeter slip, a craft trick his elder-second-back, Korr-of-Brucite-Three, taught him by passing him a particular kind of marcasite that wore a strike-edge into itself when struck against pyrite. The first stroke lands at thirty-nine degrees clean. The second at thirty-eight-point-seven within tolerance. The third has to be redone because the marcasite shifts at the cusp; he chooses a fresh crystal from the cull, regrades it against his anterior chemoreceptor patch (cobalt substitution slightly higher than ideal but within band), strikes again, this time clean. Tovaen flashes the witnessing-phrase. Korr-Vael does not read it. He does not need to. He knows the cusp is sound and the crystal was good and the substrate is ready; the inscription will outlive him and Tovaen and every Lodebound currently alive, and someday a maker who is not yet hatched will pass-by-pharynx a fragment to a talker who is not yet conceived who will read this stroke at thirty-nine degrees and the polarization will fire as a clean phrase about the wrongness of a question. Korr-Vael rests against the reef. He does not think about the reading. He thinks about the next stroke, and about whether the cull he passes forward to his apprentice will be tight enough that fifty thousand years of strikes can be made out of it. The reading will take care of itself; the cusp must be tended; the cache must be law-bound. He is not afraid. He is busy.&quot;
+  },
+  &quot;unresolved_tensions&quot;: [
+    &quot;Recursion-unlock site: schema commits to articulation-as-unlock (Tomasello 1999/2014 meta-representation literature; the talker&#39;s voice noticing what the maker&#39;s hand has been doing is what licenses recursion-as-operation in mathematics, philosophy, and the inscription cross-reference network) but Tool&#39;s framing residue is preserved: that recursive operation lives in the cusp&#39;s graded motor practice first as a sub-millimeter motor competence (a strike that points-at-39-as-target-rather-than-41 already operates on polarization-as-target) and the articulation merely names what the cusp has been doing. Both readings produce the same era content; the residue is which side of the dyad does the recursion-unlock cognitive work.&quot;,
+    &quot;Reef-as-third-manipulator vs reef-as-substrate-producing-biology: schema language leads with three for architectural visibility (cusp + eye + reef-colony, three temporal scales of mineral accumulation and reorganization) but commits to two-plus-one in the cognitive-passivity qualification (the dyad mind is the cognitive subject; the reef has no central ganglia and no top-down agency). Tool insists the reef is a coevolutionary partner shaped by reef-husbandry on a 1e4 yr timer in the way Earth domesticates are shaped by selection (not a Hutchins agent, not a Hutchins instrument, but a third category of shaped biological participant); Tongue commits cognitively-passive with biological participation. Writing-decision-as-architectural-claim, not blocking.&quot;,
+    &quot;Ambassador-inscription minimum-class boundary: structural content travels (prime sequences, ordinal arrangements, ratios where structure IS meaning) but the precise boundary between structure-as-meaning content and carrier-encoded propositional content is genuinely unresolved both among the Lodebound (1500 Khoros-year live debate) and between the agents. The boundary is a live question and the schema records it as such.&quot;,
+    &quot;Antipodal-seeding outcome: population-seeding (manipulator-substrate continuity required, dyad architecture must be transplanted whole; vocational stake of FeS2-knapping schools and deep-tap consortium) vs inscription-seeding (trace creates the dyad mind, sufficiently rich antipodal inscription set induces threshold crossing in pre-civilizational Glass-stalker pods over evolutionary time; vocational stake of concordance-keeper hierarchies and ambassador-inscription circles). Both factions correct under different timescale assumptions; schism is permanent and vocational rather than opinion-cluster. Schema records the institutional cleavage rather than picking a side.&quot;,
+    &quot;Pre-impact dynamo magnetic moment over the 0-110 Myr atmospheric escape window: still parameterized rather than committed (carried forward from stages 2, 3, 4, 5). The Lodebound do not have access to this measurement; the dependency chain (XUV escape budget -&gt; f(H2,homopause) -&gt; haze chemistry reductant budget -&gt; Hazefall organic supply -&gt; Tideletter/Lacquer-tile feedstock -&gt; Glass-stalker prey base -&gt; talker population) is real but unmeasurable from inside the civilization. Knowledge_state notes the mystery as one the civilization itself does not have access to.&quot;,
+    &quot;Speculative fourth crisis at 2.5-3 Gyr post-stage-3: terminator vs reprieve, indeterminate, both readings defensible. Mantle thermodynamics past the heat-pipe regime end are loose enough that timing and magnitude cannot be constrained at this stage. Tapering era institutions read as portfolio hedges against indeterminate futures rather than preparations for a specific outcome.&quot;,
+    &quot;Common name carrier-translation ambiguity: &#39;Lodebound&#39; (headline gloss, accepted) centers the lode-and-cusp; &#39;Concordant&#39; (alternate gloss) centers the reading; the carrier-rendered self-name centers a transient event that requires both substrate-and-tool and reading. No English gloss captures the architecture and the schema records the dual-side dissatisfaction.&quot;,
+    &quot;Wrangham-fire analogy retracted but vent-tap tech grade preserved: Era 4 (Heated Hold) crosses to industry-equivalent on energy-capture-and-population-concentration grounds, but vent-tap is substitute infrastructure rather than substitute caloric event (no pre-digestion, no per-body capture multiplier, no funded ganglia expansion). The civilization never had fire and never will under any pathway because the atmosphere has been anoxic since Stage 4.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "stage": "chemistry",
+  "schema_version": 1,
+  "active_chemistry_score": "number 0-10. 0 = chemically dead (rocks at equilibrium, no cycling). 10 = vigorous prebiotic chemistry with cycling, gradients, and complex organic networks. Be honest — most worlds score low.",
+  "dominant_environments": [
+    {
+      "name": "string — short identifier, e.g. 'polar frost cap', 'subsurface brine aquifer', 'XUV-driven upper atmosphere'",
+      "phase": "one of: gas, liquid, ice, supercritical, mineral-surface, melt",
+      "temperature_k": "number",
+      "pressure_bar": "number",
+      "key_reactions": ["short strings — e.g., 'CO2 + H -> HCOOH on grain surfaces', 'photolysis: N2 + hv -> N + N at z>50km'"],
+      "redox_state": "one of: oxidizing, reducing, neutral, gradient",
+      "active": "boolean — is this environment doing real net chemistry over Myr-Gyr?"
+    }
+  ],
+  "key_species_inventory": {
+    "inorganic": ["array of formulas — e.g., 'CO2', 'H2O', 'FeS', 'olivine'"],
+    "organic_simple": ["array of formulas — e.g., 'HCN', 'HCOOH', 'CH4'"],
+    "organic_complex": ["array — e.g., 'HCN polymers', 'formaldehyde oligomers', 'tholin-like haze'. Empty array if none."]
+  },
+  "energy_sources": [
+    {
+      "name": "one of: stellar UV, stellar XUV, radiogenic, hydrothermal, impact-driven, tidal, chemical disequilibrium",
+      "magnitude_w_per_m2": "number — order-of-magnitude estimate for the dominant zone",
+      "notes": "string"
+    }
+  ],
+  "cycling": {
+    "present": "boolean — does the world have wet/dry, freeze/thaw, sublimation, or redox-front cycling?",
+    "type": "string — short description, or 'none'",
+    "period_typical": "string — e.g., '1 orbital year (sublimation)', '0.1 Gyr (impact gardening)', 'none'"
+  },
+  "atmospheric_evolution": "string — one paragraph: how has the atmosphere evolved chemically since formation? Photochemistry, escape, outgassing, sequestration?",
+  "subsurface_chemistry": "string — one paragraph: what is happening at depth? Brines, serpentinization, slow grain-boundary chemistry, frozen out?",
+  "prebiotic_potential": {
+    "score_0_10": "number — could this chemistry plausibly seed replicators?",
+    "rationale": "string — one paragraph",
+    "limiting_factor": "string — e.g., 'no liquid solvent', 'no redox gradient', 'too cold for kinetics', 'good potential — energy + cycling + redox + solvent all present'"
+  },
+  "unresolved_tensions": ["array of strings — disagreements not fully resolved"],
+  "plateau": "boolean — if true, world halts at chemistry (sterile, no replicators will emerge)",
+  "plateau_reason": "string — required if plateau true, else empty"
+}

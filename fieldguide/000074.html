@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Kyrn — dual-emergence</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+         background: #0a0a0a; color: #e8e8e8; max-width: 920px; margin: 4rem auto;
+         padding: 0 2rem; line-height: 1.55; }
+  h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600;
+       font-size: 3rem; letter-spacing: -0.02em; margin: 0 0 0.25em; }
+  h2 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 1.4rem;
+       margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; }
+  .seed { color: #888; font-size: 0.85rem; margin-bottom: 3rem; }
+  .renders { display: grid; grid-template-columns: 1fr; gap: 0.5rem;
+             margin: 1rem 0 1.5rem; }
+  .renders img { width: 100%; height: auto; display: block; border-radius: 2px; }
+  .narrative { font-size: 1.05rem; max-width: 64ch; }
+  details { margin-top: 1.5rem; }
+  summary { cursor: pointer; color: #888; font-size: 0.85rem; }
+  pre { background: #141414; padding: 1rem; border-radius: 2px; overflow-x: auto;
+        font-size: 0.78rem; color: #c8c8c8; }
+</style>
+</head>
+<body>
+<h1>Kyrn</h1>
+<div class="seed">seed 256 · world 000074 · F-class star (1.212 M☉, 12.18 Gyr) · orbit 2.448 AU</div>
+
+      <section class="stage">
+        <h2>Formation</h2>
+        <div class="renders"><img src="../renders/000074/formation-01.png" alt="Formation render" loading="lazy" />
+<img src="../renders/000074/formation-02.png" alt="Formation render" loading="lazy" />
+<img src="../renders/000074/formation-03.png" alt="Formation render" loading="lazy" /></div>
+        <p class="narrative">The two scientists studying Kyrn agreed on the corpse but argued over the autopsy. Both observed an iron-enriched silicate body of roughly 1.45 Earth masses, locked into a cold 16-hour rotation around a cooling white dwarf, its thin CO2-nitrogen residue pressed flat against a 25 K surface and its long-extinct dynamo legible only in faint crustal magnetisation. They agreed that the present orbit at 2.448 AU is a post-mass-loss figure, that the dynamo froze billions of years ago, that the world halts at formation, and that the atmosphere is the residue of mantle outgassing minus AGB-era ablation. They disagreed about how punctuated the biography was: Verge read Kyrn as a slow rock that lost its volatiles to the star&#39;s giant phase across hundreds of millennia and reached its current eccentricity through a slow resonance sweep, while Cinder read the same body as the product of a late hit-and-run impact that set its iron fraction, rotation, and obliquity in a single afternoon. The referee sided with Cinder on the iron-rich interior because the agreed-upon fossil crustal field needs a longer-lived dynamo than a normal-Earth core would supply, sided with Verge on the absence of common-envelope engulfment after Cinder retracted the AGB-radius claim, and overrode both agents on equilibrium temperature where their convergence on 110 K conflicted with cold-white-dwarf cooling physics.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;formation&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;fields&quot;: {
+    &quot;world_name&quot;: &quot;Kyrn&quot;,
+    &quot;body&quot;: {
+      &quot;mass_earth&quot;: 1.45,
+      &quot;radius_earth&quot;: 1.1,
+      &quot;surface_gravity_g&quot;: 1.2,
+      &quot;bulk_density_g_cm3&quot;: 5.95,
+      &quot;composition_class&quot;: &quot;rocky-iron-rich&quot;
+    },
+    &quot;thermal&quot;: {
+      &quot;equilibrium_temp_k&quot;: 22,
+      &quot;estimated_surface_temp_k&quot;: 25,
+      &quot;albedo_bond&quot;: 0.12
+    },
+    &quot;rotation&quot;: {
+      &quot;period_hours&quot;: 16,
+      &quot;axial_tilt_deg&quot;: 52,
+      &quot;tidally_locked&quot;: false
+    },
+    &quot;magnetic_field&quot;: {
+      &quot;present&quot;: true,
+      &quot;strength_relative_earth&quot;: 0.05,
+      &quot;mechanism&quot;: &quot;extinct early dynamo, crustal remanence only&quot;
+    },
+    &quot;tectonics&quot;: {
+      &quot;regime&quot;: &quot;stagnant-lid&quot;,
+      &quot;notes&quot;: &quot;Magma ocean and episodic overturn in the first ~500 Myr; cold stagnant lid stable for the remaining &gt;11 Gyr after radiogenic budget decayed.&quot;
+    },
+    &quot;hydrosphere&quot;: {
+      &quot;water_mass_fraction&quot;: 0.00003,
+      &quot;form&quot;: &quot;none&quot;
+    },
+    &quot;atmosphere&quot;: {
+      &quot;present&quot;: true,
+      &quot;surface_pressure_bar&quot;: 0.03,
+      &quot;primary_composition&quot;: [
+        {
+          &quot;species&quot;: &quot;CO2&quot;,
+          &quot;fraction&quot;: 0.62
+        },
+        {
+          &quot;species&quot;: &quot;N2&quot;,
+          &quot;fraction&quot;: 0.33
+        },
+        {
+          &quot;species&quot;: &quot;Ar&quot;,
+          &quot;fraction&quot;: 0.04
+        },
+        {
+          &quot;species&quot;: &quot;CO&quot;,
+          &quot;fraction&quot;: 0.01
+        }
+      ]
+    },
+    &quot;formation_history&quot;: {
+      &quot;dominant_process&quot;: &quot;event-punctuated long cooling: oligarchic accretion shaped by one late hit-and-run impact, then ~5 Gyr of slow stagnant-lid evolution, then an AGB superwind ablation episode and a mean-motion resonance crossing, then ~7 Gyr of white-dwarf-era cold storage&quot;,
+      &quot;key_events&quot;: [
+        &quot;Oligarchic accretion at ~1.20 AU around a 1.21 solar-mass F-type main-sequence star produced a proto-body of ~1.68 Earth masses.&quot;,
+        &quot;Single hit-and-run impact at ~80 Myr stripped roughly 15 percent of the mantle, leaving a 1.45 Earth-mass body with a 40 percent iron core fraction and setting rotation to ~16 hours and obliquity to ~52 degrees.&quot;,
+        &quot;Vigorous core dynamo persisted for ~5 Gyr, freezing out as the radiogenic heat budget decayed and writing a fossil crustal remanence at ~0.05 Earth-equivalent.&quot;,
+        &quot;Endogenic mantle outgassing built a thin CO2/N2 atmosphere across the main-sequence epoch.&quot;,
+        &quot;AGB superwind episode at ~5 Gyr drove intense radiative and ram-pressure ablation of the dayside crust and atmosphere over ~10^5 years; geometry was near-grazing, not common-envelope.&quot;,
+        &quot;Concurrent adiabatic orbital expansion (initial mass / final mass ratio ~2.0) carried the body from ~1.20 AU to its present 2.448 AU; the orbit swept a mean-motion resonance with a residual giant during widening, pumping eccentricity to 0.257.&quot;,
+        &quot;~7 Gyr of cold storage around the cooling carbon-oxygen white dwarf reduced equilibrium temperature to ~22 K and froze all volatile cycling.&quot;
+      ]
+    },
+    &quot;unresolved_tensions&quot;: [
+      &quot;Mass and core fraction: Verge held 1.55 Earth masses with a 36 percent iron core (no impact required); Cinder held 1.45 Earth masses with a 40 percent core (one hit-and-run required to keep the dynamo running long enough to write the fossil field). Cinder&#39;s argument tied the impact directly to the agreed-upon crustal remanence, so the locked state takes the iron-rich position; Verge&#39;s pristine-accretion alternative is not falsified by the available evidence.&quot;,
+      &quot;Axial tilt: Cassini-state capture during disk dispersal (Verge, ~38 deg) versus impact-set obliquity fossilized by the absence of post-MS tidal partners (Cinder, ~55 deg). Locked at 52 deg consistent with the impact biography, but no thermal-history signature actually discriminates.&quot;,
+      &quot;Narrative weight of the AGB phase: Verge frames it as fast Parker-wind-class radiation-driven loss; Cinder frames it as an event-class consequence even without a collision. The integrated atmospheric loss is agreed; the language is not.&quot;,
+      &quot;Equilibrium temperature: both agents converged on ~110 K, but white-dwarf cooling physics at this system age (cooling age ~6-7 Gyr, L_WD ~10^-4 L_sun) gives Te closer to 15-25 K. The referee enforced physical plausibility over the agents&#39; agreement and locked Te at 22 K.&quot;
+    ],
+    &quot;plateau&quot;: true,
+    &quot;plateau_reason&quot;: &quot;Kyrn is a cold, dry, iron-rich silicate corpse orbiting a cooling carbon-oxygen white dwarf at 2.448 AU. Equilibrium temperature is ~22 K, the dynamo froze billions of years ago, the atmosphere has been ablated to a 0.03-bar CO2/N2 residue, and there is no remaining heat source, no liquid water, and no incoming flux capable of restarting volatile cycling. No further interesting planetary process can occur.&quot;
+  }
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Chemistry</h2>
+        <div class="renders"><img src="../renders/000074/chemistry-01.png" alt="Chemistry render" loading="lazy" />
+<img src="../renders/000074/chemistry-02.png" alt="Chemistry render" loading="lazy" />
+<img src="../renders/000074/chemistry-03.png" alt="Chemistry render" loading="lazy" /></div>
+        <p class="narrative">The two agents arrived at Kyrn from opposite ends of the same problem and walked toward each other under pressure. Lithos opened with the mineral substrate: a 1.45 Earth-mass body whose hit-and-run impact had exposed reduced silicate mantle and whose 7 Gyr of cold storage around a cooling carbon-oxygen white dwarf had dosed the upper meter of regolith with ~10^9-10^10 Gy of galactic cosmic ray radiolysis on grains carrying 1-50 m^2/g of catalytic surface. Solvent countered that at 22 K, condensed CO2 and N2 ice mantles every grain before any radical sees bare silicate, so the chemistry that radiolysis runs is the chemistry of molecular ice, not of olivine, and a hydrogen-starved closed-shell radical inventory (CO, O3, CO3, C2O, C3O2, trace HCN and HNCO) cannot oligomerize without a polar protic medium. Lithos retracted the Pirim-and-Krim Fischer-Tropsch rates by eight to ten orders of magnitude, accepted the ice-mantle frame, and pushed back on the deep interior: long-lived 232Th retention sustains a 200-300 K horizon at 35-50 km depth where slow dehydration generates trapped H2. Solvent accepted the deep warm zone but argued it runs dehydration and Fe2+ oxidation rather than active serpentinization, and that the deep system is mass-decoupled from the surface on geologic timescales. Both converged on a 3/10 active-chemistry score driven primarily by the seasonal sublimation engine on Kyrn&#39;s 52-degree obliquity and 0.257-eccentricity orbit, and on a hard zero for prebiotic potential: the molecular-ice medium has neither the dielectric screening, hydrogen-bond network, nor molecular mobility to assemble a replicator. They left genuine ambiguity around the AGB progenitor&#39;s C/O ratio, the net mass balance of the superwind episode, and whether the silicate-ice work-function step contributes more than its 1-10 percent volume share to interfacial chemistry. Kyrn does chemistry; Kyrn does not do biology; the plateau holds for the right reason.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;chemistry&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;active_chemistry_score&quot;: 3,
+  &quot;dominant_environments&quot;: [
+    {
+      &quot;name&quot;: &quot;upper-meter regolith ice mantle (radiolytic reactor)&quot;,
+      &quot;phase&quot;: &quot;ice&quot;,
+      &quot;temperature_k&quot;: 22,
+      &quot;pressure_bar&quot;: 0.03,
+      &quot;key_reactions&quot;: [
+        &quot;CO2 ice + GCR -&gt; CO + O(3P) + O3 + CO3 + C2O + C3O2&quot;,
+        &quot;N2 + CO ice + GCR -&gt; CN + OCN + C2N2&quot;,
+        &quot;H released by spallation of structural OH/HAC -&gt; HCO -&gt; H2CO&quot;,
+        &quot;N + CHx recombination -&gt; HCN, HNCO trapped in ice matrix&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;silicate-ice interface sliver (work-function biased layer)&quot;,
+      &quot;phase&quot;: &quot;mineral-surface&quot;,
+      &quot;temperature_k&quot;: 22,
+      &quot;pressure_bar&quot;: 0.03,
+      &quot;key_reactions&quot;: [
+        &quot;Fe2+ olivine / CO2 ice work-function step ~1-2 eV biases interfacial radical recombination&quot;,
+        &quot;trapped electrons reduce CO -&gt; HCO at biased interface&quot;,
+        &quot;Fe2+ -&gt; Fe3+ slow oxidation at adsorbed-O sites under continuous GCR dosing&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;seasonal sublimation envelope (volatile cycle)&quot;,
+      &quot;phase&quot;: &quot;gas&quot;,
+      &quot;temperature_k&quot;: 35,
+      &quot;pressure_bar&quot;: 0.03,
+      &quot;key_reactions&quot;: [
+        &quot;N2 + WD-FUV -&gt; N + N at column maximum&quot;,
+        &quot;CO2 + WD-FUV -&gt; CO + O in thin gas column&quot;,
+        &quot;physical sublimation/condensation transport of CO/N2/CO2 between subsolar release zones and winter pole cold traps&quot;
+      ],
+      &quot;redox_state&quot;: &quot;oxidizing&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;deep warm-zone horizon (35-50 km, decoupled)&quot;,
+      &quot;phase&quot;: &quot;mineral-surface&quot;,
+      &quot;temperature_k&quot;: 250,
+      &quot;pressure_bar&quot;: 8000,
+      &quot;key_reactions&quot;: [
+        &quot;slow grain-boundary dehydration of serpentine/brucite/amphibole releasing H2O vapor into pore space&quot;,
+        &quot;Fe2+ + adsorbed H2O -&gt; Fe3O4 + H2 (slow, integrated 10^11-10^13 kg H2 in pore space)&quot;,
+        &quot;no mass exchange with surface chemistry on geologic timescales&quot;
+      ],
+      &quot;redox_state&quot;: &quot;reducing&quot;,
+      &quot;active&quot;: true
+    }
+  ],
+  &quot;key_species_inventory&quot;: {
+    &quot;inorganic&quot;: [
+      &quot;CO2&quot;,
+      &quot;N2&quot;,
+      &quot;CO&quot;,
+      &quot;Ar&quot;,
+      &quot;O3&quot;,
+      &quot;CO3&quot;,
+      &quot;trapped O atoms&quot;,
+      &quot;olivine (Mg,Fe)2SiO4&quot;,
+      &quot;orthopyroxene&quot;,
+      &quot;FeS&quot;,
+      &quot;Fe3O4 magnetite&quot;,
+      &quot;Fe0 / FeNi metal fragments&quot;,
+      &quot;serpentine&quot;,
+      &quot;brucite&quot;,
+      &quot;amphibole&quot;,
+      &quot;SiC&quot;,
+      &quot;amorphous carbon&quot;,
+      &quot;MgS&quot;,
+      &quot;structural OH&quot;
+    ],
+    &quot;organic_simple&quot;: [
+      &quot;HCN&quot;,
+      &quot;HNCO&quot;,
+      &quot;OCN-&quot;,
+      &quot;H2CO&quot;,
+      &quot;C2N2&quot;,
+      &quot;C3O2&quot;,
+      &quot;C2O&quot;,
+      &quot;HCO radical (transient)&quot;
+    ],
+    &quot;organic_complex&quot;: [
+      &quot;polymerized C/N/O matrix species in ice (10^-5 to 10^-3 mole fraction)&quot;,
+      &quot;HCN oligomer traces&quot;,
+      &quot;AGB-delivered HAC mantles and PAH residues (factor-of-100 abundance uncertainty pending C/O ratio)&quot;,
+      &quot;tholin-like radiolytic residue at destruction-limited steady state&quot;
+    ]
+  },
+  &quot;energy_sources&quot;: [
+    {
+      &quot;name&quot;: &quot;stellar XUV&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.023,
+      &quot;notes&quot;: &quot;Total bolometric flux from cooling C/O white dwarf at 2.448 AU; L_WD ~10^-4 L_sun. Most output is in optical/near-UV with a small but persistent FUV tail; subsolar Teq peaks near 30-35 K at perihelion.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;stellar UV&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.0001,
+      &quot;notes&quot;: &quot;FUV component of WD spectrum, sufficient to drive thin photolytic column in seasonal sublimation envelope but not to penetrate ice mantles.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;radiogenic&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.015,
+      &quot;notes&quot;: &quot;Conductive heat flux at base of stagnant lid from 232Th (~55% retained at 12.18 Gyr) and 238U (~15% retained); 40K essentially gone. Sustains 200-300 K horizon at 35-50 km depth. Decoupled from surface chemistry.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;chemical disequilibrium&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.00001,
+      &quot;notes&quot;: &quot;Standing 0.5-0.8 V redox potential between CO2-dominant atmosphere and Fe2+ silicate / Fe0 / FeS regolith. Kinetically inaccessible thermally; only relaxes through GCR/UV-opened transient reaction windows. Concedes lithos&#39;s thermodynamic framing while honoring solvent&#39;s kinetic objection.&quot;
+    }
+  ],
+  &quot;cycling&quot;: {
+    &quot;present&quot;: true,
+    &quot;type&quot;: &quot;seasonal sublimation cycle of CO/N2/CO2 frost between summer-pole/subsolar release zones and winter-pole cold traps, with perihelion-aphelion modulation stacked on 52-degree obliquity; physically sorts and mixes radiolytically aged volatiles between hemispheres&quot;,
+    &quot;period_typical&quot;: &quot;3.49 Earth years (one Kyrn orbit), with eccentricity e=0.257 stacking a perihelion-aphelion modulation on the obliquity-driven season&quot;
+  },
+  &quot;atmospheric_evolution&quot;: &quot;Endogenic CO2/N2 outgassing during the main-sequence stagnant-lid epoch built a thicker atmosphere whose upper layers were progressively stripped by AGB superwind ablation and by Parker-wind-class radiation-driven loss during the late stellar evolution. The current 0.03 bar inventory is not a stable residue but a working sublimation envelope: vapor pressures of N2 and CO2 at 22 K are 10^-7 bar and 10^-30 bar respectively, so the bulk gas column is sustained by warmer subsolar/summer-pole patches reaching 30-40 K and collapses substantially onto winter-pole cold traps each orbit. Photochemistry in the thin column produces transient CO and atomic N from FUV photolysis, but most molecules spend their integrated lifetime physisorbed onto regolith grains as ice mantles where GCR radiolysis dominates. The 1% CO fraction is the accumulated radiolytic offgas of CO2 frost. Net atmospheric mass is now in slow steady decline as heavy molecules cold-trap permanently in deep polar regolith.&quot;,
+  &quot;subsurface_chemistry&quot;: &quot;The upper meter of regolith is a radiolytic reactor: 1-50 m^2/g specific surface area gardened by micrometeorites, mantled by 10-100 monolayer films of CO2/N2/CO ice, dosed at ~10^9-10^10 Gy integrated over 7 Gyr of cold storage. Bulk-ice radiolysis dominates yielding closed-shell C/N/O products; the 1-3 nm interfacial sliver between Fe2+ silicate and condensed ice runs work-function-biased redox chemistry contributing 1-10 percent of total yield. Below the radiolytic skin the regolith is electrically and chemically dark down to ~35 km. From 35-50 km a radiogenically warmed horizon at 200-300 K runs slow grain-boundary dehydration of serpentine/brucite/amphibole and continued Fe2+ oxidation by trace adsorbed water, generating an estimated 10^11-10^13 kg of H2 trapped in deep pore space. This deep system is decoupled from the surface chemistry on geologic timescales: with a stagnant lid, no liquid hydrosphere, and only impact gardening as a deep-to-shallow pathway, the two reservoirs run in parallel without exchanging mass.&quot;,
+  &quot;prebiotic_potential&quot;: {
+    &quot;score_0_10&quot;: 0,
+    &quot;rationale&quot;: &quot;Both agents converged on a hard zero. Kyrn produces inventory but not architecture. The molecular-ice medium at 22 K has dielectric permittivity near 2.6 (versus liquid water at 80), no hydrogen-bond network to stabilize transition states, no molecular mobility above grain-surface diffusion of physisorbed radicals, and no concentration mechanism beyond cold-trap fractionation by volatility. There is no liquid solvent anywhere on the body: water is structural OH locked in deep silicates, ammonia and methane are solid, supercritical CO2 requires 73 bar and Kyrn has 0.03 bar. Without a fluid medium the products of radiolysis cannot run autocatalytic loops, narrow oligomer-length distributions, break chiral symmetry, or assemble the network topology that distinguishes prebiotic chemistry from radiolytic soot.&quot;,
+    &quot;limiting_factor&quot;: &quot;no liquid solvent at any depth or season; dielectric and mobility floors block network assembly even where energy and redox gradient are present&quot;
+  },
+  &quot;unresolved_tensions&quot;: [
+    &quot;Whether deep warm-zone chemistry should be folded into the &#39;active chemistry&#39; score or reported as a parallel decoupled system. Solvent argued for separate reporting because the deep H2 reservoir does not exchange mass with the surface radiolytic system on geologic timescales; lithos accepted the rate retraction but wanted it counted. The locked state lists the deep horizon as a distinct active environment with cycling=none for that zone, which honors solvent&#39;s mass-balance argument while preserving lithos&#39;s deep-time chemistry framing.&quot;,
+    &quot;Whether the deep zone runs active serpentinization (lithos) or slow dehydration plus Fe2+ oxidation by adsorbed water (solvent). Solvent&#39;s argument is stronger: serpentinization is a hydration reaction requiring liquid water, that window closed at end of the magma-ocean epoch ~11.5 Gyr ago, and after that the upper mantle holds already-hydrated phases that can only devolatilize. Locked state takes solvent&#39;s position.&quot;,
+    &quot;AGB progenitor C/O ratio. C-rich superwind delivers HAC + PAH + amorphous carbon + SiC; O-rich delivers silicate + corundum + spinel + MgS. The locked formation state does not specify, and the difference shifts the regolith organic feedstock by roughly two orders of magnitude. Locked with explicit factor-of-100 uncertainty on organic_complex inventory.&quot;,
+    &quot;Net mass balance of AGB superwind deposition versus ablation. Geometry was near-grazing; small grains decelerate and deposit, large grains penetrate and ablate. Without the dust grain-size distribution the H budget and the carbon feedstock both carry wide error bars.&quot;,
+    &quot;Quantitative magnitude of work-function-biased interfacial chemistry. Both agents agree the silicate-ice work-function step (~1-2 eV) exists, that ice conductivity at 22 K is low enough for the DC potential to persist, and that the interfacial sliver runs biased radical chemistry. The contribution is bounded at 1-10% of bulk-ice yields by interfacial volume fraction; whether the bias accelerates ion-radical recombination beyond simple geometric scaling is a lab-experiment question (Fe2+ olivine / CO2 ice / keV-MeV electron secondaries at 22 K) that has not been done in the right regime.&quot;,
+    &quot;Steady-state versus integrated organic inventory. At 10^9-10^10 Gy integrated dose, complex products are destroyed by continued GCR exposure once their density exceeds a threshold. Steady-state organic_complex mole fraction is plausibly orders of magnitude lower than time-integrated yield; reported values reflect destruction-limited steady state, not raw integrated production.&quot;
+  ],
+  &quot;plateau&quot;: true,
+  &quot;plateau_reason&quot;: &quot;Kyrn is chemically active but architecturally sterile. The radiolytic surface system converges to a steady state where production of closed-shell C/N/O radicals and trace nitriles is balanced by GCR-driven destruction of accumulating complex products. The seasonal sublimation engine sorts and mixes those products between hemispheres but cannot concentrate them in a fluid medium. The deep warm-zone produces locked H2 that cannot reach the surface without a tectonic pathway the body has lacked for 11+ Gyr. There is no liquid solvent, no autocatalytic loop, no concentration mechanism beyond volatility fractionation, and no future heat source capable of melting ice or unfreezing the lid. The system is meta-stable on Gyr timescales rather than truly frozen, and a future large impactor gardening to ~10 km depth could in principle reset the chemistry, but absent that exogenous shock the world halts here: chemistry runs, biology does not.&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Prebiotic Chemistry &amp; Replicators</h2>
+        <div class="renders"><img src="../renders/000074/replicators-01.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" />
+<img src="../renders/000074/replicators-02.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" />
+<img src="../renders/000074/replicators-03.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" /></div>
+        <p class="narrative">The two agents argued the radiolytic floor of a dead world and converged, after a sharp Eigen-arithmetic exchange, on the same diagnosis: Kyrn&#39;s upper-meter regolith does run a richer chemistry than a comet nucleus or a Kuiper Belt object — the work-function step at silicate-ice interfaces, the AGB-delivered aromatic feedstock under a C-rich progenitor, the cosmic-ray penumbra at 100-300 K for nanoseconds where radical recombination can close three-to-five-bond motifs, and the seasonal sublimation engine that sorts radiolytically-aged grains by latitude all combine into a meta-stable inventory of structured organic patches with persistence times of 10^3 to 10^5 years. But richness of inventory is not heredity. Drift argued first that compositional-inheritance composomes and short mineral-templated oligomer chains qualified as replicators; the dose budget put long chains over the error threshold within a single claimed lineage, the track-core ionization plasma shorted the directional bias precisely when the chemistry was running, and the published GARD non-evolvability result removed the composome route. Drift retracted both classes and accepted the heredity wall. The substantive disagreement that survived was nominal: Drift wanted the patches recorded as a &quot;proto-replicator&quot; tier; Stem refused the prefix because the patches are at a destruction-limited steady state with no trajectory toward inheritance, and the locked state took Stem&#39;s name. The agents flagged the C-rich versus O-rich AGB progenitor branch as a factor-of-one-hundred swing in residue richness that does not change the plateau but does change its texture. The world halts at chemistry. The chemistry is interesting. The biology never starts.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;replicators&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;emergence_occurred&quot;: false,
+  &quot;time_to_emergence_myr&quot;: -1,
+  &quot;replicator_classes&quot;: [],
+  &quot;competitive_dynamics&quot;: &quot;None. There are no agents on Kyrn to compete. The radiolytic surface system runs as destruction-limited steady-state chemistry: GCR ion tracks deposit energy in a 50-200 nm penumbra at 100-300 K for nanosecond windows, building elevated molecular weights through radical recombination, and the same dose budget that produces the residue also destroys it on a 10^3-10^5 yr per-patch turnover. Volatility-banded latitudinal sorting from the seasonal sublimation cycle plus 52-degree obliquity plus e=0.257 perihelion-aphelion modulation imposes geographical structure on the inventory, but this is environmental sorting of chemistry, not competition between populations. The work-function step at silicate-ice interfaces (shorted during track-core spikes, persistent between them via long-lived trapped-electron states) orients between-spike geometry but does not power catalytic-cycle closure. There is no encounter, no recognition, no parasite-host dynamic, no hypercycle, no cooperation, because there is nothing to encounter, recognize, parasitize, or cooperate with.&quot;,
+  &quot;selection_pressures_active&quot;: [],
+  &quot;selection_pressures_emerging&quot;: [],
+  &quot;proto_metabolism&quot;: {
+    &quot;energy_currency&quot;: &quot;none&quot;,
+    &quot;carbon_source&quot;: &quot;scavenged radiolytic residue, not fixed; AGB-delivered HAC/PAH cores under the C-rich progenitor branch supply aromatic feedstock that is cross-linked but not assimilated&quot;,
+    &quot;key_cycles&quot;: [
+      &quot;seasonal sublimation cycle of CO/N2/CO2 frost between summer-pole/subsolar release zones and winter-pole cold traps (chemistry-stage cycle, not a metabolic cycle)&quot;,
+      &quot;destruction-limited radiolytic steady state in upper-meter ice mantle: production by GCR penumbra chemistry balanced by GCR core scission of accumulating complex products&quot;
+    ]
+  },
+  &quot;diversity_score_0_10&quot;: 0,
+  &quot;stability_score_0_10&quot;: 0,
+  &quot;evolvability_score_0_10&quot;: 0,
+  &quot;emergent_phenomena&quot;: [
+    &quot;Structured radiolytic residue with elevated persistence: meta-stable organic patches at the silicate-ice interface, 100-500 nm across, fractional surface coverage 10^-6 to 10^-4, with non-random compositional distributions set by track-spike kinetics and cold-trap fractionation. Per-patch persistence 10^3-10^5 yr before GCR scission resets composition. Distinct in mechanism from cometary IOM: the work-function step, AGB-delivered HAC/PAH feedstock under C-rich progenitor, the seasonal redistribution engine, and trapped-electron geometric memory at silicate-ice interfaces collectively raise the molecular-weight ceiling and compositional richness above 4.5 Gyr cometary nucleus aging. This is texture, not trajectory: the patches are at a destruction-limited steady state, not paused on a threshold toward inheritance.&quot;,
+    &quot;GCR penumbra chemistry: 50-200 nm cylindrical shell around each ion track at 100-300 K for ~10^-9 to 10^-8 s with partially restored dielectric and diffusion properties, supporting 3-5 step radical-recombination chemistry that the picosecond track core cannot. Raises the molecular-weight upper tail of the residue distribution without enabling catalytic-cycle closure (no conformational selection between successive bond events at the geometry of a specific catalyst surviving its own product-release step).&quot;,
+    &quot;Trapped-electron geometric memory at silicate-ice interfaces: long-lived (years to centuries) deep-trap states at Fe2+ olivine grain surfaces under continuous GCR dosing impose a static template-orientation effect on between-spike radical recombination. Orients geometry; does not drive ligation. Specific mechanism distinguishing Kyrn&#39;s residue from generic radiation-aged dust.&quot;,
+    &quot;Volatility-banded geographical sorting: latitudinal compositional variation in regolith organics from seasonal sublimation cycle stacked on 52-degree obliquity and e=0.257 perihelion-aphelion modulation. Winter-pole cold traps accumulate radiolytically-aged late-product organics; subsolar/summer-pole zones run release-and-photolysis chemistry. Real spatial pattern, property of the chemistry rather than of any population.&quot;
+  ],
+  &quot;unresolved_tensions&quot;: [
+    &quot;Naming the residue tier. Drift initially proposed &#39;proto-replicator inventory&#39; to capture the texture; Stem argued strongly that the prefix &#39;proto-replicator&#39; smuggles back the inferential bridge Drift had just retracted, since the patches are at a destruction-limited steady state with no trajectory toward inheritance. The locked state takes Stem&#39;s framing (&#39;structured radiolytic residue, elevated persistence&#39;) because the agents converged on no-emergence and the name should record what the patches are, not what they almost are.&quot;,
+    &quot;C-rich versus O-rich AGB progenitor. The locked formation state did not specify. Under C-rich, the residue inventory sits at the high end of irradiated-organic chemistry: 10^-3 mole fraction polymerized C/N/O matrix, AGB-delivered HAC/PAH cross-linking aromatic cores, persistence distributions extending to 10^5 yr in cold-trap zones. Under O-rich the feedstock collapses by ~2 orders of magnitude and the residue dissolves into stochastic radical chemistry on cold silicate dust indistinguishable from a deep-radiation-aged dust grain. Both branches plateau; the texture differs by 2 OOM. Carried forward as a factor-of-100 uncertainty on residue richness.&quot;,
+    &quot;Whether the impact-gardening reset pathway (&gt;10 km gardener producing a transient liquid-solvent window in an impact melt sheet) belongs as a future-tense selection pressure or as a counterfactual note in plateau_reason. Both agents agreed it is below the live-selection threshold: at 10^-5 to 10^-4 km^-2 Myr^-1 flux over remaining WD-cooling time, fewer than one such event is expected, and the system is meta-stable rather than evolving toward it. Recorded under plateau_reason as a counterfactual rather than as a selection pressure.&quot;,
+    &quot;Schema scoring of a non-existent population. Both agents agreed on 0/0/0 across diversity, stability, and evolvability. The rationale is that the chemistry-stage inventory carries the interesting structure; the replicator-stage axes correctly read zero because there is no population to score along them. Recorded explicitly to prevent later reinterpretation as &#39;uninteresting chemistry.&#39; The chemistry is interesting. The replicator scores are zero because no replicators exist.&quot;
+  ],
+  &quot;plateau&quot;: true,
+  &quot;plateau_reason&quot;: &quot;Kyrn halts at chemistry. Drift opened by arguing that work-function-biased silicate-ice interfacial sliver chemistry, GCR thermal-spike kinetics, and AGB-delivered HAC/PAH feedstock under a C-rich progenitor could support compositional-inheritance replicators (Trackline composome patches) and mineral-templated short oligomer lineages (Spurchain). Stem ran the Eigen arithmetic at 10^-5 to 10^-4 per-monomer-per-year GCR damage over a kilo-year lineage lifetime: L=80 chains accumulate 1-10 percent damage per monomer per generation, at or above Eigen&#39;s threshold before counting spike-driven scission. Stem also showed that during the track-core spike (the only window in which chemistry runs at scale) the work-function step is locally shorted by 10^21 cm^-3 ionization density, so directional electron-tunneling cannot power between-bond catalytic chemistry, and that Vasas, Szathmary and Santos (2010) analytically demonstrate Lancet GARD composomes do not evolve: compositional similarity between patches is environmental correlation with the local kinetic attractor, not information transfer across fission. Drift retracted Spurchain at L=20-80 (conceding L&lt;=8 is a mineral-catalyzed oligomer factory with small geometric memory, not a replicator), conceded the work-function bias does not power spike chemistry (it orients between-spike geometry only via long-lived trapped-electron states), and accepted the GARD non-evolvability result, which makes Trackline a destruction-limited steady-state inventory rather than a heredity-bearing lineage. Stem accepted the penumbra refinement (50-200 nm at 100-300 K for ~10^-9 to 10^-8 s supports 3-5 step radical recombination, raising the molecular-weight ceiling without enabling catalytic-cycle closure). The converged diagnosis: pattern is not heredity, inventory is not phenotype, differential persistence is not inheritance. There is no liquid solvent at any depth or season, no transport between patches at micrometer-to-millimeter separations above grain-surface diffusion of physisorbed radicals, no master sequence to maintain, no information transfer mechanism, no architecture for inheritance, no autocatalytic-cycle closure within the picosecond core or nanosecond penumbra. Counterfactually, a single &gt;10 km gardening impact (flux ~10^-5 to 10^-4 km^-2 Myr^-1, fewer than one expected event remaining over WD-cooling time) could in principle open a transient impact-melt-sheet liquid-solvent window of ~10^5 yr that would reset the chemistry, but absent that exogenous shock the world stays here. Chemistry runs richly and continues to run. Biology does not start.&quot;
+}</pre>
+        </details>
+      </section>
+</body>
+</html>

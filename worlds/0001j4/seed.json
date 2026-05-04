@@ -1,0 +1,17 @@
+{
+  "seed": 1984,
+  "worldId": "0001j4",
+  "star": {
+    "spectralType": "M",
+    "massSolar": 0.552,
+    "ageGyr": 3.38
+  },
+  "orbit": {
+    "semiMajorAxisAU": 0.931,
+    "eccentricity": 0.215
+  },
+  "body": {
+    "protoMassEarth": 7.447
+  },
+  "rngSeed": 744711469
+}

@@ -1,0 +1,77 @@
+{
+  "stage": "formation",
+  "schema_version": 1,
+  "fields": {
+    "world_name": "Khoros",
+    "body": {
+      "mass_earth": 1.82,
+      "radius_earth": 1.18,
+      "surface_gravity_g": 1.32,
+      "bulk_density_g_cm3": 6.28,
+      "composition_class": "rocky-silicate"
+    },
+    "thermal": {
+      "equilibrium_temp_k": 189,
+      "estimated_surface_temp_k": 271,
+      "albedo_bond": 0.27
+    },
+    "rotation": {
+      "period_hours": 14,
+      "axial_tilt_deg": 36,
+      "tidally_locked": false
+    },
+    "magnetic_field": {
+      "present": true,
+      "strength_relative_earth": 1.4,
+      "mechanism": "liquid iron dynamo driven by ordinary young-core thermodynamics"
+    },
+    "tectonics": {
+      "regime": "episodic",
+      "notes": "Magma-ocean remnants and heat-pipe volcanism at 0.33 Gyr; transitioning toward a long-term regime over the next 1-2 Gyr per Moore and Webb 2013 heat-pipe physics. Mantle thermodynamics dominate regardless of how the initial condition was set; both agents agreed."
+    },
+    "hydrosphere": {
+      "water_mass_fraction": 0.0013,
+      "form": "liquid-ocean"
+    },
+    "atmosphere": {
+      "present": true,
+      "surface_pressure_bar": 10,
+      "primary_composition": [
+        {
+          "species": "CO2",
+          "fraction": 0.79
+        },
+        {
+          "species": "N2",
+          "fraction": 0.16
+        },
+        {
+          "species": "H2O",
+          "fraction": 0.04
+        },
+        {
+          "species": "SO2",
+          "fraction": 0.01
+        }
+      ]
+    },
+    "formation_history": {
+      "dominant_process": "gradual oligarchic accretion at 1.5 AU set the bulk body, dynamo, tectonic regime, and volatile budget; a late sub-Mars-class hit-and-run impact at approximately 110 Myr set the spin, obliquity, atmospheric mass, and a small density anomaly",
+      "key_events": [
+        "oligarchic growth within a damped feeding zone at 1.512 AU through the disk lifetime, delivering ~95% of final mass under solar-composition condensation chemistry inboard of a 2.2 AU snow line",
+        "core-mantle differentiation completed and onset of the liquid-iron dynamo within the first ~50 Myr, driving the present 1.4x-Earth surface field from ordinary young-core thermodynamics",
+        "late sub-Mars-class hit-and-run impact at ~110 Myr: ~0.09 Earth-mass impactor at v_imp/v_esc ~1.4 in oblique geometry, crossing the magma-ocean threshold globally and the mantle-stripping threshold locally; ~2-3% mantle stripping, ~15-25% atmospheric blowoff, spin and obliquity reset to the present 14.0 hr / 36 deg state",
+        "post-impact recovery through ~230 Myr of partial atmospheric re-outgassing against XUV-driven hydrodynamic escape from the young G-dwarf at 5-8x modern solar XUV, settling to a 10-bar CO2-dominant secondary envelope",
+        "smooth power-law late-veneer of icy planetesimals from beyond the snow line delivering ~10^-3 Earth-mass of volatiles, supplementing impactor-borne water to the present ~1.3e-3 water mass fraction"
+      ]
+    },
+    "unresolved_tensions": [
+      "dominant_process framing remains contested even though every number is agreed: by variable count, gradual oligarchic accretion governs 6 of the schema's fields (mass, composition class, dynamo mechanism, tectonic regime, hydrosphere budget, feeding-zone delivery) while only 4 are heavy-tail-dominated (spin, obliquity, atmospheric mass, density anomaly); by information content / KL divergence from the seed-only prior the late hit-and-run dominates because it carries the variance that distinguishes Khoros from any sibling world built from the same seed",
+      "power-law tail vs discrete-catastrophe semantics: Verge frames the 0.09 Earth-mass impactor as the highest draw from a heavy-tailed late stochastic ensemble; Cinder frames it as a discrete catastrophe; numerically identical at this stage but the framing changes whether stage 2 inherits a trauma signature (post-impact mantle heterogeneity, asymmetric crustal thickness, severe seasonal forcing from 36 deg obliquity, partial re-outgassing transient still completing) or treats the body as already in steady state",
+      "pre-event spin baseline: Cinder's ~30 hr smooth-flux estimate vs Verge's ~18 hr accretion-derived estimate is unresolved; the consensus 14.0 hr post-event period is robust because L is dominated by the late impactor, but the underlying disk-physics question on accretion-era spin is open",
+      "the impactor mass-ratio cut between 'smooth tail' and 'discrete late event' was implicitly drawn between ~0.01 Earth-mass (smooth) and ~0.09 Earth-mass (discrete) but was not formalized"
+    ],
+    "plateau": false,
+    "plateau_reason": ""
+  }
+}

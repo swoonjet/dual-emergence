@@ -1,0 +1,73 @@
+{
+  "stage": "formation",
+  "schema_version": 1,
+  "fields": {
+    "world_name": "Khovar",
+    "body": {
+      "mass_earth": 1.81,
+      "radius_earth": 1.17,
+      "surface_gravity_g": 1.32,
+      "bulk_density_g_cm3": 6.2,
+      "composition_class": "rocky-silicate"
+    },
+    "thermal": {
+      "equilibrium_temp_k": 244,
+      "estimated_surface_temp_k": 275,
+      "albedo_bond": 0.3
+    },
+    "rotation": {
+      "period_hours": 15,
+      "axial_tilt_deg": 34,
+      "tidally_locked": false
+    },
+    "magnetic_field": {
+      "present": true,
+      "strength_relative_earth": 1.6,
+      "mechanism": "liquid iron dynamo, vigorous convection in a thermally young core"
+    },
+    "tectonics": {
+      "regime": "mobile-lid",
+      "notes": "Wet 1.8 Earth-mass super-Earth at 1.07 Gyr; supercritical Rayleigh number (~10^8) and outgassed water lubricating subduction favor steady-state mobile-lid per Valencia/O'Neill scaling. Eccentricity-driven tidal modulation (e=0.207) supplies a modest episodic forcing that keeps the regime borderline."
+    },
+    "hydrosphere": {
+      "water_mass_fraction": 0.00075,
+      "form": "liquid-ocean"
+    },
+    "atmosphere": {
+      "present": true,
+      "surface_pressure_bar": 1.7,
+      "primary_composition": [
+        {
+          "species": "CO2",
+          "fraction": 0.83
+        },
+        {
+          "species": "N2",
+          "fraction": 0.14
+        },
+        {
+          "species": "H2O",
+          "fraction": 0.03
+        }
+      ]
+    },
+    "formation_history": {
+      "dominant_process": "gradualist oligarchic accretion with system-level dynamical perturbation; no local giant impact",
+      "key_events": [
+        "Oligarchic accretion of Kokubo-Ida embryos to a protomass of ~1.92 M_earth at 1.05 AU over the first ~30 Myr",
+        "Stellar XUV saturation phase (0-300 Myr) drove hydrodynamic loss of the primordial H/He envelope and eroded ~5-7% of the early secondary atmosphere",
+        "No Theia-class moon-forming impact; world has no large stabilizing satellite",
+        "System-level Nice-style giant-planet instability ~700 Myr ago pumped orbital eccentricity to 0.207 and delivered a modest cometary water veneer",
+        "Gradual mantle outgassing of CO2 and N2 across ~1 Gyr built the current 1.7 bar secondary atmosphere",
+        "Axial tilt is chaotic on ~100 Myr timescales (Laskar / Touma & Wisdom) due to absence of a moon-class stabilizer; current snapshot is 34 degrees, drifting in the 10-55 degree band"
+      ]
+    },
+    "unresolved_tensions": [
+      "Tectonic regime — Verge defended mobile-lid as the Valencia/O'Neill steady state for a wet super-Earth; Cinder argued episodic on grounds of young hot mantle, e=0.207 tidal modulation, and recent system instability. Referee picked mobile-lid as the better-grounded steady state, but Cinder's case has live mechanical merit and the regime sits near the boundary.",
+      "Obliquity is recorded as a 34-degree snapshot but the underlying dynamics are chaotic on 100-Myr timescales; the schema's single value understates the variance.",
+      "Atmospheric mass reflects a balance between integrated outgassing (Verge favored 2.2 bar) and XUV-saturation-phase hydrodynamic loss (Cinder favored 1.6 bar); 1.7 bar is the negotiated mid-range and carries factor-of-two uncertainty in the underlying outgassing rate."
+    ],
+    "plateau": false,
+    "plateau_reason": ""
+  }
+}

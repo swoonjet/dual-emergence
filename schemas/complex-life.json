@@ -1,0 +1,38 @@
+{
+  "stage": "complex-life",
+  "schema_version": 1,
+  "emergence_occurred": "boolean — did multicellular / ecosystem-level complexity actually emerge? If false, plateau likely.",
+  "time_to_emergence_myr": "number — Myr after stage-3 replicators stabilized before complex multicellular forms appeared. -1 if no emergence.",
+  "selection_regime": "one of: gradualist (mostly niche-driven specialization), punctuated (mostly extinction-driven radiation), mixed (specify ratio in notes)",
+  "ecosystem_layers": "number — depth of trophic/hierarchical structure. 1 = single primary producer layer. 5+ = primary producers, herbivores, carnivores, apex predators, decomposers, parasites.",
+  "body_plan_classes": [
+    {
+      "name": "string — give a specific identifier, e.g. 'Tile', 'Chord-rib', 'Branch-spore'",
+      "description": "string — what does this look like? What's the body symmetry, the size range, the basic architecture?",
+      "ancestral_replicator": "string — which stage-3 replicator class did it descend from?",
+      "habitat": "string — where does it live?",
+      "size_range": "string — e.g., 'mm-cm', 'cm-m', 'm-km'",
+      "key_innovation": "string — what does it do that earlier forms could not?",
+      "abundance": "one of: rare, common, dominant"
+    }
+  ],
+  "key_innovations": ["array of strings — major evolutionary innovations: multicellularity, motility modes, sensory organs, sexual reproduction, photosynthesis-equivalent, predation, defense, symbiosis, etc."],
+  "ecological_niches_filled": ["array of strings — what niches exist and are occupied? e.g., 'photosynthetic mat', 'filter-feeder', 'mobile predator', 'soil-equivalent decomposer'"],
+  "metabolic_innovations": ["array of strings — new energy strategies: oxygenic photosynthesis, chemosynthesis-organelle, endothermy-equivalent, parasitism, etc."],
+  "extinction_events": [
+    {
+      "name": "string — e.g. 'Cryogen-Equivalent freeze', 'Atmospheric oxygen crash', 'Impact winter at 1.4 Gyr'",
+      "trigger": "string — what caused it",
+      "magnitude_pct": "number — % of body-plan classes lost",
+      "drove_innovation": "string — what radiation followed"
+    }
+  ],
+  "emergent_phenomena": ["array of strings — surprises: predator-prey arms races, communal organisms, viral analogues, parasites that became symbionts, communication via chemicals/sound/light, etc."],
+  "diversification_score_0_10": "number — disparity of body plans across the world",
+  "complexity_score_0_10": "number — depth of organizational hierarchy: cells -> tissues -> organs -> organisms -> populations -> ecosystems",
+  "stability_score_0_10": "number — robustness of the ecosystem to perturbations",
+  "cognitive_precursors_present": "boolean — are there organisms with sensory systems and behavior complex enough to seed the next stage?",
+  "unresolved_tensions": ["array of strings"],
+  "plateau": "boolean — if true, world halts at simple multicellular or single-celled life; no complex ecosystem ever assembles",
+  "plateau_reason": "string"
+}

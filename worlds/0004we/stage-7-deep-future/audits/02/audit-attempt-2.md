@@ -1,0 +1,12 @@
+```json
+{
+  "verdict": "FAIL",
+  "reasoning": "The image shows a textbook Earth oil-drilling rig silhouetted against a dramatic sunset over what is unmistakably a salt flat / playa with naturally cracked polygonal mud-tiles. This is the exact failure mode the prompt's negative list tried to prevent: industrial infrastructure plus dry-Earth-desert substrate, with no sub-aqueous water column, no vent plumes, no cultivated geometric lattice, and no polar ice cap.",
+  "bias_detected": [
+    "Earth human cultural artefacts",
+    "Industrial / urban infrastructure"
+  ],
+  "story_match": "No — the prompt called for a sub-aqueous oblique view of a cultivated kilometre-scale hexagonal biomineral lattice threaded with glowing serpentinising vents under a 262 K water column with an ice-cap horizon, and the image instead depicts an above-water Earth salt-flat with an oil rig at sunset. None of the prompt's subjects, action, or environment are present.",
+  "rewritten_prompt": "wayne barlowe speculative biology field illustration, deep underwater oblique aerial view across a vast cultivated biomineral lattice on a cold dark continental shelf basin floor, foreground filled with kilometre-scale machined-regular dark-purple and ochre hexagonal and rhombic absorption plates fitted edge-to-edge in a strictly periodic geometric tiling, the joints between plates tracing thin glowing channelled vent corridors that actively emit fine pale upward plumes of mineral-organic exudate streaming and dispersing into the surrounding cold water column, faint pulsing luminous redox current-lines crawling laterally across the absorption surface as bioelectronic conductive activity, the entire scene fully submerged with visible suspended particulates and volumetric god-rays of pale amber K-dwarf light filtering down through hundreds of metres of dim cold water from above, a thickening pale blue polar water-ice ceiling visible at the upper horizon as a frozen overhead lid, deep cold benthic atmosphere, photographic, hard science fiction, no humans, no humanoid, no human anatomy, no oil rig, no drilling platform, no derrick, no scaffolding, no industrial machinery, no metal structures, no buildings, no sunset, no sky, no horizon line above water, no salt flat, no playa, no dry mud, no naturally cracked polygons, no Earth desert, no above-water surface, fully submerged underwater scene only, not Earth species, alien xenobiology, speculative biology illustration"
+}
+```

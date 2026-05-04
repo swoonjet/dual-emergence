@@ -1,0 +1,8 @@
+```json
+{
+  "verdict": "FAIL",
+  "reasoning": "The image clearly shows a human hand with two fingers and visible skin, fingernails, and knuckle creases pinching/touching the dark vesicular rock fragment. This is an unambiguous human-anatomy bias leak — the rock itself reads acceptably as a basalt fragment with dust, but the human hand dominates the upper-left portion of the frame and disqualifies the image entirely.",
+  "bias_detected": ["humans / humanoids", "earth human cultural artefacts"],
+  "rewritten_prompt": "wayne barlowe alien xenobiology specimen illustration, MICRO macro close-up photograph of a fist-sized fragment of fresh dark vesicular basalt resting on bare regolith, freshly emplaced by heat-pipe volcanism on a young silicate body, half-buried in pale Ca/Mg-carbonate and silicate weathering dust produced from a 10-bar 79 percent CO2 envelope reacting with surface mafics at 271 K, vesicle-pitted surface laced with fine H2O frost crystals and rimmed with rust-orange Fe-oxide oxidation rinds plus pale yellow elemental-sulfur and sulfate crusts precipitated from SO2-bearing condensate, a shallow pool of Na-Mg-Cl-SO4 brine forming a thin reflective film in one cavity at 271 K, sharp single shadow cast by a young G-dwarf primary low in the sky, shallow depth of field, photographic, ground-level rock specimen alone in frame, no humans, no humanoid, no human anatomy, no human hand, no fingers, no fingernails, no skin, no knuckles, no body parts, no holding, no touching, no manipulation, no tools, no gloves, no scale bar, no labels, no diagrams, no text, no celestial bodies in frame, not Earth species, alien xenobiology, speculative biology illustration"
+}
+```

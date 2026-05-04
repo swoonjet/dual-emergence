@@ -1,0 +1,44 @@
+{
+  "stage": "deep-future",
+  "schema_version": 1,
+  "time_horizon_gyr": "number — how far into the future this projection extends, in Gyr from the civilization's present",
+  "stellar_evolution_track": {
+    "current_state": "string — the host star's state at present, e.g. 'main-sequence G-class at 6.74 Gyr post-formation'",
+    "subgiant_onset_gyr": "number — Gyr from now until the host enters subgiant phase (or -1 if not applicable, e.g. M-dwarf or already evolved)",
+    "red_giant_onset_gyr": "number — Gyr from now until red-giant phase (or -1)",
+    "key_insolation_milestones": ["array of strings — e.g. '+0.8 Gyr: TOA flux up 15% — surface oceans begin runaway loss'"]
+  },
+  "future_epochs": [
+    {
+      "name": "string — short evocative name, e.g. 'Long Quiet', 'Subgiant Flicker', 'Aquifer Era'",
+      "starts_gyr_from_now": "number",
+      "duration_gyr": "number",
+      "stellar_state": "string — what the host star is doing during this epoch",
+      "biosphere_state": "string — what is alive, where, and how",
+      "cognitive_lineage_state": "one of: persists-unchanged, persists-with-adaptation, transformed-into-successor, replaced-by-successor, extinct-but-traces-readable, extinct-and-traces-eroded, new-cognitive-lineage-emerged",
+      "cognitive_lineage_notes": "string — specific account of what happened to the cognitive lineage in this epoch",
+      "key_transitions": ["array — concrete events that defined this epoch"],
+      "successor_lineage": "string or null — if a new lineage takes over the cognitive niche, who, from what stage-4 body plan",
+      "manipulator_emergence": "string or null — if a successor finally develops manipulators, how"
+    }
+  ],
+  "lineage_outcomes": [
+    {
+      "lineage": "string — name of a stage-3-or-4 lineage being tracked",
+      "fate": "one of: persists, transforms, succeeded-by, extinct, refugial-only",
+      "successor": "string or null",
+      "endpoint_gyr": "number — when this fate is achieved, Gyr from now"
+    }
+  ],
+  "memory_substrate_evolution": "string — one paragraph: what happens to the planet's accumulated traces over deep time? Does the indexical-environmental memory persist? Get read by successors? Erode? Get rewritten?",
+  "first_contact_window": {
+    "open": "boolean — is there any epoch in this projection where the civilization (or its successors) would be detectable from another star system?",
+    "epoch_name": "string or null",
+    "modes": ["array — what would be detectable"]
+  },
+  "terminal_state": "string — one paragraph: what does the planet look like at the end of the projection horizon? Is there still a biosphere? Cognition? A readable record?",
+  "an_individual_at_endpoint": "string — one paragraph: a final scene. Either a survivor of the cognitive lineage (or its successor) at the projection's end, or — if extinction is the verdict — a successor reader finding the inscriptions of the dead. The reader should leave with this scene in their head.",
+  "unresolved_tensions": ["array — what the agents disagreed on"],
+  "plateau": "boolean — if the projection ends with the world genuinely silent (no life, no readable record), set true",
+  "plateau_reason": "string — required if plateau true"
+}

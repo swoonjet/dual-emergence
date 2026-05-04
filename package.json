@@ -1,0 +1,14 @@
+{
+  "name": "dual-emergence",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Staged dual-agent emergent world generator. Two opposed agents negotiate at each evolutionary stage; isolated stages prevent narrative forecasting.",
+  "scripts": {
+    "run": "node bin/run.js",
+    "stage1": "node bin/run.js --stage formation"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,19 @@
+POSITION:
+
+Read the seed honestly before reaching for drama. We have a K-dwarf primary at 0.651 M☉ — luminosity ≈ M^4.5 ≈ 0.18 L☉ — with a 3.784 M⊕ proto-mass parked at 0.647 AU on an orbit of eccentricity 0.025. That eccentricity is the single most important number in the file, and it is whispering "gradualism" in a clear voice. A 0.025 eccentricity is what you get when a body finishes accretion bathed in residual gas and a thick planetesimal sea, with secular damping and dynamical friction wiping out perturbations over 10⁵–10⁶ yr. It is not what you get from a late-stage giant impact, which characteristically pumps eccentricities into the 0.05–0.2 band and only re-circularizes on tidal timescales of order Gyr. So before Cinder starts narrating cataclysms, the orbit itself has already ruled most of them out at the 1σ level.
+
+The mass and location are exactly what pebble accretion plus oligarchic growth deliver inside the snow line. At L = 0.18 L☉ the H₂O snow line sits near 1.1 AU (scaling as L^½), so 0.647 AU is firmly in the rocky-silicate regime — no ice-rock world, no sub-Neptune. A 3.78 M⊕ body in that regime obeys a mass-radius scaling near R ∝ M^0.27, giving R ≈ 1.43 R⊕, surface gravity g = M/R² ≈ 1.85 g, and bulk density ≈ 7.0 g cm⁻³ if iron-rich, ≈ 6.0 g cm⁻³ for an Earth-like core fraction. I prefer the latter: there is no mechanism in the seed forcing iron enrichment. With a 3.26 Gyr old K-dwarf, the system has had ample time for slow core differentiation and the onset of a liquid-iron dynamo — magnetic moment scaling roughly as ρ^½ Ω R³ predicts a field 1.3–1.8× Earth's, with no need for a "magma ocean reset" myth.
+
+Equilibrium temperature with Bond albedo 0.30 is T_eq ≈ 278.5 × (0.18)^¼ × (0.647)^^(-½) × 0.915 ≈ 207 K. That is below freezing, but it is the airless number. Over 3.26 Gyr a 3.78 M⊕ body with g = 1.85 outgasses prodigiously and loses essentially nothing — escape velocity ≈ 16 km s⁻¹, Jeans escape negligible for anything heavier than H, and the K-dwarf's saturated-XUV phase ended around 1 Gyr. Steady volcanic outgassing of CO₂ + H₂O + N₂ at modest rates (a few ×10¹² mol yr⁻¹, well below Earth's average) builds a 1–3 bar atmosphere with a greenhouse forcing of 50–80 K, putting surface temperature comfortably in the 270–290 K liquid-water band. The hydrosphere is small but real: water mass fraction ~10⁻³, classic late-veneer chondritic delivery integrated as a power-law tail, not dumped by one improbable comet swarm.
+
+Tectonics: at 3.78 M⊕ the lithosphere is thicker and the driving stress higher. Valencia, O'Connell & Sasselov (2007) and van Heck & Tackley (2011) both argue mobile-lid tectonics is *more* likely on super-Earths, not less, because Rayleigh number scales steeply with planet size. I take mobile-lid as the default. Rotation: tidal-locking timescale at 0.647 AU around a 0.65 M☉ star for a 3.78 M⊕ body is τ_lock ~ Q/(GM★²) × a^6 ~ 10–30 Gyr — well beyond the system age. Spin is *not* locked. Eccentricity 0.025 also produces negligible tidal heating. I expect a sidereal day of 22–28 hours, a modest accretion-stochastic tilt of 10–20°, and a calm climate.
+
+CONCESSIONS:
+- none
+
+OPEN QUESTIONS:
+- Whether Cinder will try to invoke a giant impact to set spin or tilt; the e = 0.025 orbit is hostile to that story and I will not concede it without a mass/composition signature that demands it.
+- Final core mass fraction (Earth-like 0.32 vs. iron-enhanced 0.40); I lean Earth-like absent evidence of a mantle-stripping collision.
+- Whether to call the regime mobile-lid (my preference) or episodic; the literature is split for super-Earths and I will accept episodic only if Cinder presents a thermal-history argument, not an impact one.
+- Atmospheric pressure (1 vs. 3 bar) — depends on outgassing rate integrated over 3.26 Gyr, which is bounded but not pinned.
+- Naming. I will propose "Khelt" — short, hard, no Earth derivation, fits a cool-rocky super-Earth.

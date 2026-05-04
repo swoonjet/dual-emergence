@@ -1,0 +1,76 @@
+{
+  "stage": "formation",
+  "schema_version": 1,
+  "fields": {
+    "world_name": "Iskel",
+    "body": {
+      "mass_earth": 6.4,
+      "radius_earth": 1.95,
+      "surface_gravity_g": 1.68,
+      "bulk_density_g_cm3": 4.76,
+      "composition_class": "water-world"
+    },
+    "thermal": {
+      "equilibrium_temp_k": 132,
+      "estimated_surface_temp_k": 195,
+      "albedo_bond": 0.3
+    },
+    "rotation": {
+      "period_hours": 10,
+      "axial_tilt_deg": 34,
+      "tidally_locked": false
+    },
+    "magnetic_field": {
+      "present": true,
+      "strength_relative_earth": 1.4,
+      "mechanism": "liquid iron core convection with residual thermal contribution from impact-induced magma ocean"
+    },
+    "tectonics": {
+      "regime": "episodic",
+      "notes": "Founding event was the late embryo-impact magma ocean ~100-200 Myr after accretion, which reset mantle composition and outgassed the primary atmosphere; subsequent overturn cycles operate on secular cooling timescales with high water content lowering mantle viscosity."
+    },
+    "hydrosphere": {
+      "water_mass_fraction": 0.25,
+      "form": "ice-cap"
+    },
+    "atmosphere": {
+      "present": true,
+      "surface_pressure_bar": 5,
+      "primary_composition": [
+        {
+          "species": "CO2",
+          "fraction": 0.75
+        },
+        {
+          "species": "H2O",
+          "fraction": 0.15
+        },
+        {
+          "species": "N2",
+          "fraction": 0.07
+        },
+        {
+          "species": "SO2",
+          "fraction": 0.03
+        }
+      ]
+    },
+    "formation_history": {
+      "dominant_process": "Pebble and oligarchic accretion of a 7+ Earth-mass core across the natal ice line of an M0.55 host, followed by ~800 Myr of pre-main-sequence XUV-driven hydrodynamic envelope stripping that removed roughly 0.7 Earth masses of H/He before the stellar saturation cliff terminated escape.",
+      "key_events": [
+        "Pebble accretion across the H2O ice line built a ~7.1 Earth-mass core with a 1-2 percent H/He envelope during gas-disk lifetime.",
+        "Saturated XUV hydrodynamic escape over ~800 Myr stripped the H/He envelope, terminating sharply at the M-dwarf saturation cliff and leaving a bare super-Earth core of ~6.4 Earth masses.",
+        "A secular resonance crossing during late disk dispersal pumped the orbital eccentricity to 0.215, setting the present orbital architecture in a single sweep through the resonance.",
+        "A late embryo-scale impact of ~0.17 Earth masses at near-grazing geometry spun the body up from a primordial ~14 hour day to ~10 hours, reoriented the spin axis to ~34 degrees obliquity, and induced a global magma ocean.",
+        "Magma-ocean degassing released a thick CO2-H2O-SO2 atmosphere; subsequent equilibrium between secular volcanic resupply on the episodic-tectonics cycle and slow post-cliff atmospheric escape settled surface pressure near 5 bar with a persistent SO2 signature."
+      ]
+    },
+    "unresolved_tensions": [
+      "Obliquity and rotation endpoint: Verge advocated 28 degrees / 12 hours from a more conservative impactor budget, Cinder advocated 34 degrees / 10 hours from corrected angular-momentum arithmetic. Referee adopted Cinder's 34 / 10 because Verge's L_spin calculation was off by an order of magnitude (2e41 vs 2.6e42 g cm^2/s) and the corrected budget consumes a 0.17 Earth-mass impactor cleanly.",
+      "Framing of XUV envelope stripping: Verge insists on continuous integrated flux as a slow process, Cinder insists on event-shaped termination at the saturation cliff. Logged as an integrated process WITH a defined endpoint, but this remains a genuine framing tension for downstream stages.",
+      "Whether the embryo impact deserves singular billing as the founding tectonic event (Cinder) or sits as one episode among several overturn cycles (Verge). Recorded as founding event in tectonics notes per Cinder's argument that the magma ocean is qualitatively distinct from secular overturn."
+    ],
+    "plateau": false,
+    "plateau_reason": ""
+  }
+}

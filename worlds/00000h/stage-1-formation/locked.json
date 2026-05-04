@@ -1,0 +1,78 @@
+{
+  "stage": "formation",
+  "schema_version": 1,
+  "fields": {
+    "world_name": "Karn",
+    "body": {
+      "mass_earth": 5.9,
+      "radius_earth": 1.6,
+      "surface_gravity_g": 2.31,
+      "bulk_density_g_cm3": 7.85,
+      "composition_class": "rocky-silicate"
+    },
+    "thermal": {
+      "equilibrium_temp_k": 240,
+      "estimated_surface_temp_k": 305,
+      "albedo_bond": 0.3
+    },
+    "rotation": {
+      "period_hours": 11,
+      "axial_tilt_deg": 30,
+      "tidally_locked": false
+    },
+    "magnetic_field": {
+      "present": true,
+      "strength_relative_earth": 1.2,
+      "mechanism": "liquid iron outer-core dynamo, sustained by elevated radiogenic inventory at 5.9 Earth masses; high prior, contingent on post-impact thermal trajectory"
+    },
+    "tectonics": {
+      "regime": "episodic",
+      "notes": "Thicker lithosphere from higher gravity; intermittent overturn on a ~500 Myr cadence. Proximate driver unresolved between post-impact hemispheric thermal asymmetry and terminal-accretion lumpiness damped through 6.7 Gyr of mantle convection."
+    },
+    "hydrosphere": {
+      "water_mass_fraction": 0.0012,
+      "form": "liquid-ocean"
+    },
+    "atmosphere": {
+      "present": true,
+      "surface_pressure_bar": 2.5,
+      "primary_composition": [
+        {
+          "species": "CO2",
+          "fraction": 0.88
+        },
+        {
+          "species": "N2",
+          "fraction": 0.11
+        },
+        {
+          "species": "H2O",
+          "fraction": 0.008
+        },
+        {
+          "species": "Ar",
+          "fraction": 0.002
+        }
+      ]
+    },
+    "formation_history": {
+      "dominant_process": "Mixed: integrated terminal-accretion sweep-up plus 6.7 Gyr of mantle convection and secular outgassing set mass, composition, dynamo realization, net atmospheric inventory, and present tectonic regime; the single largest terminal merger set rotation, axial tilt, and the closing magma-ocean episode.",
+      "key_events": [
+        "oligarchic growth inside the snow line built a ~5.5 Earth-mass proto-Karn",
+        "terminal-accretion sweep-up delivered the final ~10% of mass through a handful of large mergers",
+        "largest terminal impactor (~0.5 Earth masses, oblique ~45 degrees, v_imp/v_esc ~ 1.1) opened a global magma ocean and deposited the dominant single contribution to the present spin and 30 degree tilt",
+        "magma-ocean degassing front-loaded the secondary atmosphere (CO2, N2, H2O) during the rock-vapor phase",
+        "discrete chondritic planetesimal showers delivered a late veneer with D/H near SMOW, water mass fraction ~1.2e-3",
+        "6.7 Gyr of mantle convection, weathering, and crustal carbon sequestration partially offset the front-loaded carbon inventory, settling the present atmosphere near 2.5 bar",
+        "outer-core dynamo survived the post-impact thermal trajectory and sustains a present field at ~1.2x Earth"
+      ]
+    },
+    "unresolved_tensions": [
+      "Rotation period: vector-sum across multiple terminal mergers (Verge, ~14 h) versus single-event-dominated central value given top-heavy mass distribution (Cinder, ~10 h). Schema fixes ~11 h with broad uncertainty 8-18 h; downstream consequences for atmospheric circulation and dynamo vigor differ between the two pictures.",
+      "Late-veneer delivery mechanism: drift-dominated continuous inward flux of volatile-bearing planetesimals (Verge) versus instability-triggered discrete showers (Cinder). Number converged at ~1.2e-3; D/H near SMOW favors drift, but a past secularly-damped instability would leave no fingerprint in present orbital elements. Noble-gas Xe/Kr fractionation patterning is the open discriminator.",
+      "Tectonic proximate driver: post-impact hemispheric thermal asymmetry (Cinder) versus terminal-accretion lumpiness damped through 6.7 Gyr of mantle convection (Verge). Same episodic regime, different protagonist; resolution depends on whether impact-induced thermal anomaly decays faster or slower than mantle overturn time at this Rayleigh number, uncomputed by either side."
+    ],
+    "plateau": false,
+    "plateau_reason": ""
+  }
+}

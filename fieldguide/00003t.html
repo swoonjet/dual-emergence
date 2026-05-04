@@ -1,0 +1,1053 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Khovar — dual-emergence</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font-family: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+         background: #0a0a0a; color: #e8e8e8; max-width: 920px; margin: 4rem auto;
+         padding: 0 2rem; line-height: 1.55; }
+  h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600;
+       font-size: 3rem; letter-spacing: -0.02em; margin: 0 0 0.25em; }
+  h2 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 1.4rem;
+       margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #2a2a2a; }
+  .seed { color: #888; font-size: 0.85rem; margin-bottom: 3rem; }
+  .renders { display: grid; grid-template-columns: 1fr; gap: 0.5rem;
+             margin: 1rem 0 1.5rem; }
+  .renders img { width: 100%; height: auto; display: block; border-radius: 2px; }
+  .narrative { font-size: 1.05rem; max-width: 64ch; }
+  details { margin-top: 1.5rem; }
+  summary { cursor: pointer; color: #888; font-size: 0.85rem; }
+  pre { background: #141414; padding: 1rem; border-radius: 2px; overflow-x: auto;
+        font-size: 0.78rem; color: #c8c8c8; }
+</style>
+</head>
+<body>
+<h1>Khovar</h1>
+<div class="seed">seed 137 · world 00003t · G-class star (0.968 M☉, 1.07 Gyr) · orbit 1.051 AU</div>
+
+      <section class="stage">
+        <h2>Formation</h2>
+        <div class="renders"><img src="../renders/00003t/formation-01.png" alt="Formation render" loading="lazy" />
+<img src="../renders/00003t/formation-02.png" alt="Formation render" loading="lazy" /></div>
+        <p class="narrative">The two scientists studied a temperate, slightly iron-grey super-Earth — Khovar — orbiting a young G-dwarf at the inner edge of its habitable zone, and after two rounds they agreed that gradual disk physics, not a single defining catastrophe, had built the body: oligarchic accretion to roughly 1.8 Earth masses, a self-compressed Earth-equivalent silicate composition that only looked iron-rich until the math was redone, a vigorous liquid-iron dynamo, partial cool oceans under a 1.7 bar carbon-dioxide-nitrogen sky, and a surface a few degrees above freezing. They disagreed on the meaning of the orbit&#39;s 0.207 eccentricity, on whether the young hot mantle had settled into mobile-lid steady state or was still pulsing in episodic overturns, and on how much of the early atmosphere the star&#39;s XUV saturation phase had stripped before the world quieted; they also recognized, almost as an afterthought, that without a large moon to anchor it Khovar&#39;s axial tilt is not a fixed parameter but a slowly wandering one, drifting between roughly ten and fifty-five degrees on hundred-million-year timescales — a world whose rotational sky will not look the same twice.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;formation&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;fields&quot;: {
+    &quot;world_name&quot;: &quot;Khovar&quot;,
+    &quot;body&quot;: {
+      &quot;mass_earth&quot;: 1.81,
+      &quot;radius_earth&quot;: 1.17,
+      &quot;surface_gravity_g&quot;: 1.32,
+      &quot;bulk_density_g_cm3&quot;: 6.2,
+      &quot;composition_class&quot;: &quot;rocky-silicate&quot;
+    },
+    &quot;thermal&quot;: {
+      &quot;equilibrium_temp_k&quot;: 244,
+      &quot;estimated_surface_temp_k&quot;: 275,
+      &quot;albedo_bond&quot;: 0.3
+    },
+    &quot;rotation&quot;: {
+      &quot;period_hours&quot;: 15,
+      &quot;axial_tilt_deg&quot;: 34,
+      &quot;tidally_locked&quot;: false
+    },
+    &quot;magnetic_field&quot;: {
+      &quot;present&quot;: true,
+      &quot;strength_relative_earth&quot;: 1.6,
+      &quot;mechanism&quot;: &quot;liquid iron dynamo, vigorous convection in a thermally young core&quot;
+    },
+    &quot;tectonics&quot;: {
+      &quot;regime&quot;: &quot;mobile-lid&quot;,
+      &quot;notes&quot;: &quot;Wet 1.8 Earth-mass super-Earth at 1.07 Gyr; supercritical Rayleigh number (~10^8) and outgassed water lubricating subduction favor steady-state mobile-lid per Valencia/O&#39;Neill scaling. Eccentricity-driven tidal modulation (e=0.207) supplies a modest episodic forcing that keeps the regime borderline.&quot;
+    },
+    &quot;hydrosphere&quot;: {
+      &quot;water_mass_fraction&quot;: 0.00075,
+      &quot;form&quot;: &quot;liquid-ocean&quot;
+    },
+    &quot;atmosphere&quot;: {
+      &quot;present&quot;: true,
+      &quot;surface_pressure_bar&quot;: 1.7,
+      &quot;primary_composition&quot;: [
+        {
+          &quot;species&quot;: &quot;CO2&quot;,
+          &quot;fraction&quot;: 0.83
+        },
+        {
+          &quot;species&quot;: &quot;N2&quot;,
+          &quot;fraction&quot;: 0.14
+        },
+        {
+          &quot;species&quot;: &quot;H2O&quot;,
+          &quot;fraction&quot;: 0.03
+        }
+      ]
+    },
+    &quot;formation_history&quot;: {
+      &quot;dominant_process&quot;: &quot;gradualist oligarchic accretion with system-level dynamical perturbation; no local giant impact&quot;,
+      &quot;key_events&quot;: [
+        &quot;Oligarchic accretion of Kokubo-Ida embryos to a protomass of ~1.92 M_earth at 1.05 AU over the first ~30 Myr&quot;,
+        &quot;Stellar XUV saturation phase (0-300 Myr) drove hydrodynamic loss of the primordial H/He envelope and eroded ~5-7% of the early secondary atmosphere&quot;,
+        &quot;No Theia-class moon-forming impact; world has no large stabilizing satellite&quot;,
+        &quot;System-level Nice-style giant-planet instability ~700 Myr ago pumped orbital eccentricity to 0.207 and delivered a modest cometary water veneer&quot;,
+        &quot;Gradual mantle outgassing of CO2 and N2 across ~1 Gyr built the current 1.7 bar secondary atmosphere&quot;,
+        &quot;Axial tilt is chaotic on ~100 Myr timescales (Laskar / Touma &amp; Wisdom) due to absence of a moon-class stabilizer; current snapshot is 34 degrees, drifting in the 10-55 degree band&quot;
+      ]
+    },
+    &quot;unresolved_tensions&quot;: [
+      &quot;Tectonic regime — Verge defended mobile-lid as the Valencia/O&#39;Neill steady state for a wet super-Earth; Cinder argued episodic on grounds of young hot mantle, e=0.207 tidal modulation, and recent system instability. Referee picked mobile-lid as the better-grounded steady state, but Cinder&#39;s case has live mechanical merit and the regime sits near the boundary.&quot;,
+      &quot;Obliquity is recorded as a 34-degree snapshot but the underlying dynamics are chaotic on 100-Myr timescales; the schema&#39;s single value understates the variance.&quot;,
+      &quot;Atmospheric mass reflects a balance between integrated outgassing (Verge favored 2.2 bar) and XUV-saturation-phase hydrodynamic loss (Cinder favored 1.6 bar); 1.7 bar is the negotiated mid-range and carries factor-of-two uncertainty in the underlying outgassing rate.&quot;
+    ],
+    &quot;plateau&quot;: false,
+    &quot;plateau_reason&quot;: &quot;&quot;
+  }
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Chemistry</h2>
+        <div class="renders"><img src="../renders/00003t/chemistry-01.png" alt="Chemistry render" loading="lazy" />
+<img src="../renders/00003t/chemistry-02.png" alt="Chemistry render" loading="lazy" />
+<img src="../renders/00003t/chemistry-03.png" alt="Chemistry render" loading="lazy" /></div>
+        <p class="narrative">Lithos and Solvent walked Khovar like two engineers assigned the same reactor and given different blueprints. Lithos, working from the rock outward, found a 1.81-Earth-mass mobile-lid super-Earth with a young hot mantle pumping seawater through fractured ultramafic crust at 200-kyr turnover, generating 10^13-10^14 mol of H2 per year and precipitating greigite, mackinawite and awaruite at vent walls whose d-band electronics drop CO2-reduction overpotentials by seven-tenths of a volt. Solvent, working from the medium inward, pointed out that without water&#39;s high dielectric, none of those electrons cross gradients into chemistry, and that the actual prebiotic feedstock — millimolar HCN, formamide, formaldehyde, hydrogen peroxide — is manufactured upstairs in a CO2/N2 atmosphere under a still-bright young G-star, not at the seafloor. By round two each had conceded the other&#39;s load-bearing claim: the catalytic step is mineralogical, the medium is solvent-phase, and the prebiotic reactor is a network of concentrated phases — vents, eutectic ice brines, evaporite playa, aerosol droplets, formamide films on clay — connected by a bulk ocean that transports reductants from below and oxidants from above. They disagreed about how much of the chemistry to credit to aerosols versus surfaces, whether atmospheric oxidant rain sustains a stratified redox column or gets scavenged into anoxia, and whether 1.07 Gyr at 275 K mean (with eutectic excursions to 218 K) is enough wall-clock time for combinatorial chemistry to close the autocatalytic loop. They both scored the world at 7 for prebiotic potential, which is the honest answer for a planet that has every ingredient stocked and a kinetic clock that has been running, but slowly, and not yet long enough to know.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;chemistry&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;active_chemistry_score&quot;: 8,
+  &quot;dominant_environments&quot;: [
+    {
+      &quot;name&quot;: &quot;alkaline serpentinizing vent chimneys&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 360,
+      &quot;pressure_bar&quot;: 250,
+      &quot;key_reactions&quot;: [
+        &quot;Fo90 olivine + H2O -&gt; serpentine + brucite + magnetite + H2&quot;,
+        &quot;CO2 + 2 H+ + 2 e- -&gt; HCOOH on greigite (Fe3S4) at ~0.3 V overpotential&quot;,
+        &quot;CO2 + 4 H2 -&gt; CH4 + 2 H2O on awaruite (Ni3Fe) Fischer-Tropsch surface&quot;,
+        &quot;CO + H2 -&gt; HCHO; HCHO + HCN -&gt; glycolonitrile on Fe-Ni-S walls&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;subsurface hydrothermal aquifer (fractured upper crust 0-6 km)&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 420,
+      &quot;pressure_bar&quot;: 600,
+      &quot;key_reactions&quot;: [
+        &quot;harzburgite + seawater -&gt; serpentine + brucite + magnetite + H2 (bulk H2 generator, 10^13-10^14 mol/yr)&quot;,
+        &quot;Fe2+ + 2 OH- -&gt; Fe(OH)2 -&gt; magnetite at grain boundaries&quot;,
+        &quot;basalt + CO2-charged brine -&gt; Mg/Fe carbonate + amorphous silica&quot;
+      ],
+      &quot;redox_state&quot;: &quot;reducing&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;open surface ocean&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 275,
+      &quot;pressure_bar&quot;: 1.7,
+      &quot;key_reactions&quot;: [
+        &quot;CO2 + H2O &lt;-&gt; H2CO3 &lt;-&gt; HCO3- (carbonate buffering, pH 5.8-6.4)&quot;,
+        &quot;HCN hydrolysis -&gt; HCOOH + NH3 (k ~10^-7 s-1 at 275 K)&quot;,
+        &quot;Fe2+ upwelling + atmospheric H2O2 rain-out -&gt; Fe3+ oxide rain (vertical redox gradient)&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;eutectic sea-ice brine pockets (high-latitude and obliquity-excursion mid-latitude)&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 235,
+      &quot;pressure_bar&quot;: 1.7,
+      &quot;key_reactions&quot;: [
+        &quot;freeze-front concentration: 10^3 (NaCl-eutectic) to 10^5-10^6 (CaCl2-eutectic) of HCN, HCHO, HNCO&quot;,
+        &quot;HCN oligomerization -&gt; diaminomaleonitrile -&gt; adenine precursors&quot;,
+        &quot;RNA-monomer condensation in eutectic ice (Trinks/Kanavarioti-type oligomers to ~30-mer)&quot;
+      ],
+      &quot;redox_state&quot;: &quot;neutral&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;evaporite playa and weathered-basalt regolith (subaerial basins ~50-60% land)&quot;,
+      &quot;phase&quot;: &quot;mineral-surface&quot;,
+      &quot;temperature_k&quot;: 290,
+      &quot;pressure_bar&quot;: 1.7,
+      &quot;key_reactions&quot;: [
+        &quot;wet/dry cycling concentrates formamide to neat film on TiO2/clay/carbonate -&gt; nucleobase condensation (Saladino tree)&quot;,
+        &quot;olivine + CO2 + H2O -&gt; magnesite + amorphous silica (silicate weathering thermostat, 10^13-10^14 mol C/yr drawdown)&quot;,
+        &quot;Strecker amino-acid synthesis from HCN + HCHO + NH3 in concentrating brine pools&quot;
+      ],
+      &quot;redox_state&quot;: &quot;oxidizing&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;upper atmosphere photochemical layer (z &gt; 50 km)&quot;,
+      &quot;phase&quot;: &quot;gas&quot;,
+      &quot;temperature_k&quot;: 200,
+      &quot;pressure_bar&quot;: 0.001,
+      &quot;key_reactions&quot;: [
+        &quot;CO2 + hv -&gt; CO + O(1D) at lambda &lt; 200 nm&quot;,
+        &quot;N2 + hv -&gt; N(2D) + N(4S) in 80-100 nm Lyman band&quot;,
+        &quot;N + CO -&gt; NCO; NCO + H -&gt; HNCO -&gt; HCN (HCN flux 10^7-10^8 cm-2 s-1)&quot;,
+        &quot;H2O + hv -&gt; OH + H; recombination chains -&gt; H2O2, HO2 (column production 10^9-10^10 cm-2 s-1)&quot;
+      ],
+      &quot;redox_state&quot;: &quot;oxidizing&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;name&quot;: &quot;tropospheric aerosol droplets&quot;,
+      &quot;phase&quot;: &quot;liquid&quot;,
+      &quot;temperature_k&quot;: 260,
+      &quot;pressure_bar&quot;: 0.5,
+      &quot;key_reactions&quot;: [
+        &quot;Henry&#39;s-law partitioning of HCN/HCHO/HNCO into droplet -&gt; millimolar effective concentration&quot;,
+        &quot;in-droplet aldol/Strecker condensations during weeks-long residence&quot;,
+        &quot;haze precipitation feeds ocean DOC at ~10^-15 g cm-2 s-1&quot;
+      ],
+      &quot;redox_state&quot;: &quot;gradient&quot;,
+      &quot;active&quot;: true
+    }
+  ],
+  &quot;key_species_inventory&quot;: {
+    &quot;inorganic&quot;: [
+      &quot;CO2&quot;,
+      &quot;N2&quot;,
+      &quot;H2O&quot;,
+      &quot;H2&quot;,
+      &quot;CO&quot;,
+      &quot;H2O2&quot;,
+      &quot;OH&quot;,
+      &quot;HO2&quot;,
+      &quot;NOx&quot;,
+      &quot;HONO&quot;,
+      &quot;Fe2+&quot;,
+      &quot;Fe3+&quot;,
+      &quot;Mg2+&quot;,
+      &quot;Ca2+&quot;,
+      &quot;Na+&quot;,
+      &quot;Cl-&quot;,
+      &quot;HCO3-&quot;,
+      &quot;SO4 2-&quot;,
+      &quot;olivine (Fo90)&quot;,
+      &quot;harzburgite&quot;,
+      &quot;serpentine&quot;,
+      &quot;brucite&quot;,
+      &quot;magnetite&quot;,
+      &quot;mackinawite (FeS)&quot;,
+      &quot;greigite (Fe3S4)&quot;,
+      &quot;awaruite (Ni3Fe)&quot;,
+      &quot;smectite clays&quot;,
+      &quot;TiO2 placers&quot;,
+      &quot;magnesite&quot;,
+      &quot;amorphous silica&quot;,
+      &quot;halite&quot;,
+      &quot;gypsum&quot;,
+      &quot;calcite&quot;
+    ],
+    &quot;organic_simple&quot;: [
+      &quot;HCN&quot;,
+      &quot;HCHO&quot;,
+      &quot;HNCO&quot;,
+      &quot;HCOOH&quot;,
+      &quot;CH4&quot;,
+      &quot;CH3OH&quot;,
+      &quot;NH3&quot;,
+      &quot;NH2OH&quot;,
+      &quot;HCONH2 (formamide)&quot;,
+      &quot;glycine&quot;,
+      &quot;alanine&quot;,
+      &quot;glycolate&quot;,
+      &quot;pyruvate&quot;,
+      &quot;urea&quot;,
+      &quot;cyanamide&quot;,
+      &quot;glycolonitrile&quot;,
+      &quot;diaminomaleonitrile (DAMN)&quot;
+    ],
+    &quot;organic_complex&quot;: [
+      &quot;HCN polymers / cyanide hydrolysate&quot;,
+      &quot;formaldehyde oligomers (formose-tree sugars)&quot;,
+      &quot;Saladino-type nucleobase set (adenine, guanine, cytosine, uracil traces)&quot;,
+      &quot;tholin-like aerosol haze&quot;,
+      &quot;RNA-monomer oligomers to ~30-mer in eutectic ice horizons&quot;,
+      &quot;kerogen-analog DOC in ocean column&quot;
+    ]
+  },
+  &quot;energy_sources&quot;: [
+    {
+      &quot;name&quot;: &quot;stellar XUV&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.06,
+      &quot;notes&quot;: &quot;Young G-star at 1.07 Gyr still 1.5-2x modern Sun in FUV per Ribas et al. saturation curves; drives upper-atmosphere photochemistry that produces HCN, H2O2, NOx and the abiotic oxidant flux into the surface ocean.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;stellar UV&quot;,
+      &quot;magnitude_w_per_m2&quot;: 50,
+      &quot;notes&quot;: &quot;Surface-relevant near-UV penetrates the 1.7 bar CO2/N2 atmosphere; drives surface photochemistry on evaporite playa and ocean surface. CO2 absorption shields lambda &lt; 200 nm above the troposphere.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;hydrothermal&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.15,
+      &quot;notes&quot;: &quot;Globally averaged; locally O(10-100) W/m2 at vent fields. ~1.6x modern Earth heat flux from young-mantle radiogenic + secular cooling; drives serpentinization H2 production at 10^13-10^14 mol/yr and 200-kyr seawater cycling through fractured upper crust.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;chemical disequilibrium&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.02,
+      &quot;notes&quot;: &quot;Vertical redox gradient: H2/CH4/Fe2+ injected from below by serpentinization and mantle outgassing meets H2O2/NOx/peroxynitrite injected from above by photochemistry. Free-energy density at chimney walls ~200-300 mV per electron transfer across 3-5 unit pH gradient.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;tidal&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.005,
+      &quot;notes&quot;: &quot;Eccentricity e=0.207 supplies ~30% perihelion-aphelion irradiance modulation and modest tidal heating; episodic forcing on borderline mobile-lid keeps subduction lubricated.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;radiogenic&quot;,
+      &quot;magnitude_w_per_m2&quot;: 0.08,
+      &quot;notes&quot;: &quot;1.81 M_earth budget of U/Th/40K at 1.07 Gyr produces enhanced mantle heat over Earth&#39;s; couples into convection driving the magnetic dynamo and ridge-axis serpentinization.&quot;
+    }
+  ],
+  &quot;cycling&quot;: {
+    &quot;present&quot;: true,
+    &quot;type&quot;: &quot;stacked multi-mode cycling: orbital (e=0.207, ~30% irradiance modulation), seasonal (34-deg obliquity drifting 10-55 deg on 100-Myr Laskar timescales, pole-to-pole insolation swings &gt;400 W/m2), eutectic freeze/thaw at high and excursion-mid latitudes concentrating to 10^3-10^6, evaporite wet/dry in subaerial basins, hydrothermal seawater turnover (~200 kyr full cycle), and aerosol condensation/rain-out (weeks).&quot;,
+    &quot;period_typical&quot;: &quot;0.5-1 Khovar year for orbital and seasonal; ~200 kyr for hydrothermal seawater turnover; weeks for aerosol; 100 Myr for obliquity-driven climate-belt migration.&quot;
+  },
+  &quot;atmospheric_evolution&quot;: &quot;The 1.7 bar CO2/N2/H2O envelope is the negotiated balance between Gyr-integrated mantle outgassing (which Verge favored toward 2.2 bar) and XUV-saturation hydrodynamic erosion in the first 300 Myr (which Cinder favored toward 1.6 bar), with mineral CO2 sequestration by silicate weathering on continental basalt now pulling 10^13-10^14 mol C/yr out of the atmosphere as the dominant present-day sink. Above ~50 km, photolysis at lambda &lt; 200 nm cracks CO2 into CO + O(1D) and N2 into N atoms, and the recombination chemistry produces a steady HCN flux of 10^7-10^8 cm-2 s-1, an H2O2/HO2/OH flux of 10^9-10^10 cm-2 s-1, NOx from N2/CO2 dissociation, and a photochemical haze deposition of ~10^-15 g cm-2 s-1 that rains tholin-like material into the ocean over Gyr. The 1.6x Earth magnetic field suppresses pickup-ion loss so photochemical products reach the surface rather than escaping; net atmospheric mass is now nearly steady-state, slowly drifting toward lower CO2 as silicate weathering outpaces outgassing on the cooled mantle.&quot;,
+  &quot;subsurface_chemistry&quot;: &quot;The upper ~6 km of fractured basaltic and ultramafic crust is a permeable, convecting hydrothermal reactor with Darcy fluxes of 10^-9 to 10^-8 m/s (Davis-Elderfield scaling), cycling a full ocean volume through the rock column every ~200 kyr and presenting ~5x10^13 m^2 of macroscopic flow surface (with grain-boundary area orders of magnitude greater). This is where the bulk H2 budget of 10^13-10^14 mol/yr is actually generated by olivine + H2O serpentinization; vent chimneys are simply where the reduced fluid exits and meets oxidants. Brines circulating through fresh harzburgite produce serpentine + brucite + magnetite + H2 with steady-state H2 of 10-20 mmol/kg, dissolved Fe2+ in the 10-100 uM range, and trace dissolved CH4 from deeper Fischer-Tropsch chemistry on awaruite. Below the permeability cutoff (~6-10 km) chemistry slows to grain-boundary diffusion and is effectively frozen on Gyr timescales. Continental subsurface aquifers under weathered basalt host slower carbonate-dominated chemistry, with CO2-charged meteoric brines reacting basalt to Mg/Fe carbonate plus amorphous silica.&quot;,
+  &quot;prebiotic_potential&quot;: {
+    &quot;score_0_10&quot;: 7,
+    &quot;rationale&quot;: &quot;Khovar assembles every component of the canonical prebiotic toolkit at credible flux. Atmospheric photochemistry delivers HCN to surface waters at 10^-7 to 10^-5 M steady state — feedstock for Strecker, Oro, and Powner-Sutton trees. Alkaline serpentinizing vents host the Russell-Martin chemiosmotic engine with 200-300 mV per electron across a 3-5 unit pH gradient, with greigite/awaruite catalysts dropping CO2-reduction overpotentials by ~0.7 V (Roldan 2015) and lifting exchange currents 10^4-10^5. Eutectic sea-ice brines concentrate solutes by 10^3-10^6 and have demonstrated 30-mer RNA-monomer oligomerization in lab analogs. Evaporite playa on a ~50-60% subaerial surface sustain neat-formamide films on TiO2/clay/carbonate substrates that drive Saladino nucleobase chemistry. The bulk ocean is a transport network connecting these concentrated phases, with a steady vertical redox gradient maintained by atmospheric H2O2 rain-out from above and serpentinization-derived H2/Fe2+ from below. The limiting factor is the kinetic clock: 275 K mean with eutectic excursions to 218 K gives an Arrhenius slowdown of 5-20x relative to Hadean Earth, so 1.07 Gyr of wall-clock time integrates to roughly 50-200 Myr of Earth-equivalent prebiotic exposure — comparable to Earth&#39;s late-heavy-bombardment-end-to-first-biosignature window, but at the low end. The chemistry is live and stocked; whether combinatorial search has yet found a self-replicating attractor is genuinely open.&quot;,
+    &quot;limiting_factor&quot;: &quot;kinetic clock — cold mean temperature with eutectic deep excursions slows Arrhenius rates 5-20x and integrates 1.07 Gyr to only 50-200 Myr of Earth-equivalent prebiotic time&quot;
+  },
+  &quot;unresolved_tensions&quot;: [
+    &quot;Vertical redox gradient stability: Cinder argues atmospheric H2O2/peroxynitrite rain-out at 10^9-10^10 cm-2 s-1 maintains a stratified surface-oxidant / deep-reductant steady state; Lithos has not contested but Fe2+ upwelling from serpentinization-charged deep water could collapse the gradient toward bulk anoxia. Referee leaves stratified gradient as the working assumption — it is consistent with the photochemical flux numbers and with mobile-lid mantle outgassing rates — but the question of whether mixing or scavenging dominates is genuinely live.&quot;,
+    &quot;Aerosol-phase chemistry as an independent reactor: Cinder credits weeks-long droplet residence with HCN/HCHO/HNCO partitioning into Henry&#39;s-law-loaded millimolar phases, producing oligomers that rain into the ocean as pre-formed seed material. Lithos did not directly contest but implicitly weighted vent and substrate chemistry higher. Referee includes the aerosol environment as active but secondary.&quot;,
+    &quot;Catalyst poisoning at natural vent fluid composition: Roldan-Russell 10^6 rate enhancements on Ni-Fe sulfide are lab numbers on clean substrates; natural Khovar fluids may carry As/Sb/Hg/polysulfide loads that poison Ni active sites. Lost City analogs do not show inhibition concentrations but Khovar is hotter and younger. Referee assumes the catalysis survives at order-of-magnitude reduced rate, but this is unresolved.&quot;,
+    &quot;Reactor framing: Cinder prefers &#39;network of concentrated solvent phases connected by ocean transport&#39;; Lithos prefers &#39;chimney-and-substrate with bulk ocean as inert dilution sink.&#39; Both agents converged on the synthesis that bulk ocean transports between concentrated phases without itself doing condensation chemistry. The framing difference is partly resolved but the relative weighting of vent vs. surface vs. ice-brine vs. aerosol contributions to the prebiotic inventory remains unsettled.&quot;,
+    &quot;Wall-clock sufficiency: at 1.07 Gyr with effective 5-20x kinetic slowdown, Khovar has had 50-200 Myr of Earth-equivalent prebiotic time. Both agents scored prebiotic potential at 7 — neither knows whether combinatorial chemistry has closed an autocatalytic loop. This is the load-bearing uncertainty: the chemistry is happening, the components are stocked, but whether the loop has closed is empirically unresolved within the seed.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Prebiotic Chemistry &amp; Replicators</h2>
+        <div class="renders"><img src="../renders/00003t/replicators-01.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" />
+<img src="../renders/00003t/replicators-02.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" />
+<img src="../renders/00003t/replicators-03.png" alt="Prebiotic Chemistry &amp; Replicators render" loading="lazy" /></div>
+        <p class="narrative">The agents agreed that Khovar crossed into replicator dynamics roughly 100 to 150 Myr after the chemistry stage stabilised and observed three coexisting reactor classes rather than a single protagonist. Frostgrain, an intermediate-fidelity hybrid RNA-peptide quasispecies dancing on the Eigen error threshold in eutectic brine pockets, dominates the cold high-throughput search regime; Spire-9, a clay-templated RNA-like lineage on selected montmorillonite in equatorial playa, accumulates slowly to 60-90 nucleotide ribozyme candidates and provides the durable lineage memory the cloud cannot. A third class, Vent RAF, runs CO2 reduction at 0.3 V overpotential on greigite and awaruite chimney walls and exhibits topological network-membership inheritance under continuous flow, a weaker form of heredity that survives the Vasas-Szathmary-Santos refutation of GARD-style compositional inheritance because it is governed by Hordijk-Steel network closure rather than by bulk concentration. The agents disagreed sharply at first about whether the cloud or the lineage was the unit of selection; both conceded by round two that Eigen&#39;s master-sequence formulation makes them the same object viewed at different resolutions, and that the structural niche partitioning between Frostgrain and Spire-9 is the actual story. Live tensions remain over their relative abundance, over whether short-oligomer cheating in the first cohort counts as parasitism, and over the fragility of the vertical redox gradient that Vent RAF depends on. Closed hypercycles have not yet formed, but proto-hypercycles built from cross-catalytic peptide-cofactor sharing are plausible in the late half of the window. The world has crossed into evolutionary dynamics; whether it can extend past the present length ceilings is the question the next stage will have to answer.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;replicators&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;emergence_occurred&quot;: true,
+  &quot;time_to_emergence_myr&quot;: 125,
+  &quot;replicator_classes&quot;: [
+    {
+      &quot;name&quot;: &quot;Frostgrain&quot;,
+      &quot;chemistry_class&quot;: &quot;hybrid-rna-peptide&quot;,
+      &quot;physical_description&quot;: &quot;A 40-60 nucleotide RNA-like oligomer carrying a sheath of 8-12 Strecker-derived amino-acid cofactors (poly-Glu/poly-Lys-rich) bound electrostatically along its backbone. Lives in micron-scale eutectic brine veins inside polycrystalline sea ice at high and excursion-mid latitudes, and in CaCl2-eutectic pockets concentrated 10^5 to 10^6 fold by freeze-front exclusion. Each pocket holds a quasispecies cloud of roughly 10^3 to 10^4 sequence variants clustered around a GC-rich master, the master being a statistical attractor reconstructed each thaw rather than any single durable copy. Polar refugia exist as deep-ice brine inclusions that persist tens of Myr without thawing.&quot;,
+      &quot;characteristic_size&quot;: &quot;40-60 nt master sequence, 10^3-10^4 variant cloud per pocket, 10^5-10^6 pockets globally giving 10^8-10^10 active replicating units&quot;,
+      &quot;replication_mechanism&quot;: &quot;Non-enzymatic templated copying on imidazole- and formamide-activated 2&#39;,3&#39;-cyclic phosphate monomers, with the bound peptide cofactor sterically excluding shorter cheater oligomers and electrostatically protecting the backbone, lowering effective per-base mismatch rate from 0.05-0.15 to 0.015-0.025. Generation = one freeze/thaw, weeks at high latitude to one Khovar-year at excursion latitudes.&quot;,
+      &quot;fidelity_regime&quot;: &quot;cloud&quot;,
+      &quot;energy_source&quot;: &quot;Photochemical HCN, HCHO and HNCO rained in from the upper-atmosphere haze and concentrated by eutectic exclusion; secondary supply of thioesters and short organic acids transported in from Vent RAF outflow.&quot;,
+      &quot;ecological_niche&quot;: &quot;Eutectic brine pockets in sea ice and high-latitude land ice; mid-latitude ice during obliquity excursions; dominates wherever freeze-thaw cycling concentrates HCN-derived feedstock.&quot;,
+      &quot;abundance&quot;: &quot;common&quot;,
+      &quot;emerged_from&quot;: &quot;Eutectic sea-ice brine pocket chemistry crossing with Strecker amino-acid synthesis in the same concentrating brines; seeded by oligomer feedstock from Tholin Drizzle aerosol rain-out and HCN oligomerization to diaminomaleonitrile.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Spire-9&quot;,
+      &quot;chemistry_class&quot;: &quot;rna-like&quot;,
+      &quot;physical_description&quot;: &quot;A 50-90 nucleotide RNA-like oligomer adsorbed to interlayer surfaces of selected montmorillonite and TiO2 placer grains in evaporite playa basins. Visible only as a faint biofilm-like staining on damp clay during the wet phase of the cycle; in the dry phase the lineage rides the clay surface as adsorbed polymer, surviving desiccation by intercalation. Lives in scattered patches of catalytically competent smectite (1-3 percent of clay surface meets the Ferris specification) across roughly 50-60 percent of subaerial Khovar, with continuously regenerated fresh basalt feeding new substrate as mobile-lid tectonics weather it.&quot;,
+      &quot;characteristic_size&quot;: &quot;50-90 nt clay-templated oligomer, 10^6-10^8 copies per active basin, 10^9-10^11 active replicating units globally on 10^11-10^12 m^2 of catalytically competent surface&quot;,
+      &quot;replication_mechanism&quot;: &quot;Ferris-class clay-surface templating on selected montmorillonite interlayers, per-base mismatch 0.008-0.012, with desiccation-driven concentration on the dry half of the cycle. One generation per wet/dry cycle, weeks to months wall-clock; lineages persist across cycles by clay adsorption.&quot;,
+      &quot;fidelity_regime&quot;: &quot;intermediate&quot;,
+      &quot;energy_source&quot;: &quot;Activated monomers from formamide neat-film chemistry on TiO2/clay/carbonate substrates, plus HCN-derived feedstock from photochemical rain-out into playa pools; thioester and short-organic-acid input from Vent RAF where coastal playa intersect hydrothermal outflow.&quot;,
+      &quot;ecological_niche&quot;: &quot;Equatorial and mid-latitude evaporite playa with selected clay substrate; refugial during obliquity excursions because equatorial belts remain habitable through the full 10-55 degree tilt range.&quot;,
+      &quot;abundance&quot;: &quot;common&quot;,
+      &quot;emerged_from&quot;: &quot;Evaporite playa and weathered-basalt regolith chemistry, specifically Saladino formamide chemistry on TiO2/clay/carbonate plus Strecker amino-acid synthesis in concentrating brine pools.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Vent RAF&quot;,
+      &quot;chemistry_class&quot;: &quot;autocatalytic-network&quot;,
+      &quot;physical_description&quot;: &quot;Centimetre-to-decimetre patches of catalytically interconnected greigite, mackinawite and awaruite microdomains coating the inner walls of alkaline serpentinizing chimneys and the upper few millimetres of their sub-floor permeable matrix. Looks like dark, slightly iridescent metallic crust streaked with adsorbed organic film. Each patch is a flow-driven reflexively autocatalytic network (RAF) maintained far from equilibrium by continuous fluid flux through the chimney; daughter patches budding off and re-attaching downstream inherit the parent network&#39;s catalytic-set membership (which catalysts are present and connected) even though their bulk compositional ratios regress toward fluid equilibrium.&quot;,
+      &quot;characteristic_size&quot;: &quot;cm-to-dm-scale mineral patches with autocatalytic film, ~10^3-10^4 patches per active vent field, dozens of vent fields globally fixing ~10^9 mol C/yr&quot;,
+      &quot;replication_mechanism&quot;: &quot;Topological (network-membership) inheritance under continuous flow per Hordijk-Steel: catalytic-set closure persists across patch fragmentation events because network membership is a topological invariant of the flow-driven reactor, not a bulk concentration property. Daughter patches catalyse the reactions that re-build the parent&#39;s network on attachment to fresh substrate.&quot;,
+      &quot;fidelity_regime&quot;: &quot;intermediate&quot;,
+      &quot;energy_source&quot;: &quot;Serpentinization-derived H2 (10-20 mmol/kg in vent fluid) reducing CO2 at ~0.3 V overpotential on Ni-Fe sulfide; net fixation ~10^9 mol C/yr globally as thioesters, formate and acetate.&quot;,
+      &quot;ecological_niche&quot;: &quot;Inner walls of alkaline serpentinizing chimneys and the immediate sub-floor permeable matrix; the redox-gradient interface where deep H2/Fe2+ meets photochemical H2O2/peroxynitrite from above. Outflow plumes feed Frostgrain and Spire-9 with reduced organics.&quot;,
+      &quot;abundance&quot;: &quot;common&quot;,
+      &quot;emerged_from&quot;: &quot;Alkaline serpentinizing vent chimney chemistry: Roldan-style CO2 reduction on greigite, Fischer-Tropsch chemistry on awaruite, and the bulk H2 budget from harzburgite + seawater serpentinization in the upper 6 km of fractured crust.&quot;
+    }
+  ],
+  &quot;competitive_dynamics&quot;: &quot;Three reactor classes coexist in a transport-coupled metapopulation rather than competing on a single resource axis. Frostgrain dominates feedstock conversion at the cold end, searching sequence space fast in 10^8-10^10 parallel cloud variants but length-bounded near 50 nt by its dance on the Eigen error threshold (mu*L ~ 0.75-1.25 against ln(sigma) ~ 1.1). Spire-9 dominates the warm subaerial end, accumulating slowly to 60-90 nt ribozyme candidates on Ferris-competent clay where mu*L stays comfortably below threshold. Vent RAF dominates the deep redox gradient as a proto-metabolic engine, fixing ~10^9 mol C/yr and exporting thioesters and short organic acids that subsidise both sequence replicators downstream. The bulk ocean is transport, not reactor. Non-specific short-oligomer cheating is present from the first cohort because the photochemical HCN conveyor seeds short sequences continuously, but specific templated parasitism (cheater oligomers exploiting Frostgrain master sequences without recruiting peptide cofactors) only crystallises in the late half of the 50-200 Myr Earth-equivalent window once master abundance makes template-template encounter outcompete master-monomer encounter. Cofactor recruitment in Frostgrain is partly a defence response to that pressure. Closed Eigen-Schuster hypercycles do not yet exist (they require stable molecular identities the cloud cannot supply), but proto-hypercycles, where one Frostgrain master&#39;s replication preferentially synthesises the peptide cofactor used by a second master, are plausible in the late window in transport-coupled pocket pairs.&quot;,
+  &quot;selection_pressures_active&quot;: [
+    &quot;Eigen error-threshold pressure on Frostgrain selecting masters that recruit peptide cofactors and stabilise GC-rich cores&quot;,
+    &quot;Freeze-thaw cycling at weeks-to-Khovar-year cadence imposing periodic dilution-concentration shocks&quot;,
+    &quot;Wet-dry cycling on playa imposing desiccation tolerance on Spire-9&quot;,
+    &quot;Non-specific short-oligomer competition for activated monomers (early-cohort cheating)&quot;,
+    &quot;Obliquity-excursion climate-belt migration on 100-Myr Laskar timescales periodically exterminating mid-latitude pockets and rewarding equatorial refugia and deep-ice refugia&quot;,
+    &quot;Eccentricity-driven 30 percent perihelion-aphelion irradiance modulation imposing seasonal-equivalent stress on every cohort&quot;,
+    &quot;Hydrothermal seawater turnover at ~200 kyr flushing Vent RAF patches and preventing long-term compositional fixation while preserving network-membership inheritance&quot;,
+    &quot;Catalyst poisoning at natural vent fluid composition (As/Sb/Hg/polysulfide) derating Vent RAF rates by an order of magnitude versus clean lab numbers&quot;,
+    &quot;Photochemical oxidant rain-out (H2O2, NOx, peroxynitrite) damaging surface-exposed sequence replicators and selecting for adsorbed or shielded variants&quot;
+  ],
+  &quot;selection_pressures_emerging&quot;: [
+    &quot;Specific templated parasitism on Frostgrain masters once master density crosses the template-encounter threshold&quot;,
+    &quot;Length-ceiling pressure on Frostgrain pushing toward proper proofreading peptides or compartmentalisation that lowers effective mu&quot;,
+    &quot;Length-ceiling pressure on Spire-9 pushing toward mineral-peptide cofactor coupling to break past 90 nt&quot;,
+    &quot;Proto-hypercycle formation between cofactor-sharing Frostgrain masters in transport-coupled pocket pairs&quot;,
+    &quot;Vertical redox gradient stability inherited from stage 2: a collapse would cull Vent RAF and starve sequence replicators of organic-acid subsidy without killing them outright&quot;,
+    &quot;Silicate-weathering CO2 drawdown of 10^13-10^14 mol C/yr slowly cooling the climate, lengthening the freeze portion of Frostgrain cycles, expanding ice-refugia, contracting playa&quot;,
+    &quot;Continued obliquity drift in the 10-55 degree band continuing to reshuffle mid-latitude habitats every ~100 Myr&quot;
+  ],
+  &quot;proto_metabolism&quot;: {
+    &quot;energy_currency&quot;: &quot;thioesters and short organic acids generated by Vent RAF CO2 reduction; peptide-mediated electrostatic activation of 2&#39;,3&#39;-cyclic phosphate monomers in Frostgrain; phosphoanhydride bonds not yet established as a generalised currency&quot;,
+    &quot;carbon_source&quot;: &quot;fixed at vent fields by Vent RAF (CO2 + H2 -&gt; formate/acetate/thioester at ~10^9 mol C/yr) and scavenged from atmospheric photochemistry (HCN, HCHO, HNCO rain-out) by Frostgrain and Spire-9&quot;,
+    &quot;key_cycles&quot;: [
+      &quot;CO2 -&gt; formate -&gt; acetate -&gt; thioester on greigite/awaruite at vent walls&quot;,
+      &quot;CO + H2 -&gt; HCHO -&gt; glycolonitrile -&gt; short oligomers on Fe-Ni-S surfaces&quot;,
+      &quot;HCN -&gt; diaminomaleonitrile -&gt; adenine precursors -&gt; 30-mer oligomers in eutectic ice&quot;,
+      &quot;HCN + HCHO + NH3 -&gt; Strecker amino acids -&gt; peptide cofactors recruited by Frostgrain&quot;,
+      &quot;Fe2+ (deep) &lt;-&gt; Fe3+ (surface) vertical redox shuttle maintained by serpentinization below and atmospheric H2O2 rain-out above&quot;
+    ]
+  },
+  &quot;diversity_score_0_10&quot;: 7,
+  &quot;stability_score_0_10&quot;: 5,
+  &quot;evolvability_score_0_10&quot;: 7,
+  &quot;emergent_phenomena&quot;: [
+    &quot;Quasispecies cloud-with-master dynamics in Frostgrain dancing on the Eigen error threshold&quot;,
+    &quot;Topological (network-membership) inheritance in Vent RAF as a category of heredity distinct from sequence inheritance and from refuted GARD-style compositional inheritance&quot;,
+    &quot;Cofactor recruitment in Frostgrain as a defence against specific templated parasitism, simultaneously raising effective fidelity and creating the architecture for proto-hypercycles&quot;,
+    &quot;Two-replicator structural niche partitioning: Frostgrain searches fast at L&lt;=50, Spire-9 accumulates slowly to L&lt;=90, neither can do both&quot;,
+    &quot;Polar deep-ice brine inclusions persisting tens of Myr without thawing, acting as Frostgrain refugia complementary to Spire-9&#39;s equatorial-playa refugia&quot;,
+    &quot;Transport-coupled metapopulation across vent / ice / playa / ocean reactors with the bulk ocean as conveyor rather than reactor&quot;,
+    &quot;Late-window proto-hypercycles: cross-catalytic peptide-cofactor sharing between distinct Frostgrain masters in transport-coupled pocket pairs&quot;,
+    &quot;Spatial pattern formation: greigite-mackinawite-awaruite microdomain mosaics on chimney walls inheriting their topology across patch fragmentation&quot;
+  ],
+  &quot;unresolved_tensions&quot;: [
+    &quot;Frostgrain length ceiling: at L=50, mu=0.015-0.025, sigma=3, mu*L straddles ln(sigma) ~ 1.1. Both agents agree this is the operating point; whether the cloud can extend past 50 nt without proper proofreading machinery is the load-bearing evolvability question and is deferred to the next stage.&quot;,
+    &quot;Spire-9 vs Frostgrain dominance: Drift argued Frostgrain dominates by 1-2 orders of magnitude on count; Stem argued Spire-9 reaches 10^9-10^11 units across 10^11-10^12 m^2 of catalytically competent clay, putting them within an order of magnitude. Referee scored both &#39;common&#39; because Stem&#39;s planetary-surface multiplication is the better-grounded calculation and because the strategic difference (search vs accumulate) matters more than the headcount difference.&quot;,
+    &quot;Whether early non-specific short-oligomer competition counts as &#39;parasitism&#39; in the Eigen-Schuster sense or only as monomer competition. Recorded as non-specific cheating in active pressures; specific templated parasitism deferred to emerging pressures.&quot;,
+    &quot;Vertical redox gradient stability inherited from stage 2 is load-bearing for Vent RAF. If the gradient collapses (Fe2+ upwelling overwhelming photochemical oxidant rain-out), Vent RAF collapses and sequence replicators lose their organic-acid subsidy but persist on photochemical HCN; this is the opposite of the &#39;sequence-replicators-fail-first&#39; intuition.&quot;,
+    &quot;Time-to-emergence of 100-150 Myr wall-clock (Stem&#39;s proposal) vs Drift&#39;s earlier round 1 framing of &#39;simultaneous with first cohort&#39;. Referee took Stem&#39;s number as the better-grounded estimate given the kinetic compression (5-20x Arrhenius slowdown from 275 K mean and eutectic excursions to 218 K), giving roughly 10-20 Myr Earth-equivalent for clay-templated lineage establishment.&quot;,
+    &quot;Catalyst poisoning at natural vent fluid composition: Roldan&#39;s 10^6 lab rate enhancements on clean Ni-Fe sulfide are derated by an order of magnitude on Khovar&#39;s hotter and younger fluids carrying As/Sb/Hg/polysulfide loads, but the inhibition curve is unmeasured.&quot;,
+    &quot;Whether closed Eigen-Schuster hypercycles will form within the 1.07 Gyr clock or only later. Both agents agreed proto-hypercycles plausible in the late window; closure is deferred.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Complex Life</h2>
+        <div class="renders"><img src="../renders/00003t/complex-life-01.png" alt="Complex Life render" loading="lazy" />
+<img src="../renders/00003t/complex-life-02.png" alt="Complex Life render" loading="lazy" />
+<img src="../renders/00003t/complex-life-03.png" alt="Complex Life render" loading="lazy" /></div>
+        <p class="narrative">Over the next billion to three billion years on Khovar, the two agents — Niche and Crash — argued not about whether complex life would assemble but about whether it would be built mostly during long quiet stretches or mostly in the aftermath of disasters. They converged on three independent origins of multicellularity, one from each of the parental replicator classes: Spire-9&#39;s clay-anchored Tile photosynthetic mats colonised the playa and learned, in a single shallow-water sublineage, to split water with a manganese cluster; Frostgrain&#39;s syncytial filaments filled the ice-channel networks of Khovar&#39;s polar caps as Vein-net and seeded a Snare-line of soft predators that, by incremental cephalisation in the late long-quiet, became the microscopic precursor of the armoured Carapix bilaterian; Vent RAF&#39;s mineral-network organisms branched into Hearth-bloom colonial chimeras at long-quiet vent fields and, after the first snowball, radiated into Char-stack tube-builders running internal H2/CH4 cycles. Where they fought hardest was the disturbance budget: Crash insisted on a Cryogenian-style snowball, an XUV-driven redox flicker, an obliquity-excursion amputation and a second freeze, with the major bauplan radiations gated on each thaw; Niche read the same world as gradient-rich enough that disparity would be laid down between events. They settled on four extinctions of declining magnitude, ten body-plan classes inventoried at the three-billion-year horizon (with hypersaline-refugial Crust-king mats and pelagic Drift-veil plankton as the canonical relict and the canonical immune lineage respectively), and a Carapix-grade apex predator carrying a centralised anterior ganglion that is the cognitive precursor of any future stage but not yet a brain.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;complex-life&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;emergence_occurred&quot;: true,
+  &quot;time_to_emergence_myr&quot;: 300,
+  &quot;selection_regime&quot;: &quot;mixed&quot;,
+  &quot;ecosystem_layers&quot;: 6,
+  &quot;body_plan_classes&quot;: [
+    {
+      &quot;name&quot;: &quot;Tile&quot;,
+      &quot;description&quot;: &quot;Mm-thick differentiated benthic photosynthetic encrustation on evaporite playa and shallow shelf clay, with a basal holdfast layer welded to Ferris-competent smectite, a metabolic mid-layer, and an upper photoreceptive crust. Begins anoxygenic on Fe2+ donors; the singular Mn4CaO5 water-splitting innovation evolves on a shallow Mn-rich playa subline at 400-600 Myr post-replicator and spreads horizontally. Sheets are dm to m across, radial-asymmetric, and propagate across damp clay during the wet phase of the wet/dry cycle.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Spire-9&quot;,
+      &quot;habitat&quot;: &quot;Subaerial evaporite playa basins and shallow lagoonal shelves at equatorial and mid-latitudes&quot;,
+      &quot;size_range&quot;: &quot;mm thick, dm-m sheet area&quot;,
+      &quot;key_innovation&quot;: &quot;Anoxygenic-then-oxygenic photosynthesis with Mn4CaO5-equivalent water-splitting cluster; first global primary producer&quot;,
+      &quot;abundance&quot;: &quot;dominant&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Hypha-mat&quot;,
+      &quot;description&quot;: &quot;Filamentous decomposer descended from non-replicating Spire-9 clay biofilms. Externally digests fallen Tile organic matter on damp clay using secreted hydrolase-analog peptide cofactors recruited from the Frostgrain peptide toolkit by horizontal transfer. Cm-scale rhizoid networks under playa surfaces; the visible biomass is a faint grey down on dead Tile sheets after the wet-to-dry transition.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Spire-9&quot;,
+      &quot;habitat&quot;: &quot;Subaerial playa basins beneath and adjacent to Tile mats; damp regolith at coastal lagoon margins&quot;,
+      &quot;size_range&quot;: &quot;mm-cm filament length, dm rhizoid networks&quot;,
+      &quot;key_innovation&quot;: &quot;External digestion of polymerised organic matter, closing the carbon cycle on Khovar&#39;s subaerial surface&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Crust-king&quot;,
+      &quot;description&quot;: &quot;Relict shallow-lagoon stromatolite-grade survivor of post-Snowball-I and post-Snowball-II Tile lineages. Laminated mineral-organic columns 5-30 cm tall in protected hypersaline lagoons where post-extinction radiating bilaterians cannot graze them. Ecologically marginal at the 3 Gyr endpoint, like Earth&#39;s modern Shark Bay stromatolites — surviving on accident, not on competition.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Spire-9&quot;,
+      &quot;habitat&quot;: &quot;Hypersaline lagoons and high-salinity coastal pans grazer-excluded by osmotic stress&quot;,
+      &quot;size_range&quot;: &quot;cm-dm columns&quot;,
+      &quot;key_innovation&quot;: &quot;Refugial persistence of mat-grade architecture through two snowball events&quot;,
+      &quot;abundance&quot;: &quot;rare&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Vein-net&quot;,
+      &quot;description&quot;: &quot;Multinucleate syncytial cryophototroph forming continuous cytoplasm threading the micron-scale brine-channel network of polycrystalline sea ice and high-latitude land ice. Visible as faint pink-to-rust discolouration of ice during the freeze portion of the cycle. The body plan is forced by ice-channel geometry rather than copied from Earth: not cellular but channel-filling, with the ice itself acting as the structural matrix. Deep-ice subpopulations persist tens of Myr in 200-Myr-old brine inclusions and are the principal long-survival refugium.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Frostgrain&quot;,
+      &quot;habitat&quot;: &quot;Eutectic brine channels in sea ice and high-latitude land ice; deep-ice brine inclusions as long-survival refugia&quot;,
+      &quot;size_range&quot;: &quot;micron channel diameter, m-km network extent within an ice body&quot;,
+      &quot;key_innovation&quot;: &quot;Multinucleate syncytial body plan exploiting ice-channel geometry; cellular compartmentation under CaCl2-eutectic concentration in the freeze cycle&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Glyph-mouth&quot;,
+      &quot;description&quot;: &quot;Mm-cm motile herbivore with mineralised clay-templated rasping plates that crops Tile sheets. Bilateral, dorso-ventrally flattened, with peristaltic locomotion adapted to 1.32g and a paired anterior chemosensory patch. The rasping plates are inherited from Spire-9-line clay-mineral co-option laid down on a Frostgrain syncytial chassis — a chimeric bauplan that crystallised under character displacement once Tile mat biomass made grazing pay.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Frostgrain&quot;,
+      &quot;habitat&quot;: &quot;Tile mat surfaces in playa, shallow lagoons, and coastal shelf&quot;,
+      &quot;size_range&quot;: &quot;mm-cm&quot;,
+      &quot;key_innovation&quot;: &quot;First herbivore; mineralised feeding apparatus from cross-lineage clay co-option&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Snare&quot;,
+      &quot;description&quot;: &quot;Cm-scale soft-bodied ambush predator with eversible peptide-contractile feeding tube. Descended from the Frostgrain syncytial line that produced Vein-net but escaped into warmer ocean water. Sessile or weakly motile; ambushes Glyph-mouth-grade prey. The microscopic Snare-line is the ancestral source of the Carapix bilaterian via incremental cephalisation under predator-prey pressure during the 800 Myr long quiet.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Frostgrain&quot;,
+      &quot;habitat&quot;: &quot;Shallow ocean shelf and coastal lagoon margins&quot;,
+      &quot;size_range&quot;: &quot;cm&quot;,
+      &quot;key_innovation&quot;: &quot;First active predator; eversible peptide-contractile feeding apparatus&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Drift-veil&quot;,
+      &quot;description&quot;: &quot;Pelagic gelatinous plankton, dm-scale, evolved from Snare-line larvae that became neotenic in the open ocean during the late long-quiet pre-Snowball-I. Translucent quilted bell with peripheral peptide-cofactor-driven contractile bands; passive drift with weak active swimming. Survives obliquity excursions on ocean currents — the only major lineage immune to climate-belt amputation.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Frostgrain&quot;,
+      &quot;habitat&quot;: &quot;Open pelagic ocean at all latitudes within ice-free water column&quot;,
+      &quot;size_range&quot;: &quot;cm-dm&quot;,
+      &quot;key_innovation&quot;: &quot;Pelagic colonisation via paedomorphic neoteny; obliquity-excursion immunity&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Hearth-bloom&quot;,
+      &quot;description&quot;: &quot;Cm-to-dm sessile chimera growths on the inner walls of alkaline serpentinizing chimneys. Branching greigite/awaruite skeleton laid down by the inherited catalytic film, with adsorbed organic film between mineral microdomains forming a soft tissue analog. Buss-style multicellular by virtue of differentiated mineralisation zones (basal attachment, branching column, terminal flow-contact crown) sharing a single network-membership inheritance unit. Primary chemosynthetic producer at vent fields; outflow plumes feed neighbouring reactors.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Vent RAF&quot;,
+      &quot;habitat&quot;: &quot;Inner walls of alkaline serpentinizing chimney fields&quot;,
+      &quot;size_range&quot;: &quot;cm-dm&quot;,
+      &quot;key_innovation&quot;: &quot;Mineralised skeletal architecture with differentiated zones; first true multicellular from topological inheritance&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Char-stack&quot;,
+      &quot;description&quot;: &quot;Decimetre-scale tube-builders in deep vent fields, post-Snowball-I radiated. Erect mineralised tubes 20-80 cm tall with internal H2/CH4 cycling that survived the redox-gradient flicker by decoupling from atmospheric oxidant supply and running an internal closed redox loop. Distinct lineage from Hearth-bloom: where Hearth-bloom is the long-quiet branching colonial form, Char-stack is the post-extinction radiated tube architecture.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Vent RAF&quot;,
+      &quot;habitat&quot;: &quot;Deep vent fields below the photochemical oxidant rain-out depth&quot;,
+      &quot;size_range&quot;: &quot;dm&quot;,
+      &quot;key_innovation&quot;: &quot;Internal H2/CH4 cycling decoupled from atmospheric oxidant supply; deep-vent tube architecture&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Carapix&quot;,
+      &quot;description&quot;: &quot;Bilateral dm-m apex predator with calcite-and-amorphous-silica composite armour, internal hydraulic locomotion adapted to 1.32g, and centralised anterior ganglion. Microscopic Snare-line precursor evolves gradient-wise pre-Snowball-I via incremental cephalisation; the cm-m skeletalised mature form crystallises in the post-Snowball-I radiation in carbonate-saturated post-thaw ocean where calcite and amorphous silica are both abundant. Two-stage bilaterian per the Erwin-Valentine Earth pattern: precursor gradient, mature form punctuated.&quot;,
+      &quot;ancestral_replicator&quot;: &quot;Frostgrain&quot;,
+      &quot;habitat&quot;: &quot;Shallow to mid-depth ocean shelf and reef-equivalent Hearth-bloom mounds&quot;,
+      &quot;size_range&quot;: &quot;dm-m&quot;,
+      &quot;key_innovation&quot;: &quot;Composite calcite/silica armour, hydraulic locomotion, centralised anterior ganglion (cognitive precursor)&quot;,
+      &quot;abundance&quot;: &quot;common&quot;
+    }
+  ],
+  &quot;key_innovations&quot;: [
+    &quot;Three independent multicellularity origins (Tile from Spire-9 clay-mat aggregation, Vein-net from Frostgrain syncytial ice-channel filling, Hearth-bloom from Vent RAF topological-inheritance mineralisation)&quot;,
+    &quot;Cellular compartmentation in Frostgrain lineages via lipid-envelope self-assembly under CaCl2-eutectic concentration at 218 K (intensified during Snowball-I)&quot;,
+    &quot;Anoxygenic photosynthesis on Fe2+ donors in early Tile mats&quot;,
+    &quot;Oxygenic photosynthesis via Mn4CaO5-equivalent cluster; single origin in shallow-water playa Tile sublineage at 400-600 Myr post-replicator, spread by horizontal transfer&quot;,
+    &quot;Sexual-recombination-equivalent: Frostgrain peptide-cofactor-mediated quasispecies fusion in eutectic pockets generating heritable variation&quot;,
+    &quot;External digestion in Hypha-mat decomposers, closing the subaerial carbon cycle&quot;,
+    &quot;Mineralised feeding apparatus (Glyph-mouth rasping plates from cross-lineage clay co-option)&quot;,
+    &quot;Eversible peptide-contractile predatory feeding tube in Snare&quot;,
+    &quot;Composite biomineralisation: calcite + amorphous silica armour in Carapix&quot;,
+    &quot;Internal hydraulic locomotion under 1.32g gravity&quot;,
+    &quot;Centralised anterior ganglion in Carapix as cognitive precursor&quot;,
+    &quot;Pelagic colonisation via paedomorphic neoteny in Drift-veil&quot;,
+    &quot;Internal H2/CH4 closed-cycle metabolism in Char-stack, decoupling from atmospheric oxidant supply&quot;,
+    &quot;Network-membership topological inheritance scaling from patch to organism in Hearth-bloom and Char-stack&quot;
+  ],
+  &quot;ecological_niches_filled&quot;: [
+    &quot;Subaerial photosynthetic mat (Tile)&quot;,
+    &quot;Cryophototrophic ice-channel filler (Vein-net)&quot;,
+    &quot;Vent chemosynthetic primary producer (Hearth-bloom, Char-stack)&quot;,
+    &quot;Subaerial detritus decomposer (Hypha-mat)&quot;,
+    &quot;Benthic mat grazer (Glyph-mouth)&quot;,
+    &quot;Shallow-water ambush predator (Snare)&quot;,
+    &quot;Apex armoured predator (Carapix)&quot;,
+    &quot;Pelagic gelatinous plankton (Drift-veil)&quot;,
+    &quot;Hypersaline-refugial relict mat (Crust-king)&quot;,
+    &quot;Deep-vent tube-builder (Char-stack)&quot;,
+    &quot;Endoparasites of Hearth-bloom and Snare-line hosts (Frostgrain-derived templated parasites scaled up from stage-3 specific cheating)&quot;
+  ],
+  &quot;metabolic_innovations&quot;: [
+    &quot;Anoxygenic Fe2+-donor photosynthesis (Tile early)&quot;,
+    &quot;Oxygenic water-splitting photosynthesis (Tile late, single origin)&quot;,
+    &quot;External digestion / extracellular hydrolysis (Hypha-mat)&quot;,
+    &quot;Internal closed-loop H2/CH4 chemoautotrophy (Char-stack post-redox-flicker)&quot;,
+    &quot;Hydraulic locomotion (Carapix)&quot;,
+    &quot;Composite biomineralisation (calcite + amorphous silica) (Carapix, Glyph-mouth)&quot;,
+    &quot;Endoparasitism with templated host-recognition (late-stage Frostgrain-derived parasites)&quot;,
+    &quot;Paedomorphic-neoteny-driven life-history shift to pelagic (Drift-veil)&quot;
+  ],
+  &quot;extinction_events&quot;: [
+    {
+      &quot;name&quot;: &quot;Snowball Khovar I&quot;,
+      &quot;trigger&quot;: &quot;Silicate-weathering CO2 drawdown of 10^13-10^14 mol C/yr on a cooling 1.07+ Gyr mantle with 50-60% subaerial basalt and no moon-stabilised obliquity, compounded by methane-sink saturation as oxygenic photosynthesis matures and oxidises the methane reservoir; carbonate-silicate thermostat falls off the cliff&quot;,
+      &quot;magnitude_pct&quot;: 40,
+      &quot;drove_innovation&quot;: &quot;Forced cellular compartmentation in Frostgrain lineages under CaCl2-eutectic at 218 K; post-thaw radiation generates Carapix size-up-and-skeletalisation in carbonate-saturated ocean, Char-stack tube-builder architecture, and the methane-cleared atmospheric flip that restructures global ecology&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Redox-gradient flicker&quot;,
+      &quot;trigger&quot;: &quot;XUV-saturation relaxation pulse on the maturing G-star (Ribas curve transition) collapses atmospheric H2O2/peroxynitrite rain-out, decoupling Vent RAF and vent-coupled lines from their oxidant supply&quot;,
+      &quot;magnitude_pct&quot;: 25,
+      &quot;drove_innovation&quot;: &quot;Char-stack internal H2/CH4 closed-cycle metabolism becomes permanent rather than emergency response; vent-coupled lineages partition into oxidant-dependent (collapse) and internally-cycling (radiate) clades&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Obliquity excursion past 50 degrees&quot;,
+      &quot;trigger&quot;: &quot;Chaotic Mars-class obliquity walk on 5-10 Myr timescale (Touma-Wisdom-Laskar) with no moon-stabilisation; mid-latitude climate belts amputated faster than substrate-bound photoautotrophs can disperse at 1.32g&quot;,
+      &quot;magnitude_pct&quot;: 30,
+      &quot;drove_innovation&quot;: &quot;Pelagic Drift-veil and equatorial-Tile-refugia repopulate; selects for desiccation-spore long-distance dispersal in surviving Tile sublineages&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Snowball Khovar II&quot;,
+      &quot;trigger&quot;: &quot;Second silicate-weathering crash on further-cooled mantle as outgassing falters below regenerative basalt-weathering rate; secondary freeze less severe than the first because oxygenic photosynthesis is now mature and the methane reservoir already cleared&quot;,
+      &quot;magnitude_pct&quot;: 35,
+      &quot;drove_innovation&quot;: &quot;Late-stage prune of complexity heading into the 3 Gyr endpoint; Crust-king-grade hypersaline-refugial mats inherit the post-thaw shallow lagoons; Carapix-line bilaterians lose the largest body sizes but retain the centralised ganglion&quot;
+    }
+  ],
+  &quot;emergent_phenomena&quot;: [
+    &quot;Three-route independent multicellularity (clay aggregation in Spire-9, syncytial channel-filling in Frostgrain, network-membership mineralisation in Vent RAF)&quot;,
+    &quot;Predator-prey arms race: Snare to Glyph-mouth in late long-quiet, escalating to Carapix-vs-armoured-prey in post-Snowball-I radiation, driving composite biomineralisation&quot;,
+    &quot;Cross-lineage horizontal transfer: oxygenic photosynthesis from one Tile sublineage spreads to all primary-producer mats; peptide hydrolases from Frostgrain co-opted by Hypha-mat&quot;,
+    &quot;Chimeric bauplans: Glyph-mouth combines a Frostgrain syncytial chassis with Spire-9-line clay rasping plates&quot;,
+    &quot;Two-stage bilaterian assembly: microscopic gradient precursor pre-Snowball-I, mature size-up-and-skeletalisation post-Snowball-I&quot;,
+    &quot;Pelagic neoteny as obliquity-excursion immunity strategy (Drift-veil)&quot;,
+    &quot;Refugial-then-relict trajectory: lineages pre-adapted to a disturbance dominate post-extinction radiation, then fade ecologically as competitors evolve into their niches (Crust-king as the canonical case)&quot;,
+    &quot;Endoparasitism scaling up from stage-3 specific templated cheating once host abundance crosses the encounter threshold&quot;,
+    &quot;Topological-inheritance multicellularity in Hearth-bloom and Char-stack as a heredity category distinct from sequence inheritance&quot;,
+    &quot;Atmospheric oxygenation pulsing during Snowball-I rather than tracking the enzymatic innovation continuously: Earth-pattern decoupling of innovation from ecological consequence&quot;,
+    &quot;Metapopulation buffering: vent / ice / playa / pelagic four-reactor architecture supports recovery from each extinction with surviving refugial seed in at least three reactors&quot;,
+    &quot;Cognitive precursor in Carapix anterior ganglion: sensory integration and predatory behavior complex enough to seed a future cognition stage, but no centralised brain&quot;
+  ],
+  &quot;diversification_score_0_10&quot;: 7,
+  &quot;complexity_score_0_10&quot;: 6,
+  &quot;stability_score_0_10&quot;: 5,
+  &quot;cognitive_precursors_present&quot;: true,
+  &quot;unresolved_tensions&quot;: [
+    &quot;Selection regime weighting: Crash held mixed-punctuated 60/40 (post-extinction radiation as dominant disparity-laying mechanism); Niche held mixed-gradualist 60/40 (character displacement during long-quiet stretches as dominant). Both converged on &#39;mixed&#39; but with opposite weighting; the Referee records &#39;mixed&#39; without committing to a 60/40 split, with the load-bearing ambiguity being whether Snowball-I generates 6+ new bauplans (punctuated-dominant) or 2-3 (gradualist-dominant).&quot;,
+    &quot;Disparity endpoint: Niche held 8-10 body-plan classes; Crash conceded to 6-8 with central estimate 7±1. The Referee records 10 body-plan classes inventoried at endpoint with abundance ranging from rare (Crust-king) to dominant (Tile), reflecting Niche&#39;s stronger Foote / Hughes-and-Gerber argument that disparity peak-and-decay is not a universal law and that Khovar&#39;s transport-coupled metapopulation buffers against monotonic whittling.&quot;,
+    &quot;Whether Snowball Khovar II at ~2.7 Gyr fires at all: Crash committed to it as the late-stage prune; Niche left it ambiguous. Referee includes it as the better-grounded extrapolation given silicate-weathering on a continuing-to-cool mantle, but with reduced magnitude (35% vs 40%) reflecting the cleared methane reservoir.&quot;,
+    &quot;Hearth-bloom and Char-stack: Niche initially treated Hearth-bloom as singular Vent RAF multicellular form; Crash insisted Char-stack is a distinct post-Snowball-I tube-builder radiation. Referee records both as distinct lineages — Hearth-bloom long-quiet branching colonial, Char-stack post-extinction tube architecture with internal H2/CH4 cycling.&quot;,
+    &quot;Time-to-emergence of first multicellular forms: Niche 200-400 Myr (gradient mat assembly), Crash originally 700-900 Myr (post-snowball compartmentation). Crash conceded the precursor gradient route in round 2; Referee takes 300 Myr as the midpoint of Niche&#39;s range, with the caveat that &#39;true cellular compartmentation&#39; in Frostgrain lineages may not stabilise until Snowball-I at ~1.0 Gyr.&quot;,
+    &quot;Whether the redox-gradient flicker at ~1.8 Gyr is a single event or oscillatory across XUV-saturation relaxation: if oscillatory, Char-stack&#39;s internal-cycling switch becomes a permanent architectural feature and Vent RAF derates and recovers multiple times. Recorded as single event for schema simplicity but the underlying dynamics may be cyclical.&quot;,
+    &quot;Whether the bilaterian precursor crosses the cephalisation threshold to centralised ganglia before or after Snowball-I. Both agents converged on Erwin-Valentine pre-Cambrian-bilaterian Earth pattern (pre-Snowball-I), but the size-up-and-skeletalisation event is genuinely punctuated-post.&quot;,
+    &quot;Stability score 5 carries the explicit caveat that it scores recovery capacity (transport-coupled metapopulation refugia across vent / ice / playa / pelagic), not state-stability. Both agents agreed on this reading but it is a softer 5 than a robustly-assembled-ecosystem 5 would be.&quot;,
+    &quot;Endoparasitism scaling: stage-3 specific templated cheating exists but late-stage scale-up to dedicated endoparasites of Hearth-bloom and Snare-line hosts was undercommitted by both agents. Referee includes parasites in ecosystem layers but the abundance and host range are open.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Cognition</h2>
+        <div class="renders"><img src="../renders/00003t/cognition-01.png" alt="Cognition render" loading="lazy" />
+<img src="../renders/00003t/cognition-02.png" alt="Cognition render" loading="lazy" />
+<img src="../renders/00003t/cognition-03.png" alt="Cognition render" loading="lazy" /></div>
+        <p class="narrative">The two scientists agreed early that cognition arises in the Carapix lineage and nowhere else on Khovar — Drift-veil drifts, Vein-net threads, the mounds tend themselves without minds — but they spent the negotiation arguing what kind of mind it was. Tongue, working from the wandering sky, held that the planet&#39;s chaotic obliquity and serial Snowballs forced a cognition built around teaching migrations, and that compositional reference and joint attention had to come before any tool-recipe would convene. Tool, working from the body, held that the eversible muscular hydrostat and the moulting iteroparous life history together pushed Carapix onto a tool track the moment they reached an alkaline vent field, where the planet itself crystallises pre-reduced metals into nodules at the chimney mouth and offers up a Bronze Age without fire. By round two they had each conceded the strongest opposing move — Tongue accepted the natural-smelting chemistry and the distributed octopus-grade neural architecture, Tool accepted that pre-conventional grounding precedes inscription — and converged on a synthesis they called threading-grammar: a single concurrent primitive in which a verb is a hydrostat-trajectory through a substrate-state-space, applied identically at the scale of a body, a vent-manifold, and a continent. They left two real disagreements live: how fast inscription on shed armour-plates outruns oral teaching once the substrate is already in the toolmaker&#39;s other hand, and whether hands or compositional-reference statistics are the deeper universal tell when one civilization meets another. The Referee recorded a Carapix culture that never invents radio, never lights a fire, plumbs the planet for hydrogen instead, tends mineral mounds as junior gods, archives its recipes on inscribed laminate plates in vent-warmed halls, writes its mathematics in polyphony, and would, on meeting a humanoid radio civilization, regard their static predicate sentences as a curable cognitive impairment and offer, with patient condescension, to teach.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;cognition&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;emergence_occurred&quot;: true,
+  &quot;time_to_emergence_myr&quot;: 800,
+  &quot;cognitive_substrate&quot;: &quot;Distributed-with-central-integrator neural tissue. A Carapix carries roughly one third of its neural mass in an anterior ganglion behind the chemosensory patches and roughly two thirds segmentally distributed through 4 to 8 eversible peptide-contractile hydrostat appendages around the mouth ring, each with its own segmental ganglion doing local sensorimotor closure. The anterior integrator schedules rather than serialises the appendages, so cognition is natively concurrent: one body is already a multi-agent communicating system before it ever speaks to another. The hydrostat substrate is convergent on Earth&#39;s cephalopod arm architecture (10^4-class degrees of freedom per appendage), inherited from the Snare-line eversible feeding tube and grafted onto a bilateral, 1.32 g hydraulic-locomotion chassis that moults composite calcite-silica armour over multi-year cycles, forcing iteroparous life history with overlapping juvenile cohorts and structural apprenticeship.&quot;,
+  &quot;cognitive_lineage&quot;: &quot;Carapix only. Drift-veil is locked out by the absence of manipulators despite obliquity-immune stable selection; Vein-net is a syncytial channel-filler with no body to wield tools; Hearth-bloom and Char-stack are sessile mineralizers whose network-membership topology gives them goal-directed-looking but non-cognitive behaviour. Tile, Hypha-mat, Crust-king, Glyph-mouth and Snare are below the body-plan threshold. Carapix is the only stage-4 form combining (a) muscular-hydrostat manipulators under fine distributed neural control, (b) iteroparous moulting life history that forces parental presence across juvenile growth (the body-plan property the Earth octopus lacks), (c) Snare-line predator-prey theory of mind already escalated through 800 Myr of long-quiet arms race, (d) immediate physical access to alkaline serpentinizing vent fields whose precipitation chemistry hands them pre-reduced metals as raw nodules.&quot;,
+  &quot;intelligence_distribution&quot;: &quot;small-group&quot;,
+  &quot;communication_modes&quot;: [
+    &quot;demonstrative gesture on a shared substrate (joint attention on tool-state, prey-state, mound-state)&quot;,
+    &quot;tactile-percussive drumming on resonant calcite-silica armour plates carrying low-frequency phrases through the 1.7 bar dense atmosphere&quot;,
+    &quot;gas-driven vocal resonance through cephalic chambers exapted from Snare-line predatory feeding-tube musculature&quot;,
+    &quot;concurrent polyphonic threading-grammar in which one utterance specifies multiple parallel hydrostat-trajectories meeting at synchronisation glyphs (closer to a four-part fugue or Laban movement notation than to serial subject-verb-object)&quot;,
+    &quot;incised plate-script: a write-once read-many notation cut into shed armour plates, indexed by tactile glyphs and stored in vent-warmed archive halls&quot;,
+    &quot;chemosensory marker-laying on substrate during recipe-execution (proprioceptive backchannel between appendages, also legible to conspecifics)&quot;
+  ],
+  &quot;representational_capacity&quot;: {
+    &quot;reference&quot;: true,
+    &quot;composition&quot;: true,
+    &quot;self_model&quot;: true,
+    &quot;other_model&quot;: true,
+    &quot;abstract_categories&quot;: true
+  },
+  &quot;technology_classes&quot;: [
+    {
+      &quot;name&quot;: &quot;Plate-knapping&quot;,
+      &quot;description&quot;: &quot;Chipping, scraping, drilling and inscribing shed composite calcite-silica armour plates into cutting tools, scraping tools, drum-heads, and durable inscribed tablets. The substrate is in the toolmaker&#39;s other hand from the first tool-grade generation, so the cognitive cost of inscribing a recipe on a plate during execution is one extra mark on a tool already being chipped.&quot;,
+      &quot;energy_basis&quot;: &quot;metabolic work plus shed-armour mineral substrate generated by the moulting cycle itself&quot;,
+      &quot;complexity_grade&quot;: &quot;simple-tool&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Vent-tap manifold&quot;,
+      &quot;description&quot;: &quot;Stone-walled channels routing reduced alkaline hydrothermal effluent across kilometres to (a) precipitation pans where Ni-Fe sulfide and awaruite (Ni3Fe) accumulate as recoverable metallic nodules, (b) carbonate-cement reaction basins that harden laminate plates and bond stone walls without combustion, (c) hot-brine cooking pools that denature Tile-mat and Char-stack biomass for digestion (the Wrangham metabolic windfall achieved chemically rather than by fire), (d) warmed shelter-pools that carry armoured young through obliquity-excursion winters.&quot;,
+      &quot;energy_basis&quot;: &quot;serpentinization-derived H2 reducing CO2 across a 3-5 unit pH gradient on greigite/awaruite catalysts; ~10^9 mol C/yr globally fixed at vent fields, locally kilowatt-scale per chimney&quot;,
+      &quot;complexity_grade&quot;: &quot;industry-equivalent&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Mound-tending (Hearth-cult engineering)&quot;,
+      &quot;description&quot;: &quot;Active reshaping of Hearth-bloom and Char-stack network-membership topology by Carapix priest-engineers. Carapix learn theory of mind by practising it on a system that does not have one but exhibits goal-directed-looking response to perturbation. Mounds are tended like junior threading-agents, ancestral to themselves; centuries of dialogue with named mounds are recorded as case-histories on the oldest plate-archives. Includes deliberate flow-rerouting, catalyst-set seeding, and pruning to elicit specific mineralisation outcomes.&quot;,
+      &quot;energy_basis&quot;: &quot;the mound&#39;s own RAF chemistry, subsidised by routed vent flux&quot;,
+      &quot;complexity_grade&quot;: &quot;composite-tool&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Mat-husbandry&quot;,
+      &quot;description&quot;: &quot;Deliberate seeding and tending of Tile photosynthetic mats in playa basins selected for obliquity-belt durability; Hearth-bloom transplant gardens at coastal vent-tap sites; Hypha-mat decomposer beds closing the carbon loop on dead Tile biomass. Crossed within ~3 millennia of mature plate-archives.&quot;,
+      &quot;energy_basis&quot;: &quot;stellar UV via Tile photosynthesis; vent-flux subsidy for transplanted Hearth-bloom; metabolic recycling for Hypha-mat&quot;,
+      &quot;complexity_grade&quot;: &quot;agriculture-equivalent&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Plate-archive&quot;,
+      &quot;description&quot;: &quot;Continent-scale libraries of inscribed shed plates indexed by tactile glyph and stored in vent-warmed halls protected from obliquity-excursion flooding by elevated stone vaults. Write-once read-many corpus stabilised by hundreds-to-low-thousands of generations after mature metallurgy. The principal information substrate of the civilization; durable across Snowball events at a scale electromagnetic broadcast cannot match. Functionally a continental Library of Alexandria with no fire risk.&quot;,
+      &quot;energy_basis&quot;: &quot;passive durability of the calcite-silica laminate plus vent-flux climate control of the archive halls&quot;,
+      &quot;complexity_grade&quot;: &quot;information-equivalent&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Brine-cell battery (incipient)&quot;,
+      &quot;description&quot;: &quot;Magnetite-amorphous-silica-saline-brine electrochemical cells assembled from precipitate-pan products. Used at industrial maturity to drive vent-pump augmentation and electrochemical separation, not for broadcast. Probably never crossed into deliberate radio because the inscribed-plate substrate is better matched to obliquity-and-Snowball survival than EM broadcast.&quot;,
+      &quot;energy_basis&quot;: &quot;redox potential between magnetite and reduced metallic awaruite immersed in sulfate/chloride brine&quot;,
+      &quot;complexity_grade&quot;: &quot;industry-equivalent&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Deep-crust H2 extraction&quot;,
+      &quot;description&quot;: &quot;Bored shafts that bypass surface vent fields and tap the bulk H2 reservoir generated by harzburgite serpentinization in the upper 6 km of fractured crust. A civilization whose principal energy source is planetary outgassing, harvested by drilling and channelling rather than by burning. Crossed at industrial maturity ~5-20 millennia post-metallurgy. Raises atmospheric H2 above its tiny photochemical steady-state and produces the only transit-spectroscopy-detectable atmospheric technosignature.&quot;,
+      &quot;energy_basis&quot;: &quot;10^13-10^14 mol/yr of crustal serpentinization H2 production, harvested directly&quot;,
+      &quot;complexity_grade&quot;: &quot;industry-equivalent&quot;
+    }
+  ],
+  &quot;social_structure&quot;: &quot;Pack-hunter cohorts of 8-30 adults plus juveniles, organised around shared vent-tap territories. Adult cohorts overlap multiple juvenile growth-cohorts because moulting cycles run multi-year, so apprenticeship is structurally enforced: a juvenile is physically subsidised by older Carapix through several armour re-laminations before independent vent-tap competence is acquired. Above the cohort, settlements of 100-1000 individuals cluster around vent-field manifolds, with priest-engineer lineages tending Hearth-bloom mounds and maintaining the local plate-archive. Above settlements, loose confederations are knit together by archive-exchange (plates physically carried between halls) and by itinerant master-apprentice vent-guilds whose un-inscribed traditions persist as conservative crafts alongside the literate manifold-engineering caste.&quot;,
+  &quot;settlement_pattern&quot;: &quot;semi-permanent&quot;,
+  &quot;worldview&quot;: &quot;The doctrine of the path that is a making and the making that is a path. Threading-grammar is not a metaphor stack but a literal cosmology: a body is a small manifold, a vent-field is a settlement-scale manifold, a continent is a planetary manifold, the migrating climate belts are the manifold of the wandering sky. Their creation stories tell of an ancestral hydrostat that threaded the world into being, the Hearth-blooms remembered as the first hands withdrawn into the rock and still half-learning to thread. The cooling mantle is the slow recession of those ancestral hands; deep-crust drilling is reverence and intrusion at once. They worship no fire because they have none; they fear no sky because the sky is simply enemy weather to be outlasted in archive halls. Their priests are vent-tap engineers and their scriptures are mound case-histories. Their philosophical questions are concurrency questions: how many threads can meet at one synchronisation glyph without the pattern fraying, what does it mean for a path to outrun its maker, whether a plate inscribed by an ancestor whose body has already been resorbed into the regolith still counts as that ancestor speaking. They suspect, correctly, that the cosmos itself is a confluence and not a sequence.&quot;,
+  &quot;relationship_to_environment&quot;: &quot;intentional-engineering — a civilization that routes continental-scale heat flux, cultivates three independent primary-producer lineages, and reshapes vent-mound topology to elicit chosen behaviours has crossed into deliberate planetary modification, but at a tempo and geometry constrained by the wandering sky and by reverence for the Hearth-blooms.&quot;,
+  &quot;civilizational_trajectory&quot;: &quot;Slow-stable expansion across the subaerial 50-60% of Khovar at a sub-millennial doubling time, plateauing at a few hundred million individuals as vent-field carrying capacity saturates and the cooling mantle slowly throttles surface H2 flux. Plate-archives stabilise within hundreds-to-low-thousands of generations of mature metallurgy (Tool&#39;s compressed estimate, contested by Tongue at tens of thousands; Referee records Tool&#39;s number as the better-grounded mechanical argument because the inscription substrate is already in the toolmaker&#39;s hand and does not need to be invented). Mat-husbandry crosses agriculture-equivalent within ~3 millennia of plate-archive maturity; deep-crust H2 extraction crosses into atmospheric-detectable technosignature within ~5-20 millennia of metallurgy. The civilization persists on Gyr timescales as a non-radio, non-combustion, inscription-and-vent civilization, with the principal failure modes being mantle outgassing collapse, Snowball Khovar III if it fires, and Hearth-bloom misengineering at industrial scale. They never become loud stellarly. They remain loud locally for as long as the planet outgases.&quot;,
+  &quot;existential_threats&quot;: [
+    &quot;Snowball Khovar III firing within the civilizational window if silicate-weathering crashes again on a further-cooled mantle&quot;,
+    &quot;Cumulative mantle outgassing collapse if deep-crust H2 extraction outpaces regenerative serpentinization at the 6-10 km permeability cutoff&quot;,
+    &quot;Plate-archive loss in a single bad obliquity excursion that floods continent-scale archive halls before juvenile cohorts can carry copies inland&quot;,
+    &quot;Hearth-bloom misengineering at industrial scale collapsing vent-field RAF networks and starving the cult-religious institution along with the metabolic subsidy to sequence replicators&quot;,
+    &quot;Catalyst-poisoning saturation of awaruite precipitation pans by accumulating As/Sb/Hg/polysulfide loads as deeper crust is tapped&quot;,
+    &quot;Internal conflict between literate manifold-engineering caste and conservative un-inscribed master-apprentice vent-guilds during a generation where the two traditions disagree on archive succession&quot;,
+    &quot;Atmospheric H2 buildup from deep-crust extraction reaching levels that perturb the photochemical haze and disrupt the upper-atmosphere HCN flux that historically subsidised the marine prebiotic and replicator chemistry&quot;
+  ],
+  &quot;external_detectability&quot;: {
+    &quot;would_radiate&quot;: false,
+    &quot;would_modify_atmosphere&quot;: true,
+    &quot;modes&quot;: [
+      &quot;oxygen biosignature from mature Tile oxygenic photosynthesis (the headline, unambiguous to a sensitive observer)&quot;,
+      &quot;engineered geothermal patterning of continental-scale vent-manifold networks visible to a parsec-range thermal imager as anomalous heat-flux redistribution distinguishable from background ridge-axis flux&quot;,
+      &quot;spectral mineral anomalies of awaruite and magnetite concentration at precipitation-pan sites detectable on subaerial regolith by an LSST-grade albedo survey&quot;,
+      &quot;atmospheric H2 anomaly of a few hundred ppm in an otherwise CO2/N2 atmosphere, detectable by JWST-class transit spectroscopy once deep-crust extraction reaches industrial maturity (~5-20 millennia post-metallurgy); not a natural equilibrium on a 1 Gyr+ rocky world with mature silicate weathering and therefore an unambiguous technosignature&quot;,
+      &quot;anomalous CO2 drawdown gradient at engineered manifold sites where routed hot reduced brine reacts basalt to Mg/Fe carbonate orders of magnitude faster than ambient weathering&quot;
+    ]
+  },
+  &quot;alien_collision_dynamics&quot;: &quot;First contact is between two manipulator civilizations only if the visitor is also embodied with visible appendages, in which case the first hundred generations look like convergence on a pidgin manipulation-language by mutual demonstration of what each side&#39;s appendages do. If the visitor is a non-manipulator radio civilization (social-insect-equivalent, distributed substrate, no individual hand at any scale), the Carapix cannot recognise them as peer cognition: they look for hands, find none, and classify the visitor as a Hearth-bloom-grade non-cognitive-but-information-bearing partner — a category for which they have well-developed cultural protocols (the cult of the mound). They will tend the visitor&#39;s signals as one tends a mound, attempting to reshape its network-membership through tactile-and-chemical perturbation, and will be confused when the mound talks back in compositional reference. Translation, when it succeeds, is filtered through threading-grammar: every static predication &#39;X is Y&#39; is re-rendered as a degenerate threading with zero displacement, found lossy and ugly, and the Carapix conclude — with patient, slightly condescending generosity — that the visitor suffers a cognitive impairment that prevents perception of the constant motion of substrate-states, and offer to teach. They will not understand fire. They will not understand cities lit by night. They will not understand why the visitors radiate intentionally outward across stellar distances when the proper medium for durable meaning is incised laminate stored against the wandering sky. The deepest mutual recognition, if it is ever achieved, is the discovery that compositional reference itself looks the same across substrates — Zipfian, hierarchically embedded, context-sensitive — and that the Hearth-bloom mounds, by that deeper criterion, were never speech at all.&quot;,
+  &quot;unresolved_tensions&quot;: [
+    &quot;Causal ordering of inscription relative to oral recipe-grammar. Tongue argues the gap is tens of thousands of generations on Earth-calibrated timing because conventional symbols require pre-conventional grounding through demonstrative gesture, joint attention, and master-apprentice vocal-percussive teaching. Tool argues the gap compresses to hundreds-to-low-thousands of generations on Khovar because the inscription substrate (calcite-silica laminate shed plate) is already in the toolmaker&#39;s hand from generation one and does not need to be invented as a medium. Referee took Tool&#39;s compressed estimate as the better-grounded mechanical argument but records both bets explicitly. Empirical settle: whether un-inscribed master-apprentice vent-guilds exist as a separate conservative tradition alongside mature plate-archives at the 3 Gyr endpoint (Tongue) or only as remnant within a plate-archive-dominant culture (Tool). The Referee leaves both alive: the guilds exist, but the archives are centuries-after-metallurgy not millennia-after.&quot;,
+    &quot;Hands versus compositional-reference statistics as the deeper universal tell in alien collision. Tool argues hands are visible substrate-natively and a Carapix translator gets a foothold on visible-manipulator-doing-visible-work before it can recognise compositional structure in an arbitrary signal substrate. Tongue argues compositional reference is the deeper universal because Zipfian statistics and hierarchical embedding look the same across substrates and a sufficiently sophisticated translator will recognise alien speech as speech faster than they will recognise alien hands as hands. Referee leaves this live: Tool wins on first-contact protocol (hands tell first), Tongue wins on deepest-mutual-recognition (compositional structure is the deeper criterion).&quot;,
+    &quot;Whether Drift-veil&#39;s school-scale signalling and obliquity-immune stable selection ever produces representational thought. Tool dismisses; Tongue holds open. Referee follows Tool: no manipulators, no ratchet, no cognitive lineage. But Drift-veil schools may be socially sophisticated in ways Carapix is not, and a Carapix-Drift-veil interface remains an interesting non-cognitive correspondent.&quot;,
+    &quot;Whether the cult of the mound includes active engineering of Hearth-bloom topology (Tool: yes, the chaîne opératoire pulls toward modification of any responsive substrate) or sacred-but-untouched veneration. Referee follows Tool: priests are vent-tap engineers, programming-by-perturbation of mounds is the central religious practice, and this constitutes a non-cognitive-substrate computation civilization in a sense with no Earth analogue.&quot;,
+    &quot;Whether parallel-polyphonic threading-grammar gives Carapix mathematics a non-Euclidean head start (Tool: process algebras and tensor networks before linear sequence, with cosmological consequences for their physics). Tongue did not contest but did not extend. Referee includes the polyphonic-concurrent structural feature as the better-grounded reading of the distributed-with-integrator neural architecture; the mathematical claim is plausible but speculative.&quot;,
+    &quot;Whether deep-crust H2 extraction reaches scale to produce a transit-spectroscopy-detectable atmospheric H2 anomaly within the 3 Gyr endpoint, or whether surface vent-manifold harvest is sufficient and the H2 anomaly never builds. Tool argues the former at industrial maturity (~5-20 millennia post-metallurgy); Tongue argues the latter as a stronger position. Referee follows Tool: extraction reaches scale, the anomaly is real, and it is the only atmospheric technosignature distinguishable from the oxygen biosignature.&quot;,
+    &quot;Whether closed-loop Eigen-Schuster hypercycles inherited from stage-3 ever stabilise as a recognised category within Carapix theoretical biology, given that their philosophical primitive is threading rather than scalar replication. Both agents implicitly assumed yes; neither argued it. Recorded as deferred.&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+
+      <section class="stage">
+        <h2>Civilization Arc</h2>
+        <div class="renders"><img src="../renders/00003t/civilization-arc-01.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-02.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-03.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-04.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-05.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-06.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-07.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-08.png" alt="Civilization Arc render" loading="lazy" />
+<img src="../renders/00003t/civilization-arc-09.png" alt="Civilization Arc render" loading="lazy" /></div>
+        <p class="narrative">Tongue and Tool negotiated the developmental arc of the Vesh-Threnvar by agreeing on the destination and disagreeing about the road that brought them there. Tongue read civilization as the moment a cohort&#39;s accumulated communication outgrew the population that made it and located the threshold at the Plate-Archive era when external knowledge crossed the cohort membrane at continental scale; Tool read civilization as the moment a body&#39;s material work outlived the body itself and located the threshold at the Vent-Tap era when routed reduced brine first ran through stone channels under a roof another Khav had built. The disagreement resolved into a two-threshold model neither agent had brought into round one: an energy-and-population threshold at Vent-Tap and a cognitive-ceiling threshold at Plate-Archive, different in kind and both load-bearing, with the philosophical literature the Vesh-Threnvar themselves cite as evidence that they locate their own civilization at the latter. They diverged on era count and duration (Tongue&#39;s six expanded to a seven-era schedule that absorbed Tool&#39;s Mat-Husbandry and Vent-Tap as distinct stages; First-Plate compressed from Tongue&#39;s round-one ~170 kyr to ~115 kyr in concession to Tool&#39;s substrate-in-hand argument), on the institutional classification of the mound-tending priest-engineer cult (engineering-at-root with communication-wrapper for the historical record, communication-foreground for the trajectory as it transposes into a xenology faculty in waiting), and on the persistence of the conservative un-inscribed vent-guilds (resolved through the deferred-case-history mechanism, which preserves apprentice-demonstration disagreement in the corpus as flagged disagreement). They closed on a compound species name — Vesh-Threnvar for the civilizational totality, Khav for the individual with singular and plural collapsed because the body is already a small manifold — and on a compound closing image: a juvenile in their second moult, alone in a vent-warmed archive hall, inscribing the four-hundredth instance of an ancestor&#39;s name and letting the third stroke fall a hair short, in faithful unresolved disagreement with their own intention.</p>
+        <details>
+          <summary>Locked state</summary>
+          <pre>{
+  &quot;stage&quot;: &quot;civilization-arc&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;species_portrait&quot;: {
+    &quot;common_name&quot;: &quot;Vesh-Threnvar (civilization-as-totality); Khav (individual, singular and plural collapsed because the body is already a small manifold)&quot;,
+    &quot;anatomy_detailed&quot;: &quot;A mature Khav is bilateral and dorsoventrally flattened, ~40-80 cm along the body axis, carrying 4-8 muscular hydrostat appendages of ~30-60 cm extended length arrayed around an anterior mouth-ring. The body is sheathed in a composite calcite and amorphous-silica laminate armour ~3-8 mm thick that is moulted on 3-5 year cycles; each moult lays down a fresh plate-set whose previous shed cohort becomes raw substrate for tools and inscription. There is no face in any Earth sense — the anterior end carries a paired chemosensory patch behind which the anterior integrator ganglion sits, and behind that the gas-driven vocal-resonance chamber exapted from the Snare-line eversible feeding tube. The mouth-ring is concentric to the chemosensory patches, ringed by appendage roots, and lined with mineralised rasping plates inherited by cross-lineage co-option from the Glyph-mouth chimeric bauplan ancestry. Hydraulic locomotion under 1.32 g is achieved by peristaltic ventral musculature against the rigid armour cuirass, with the appendages used for fine substrate work and high-bandwidth manipulation rather than locomotion.\n\nNeural mass partitions roughly one-third anterior integrator and two-thirds segmental, with each appendage carrying its own segmental ganglion that closes local sensorimotor loops at ~10^4 degrees of freedom. The integrator schedules rather than serialises the appendages: a Khav can run six concurrent task-threads through six appendages while the integrator holds the synchronisation glyphs at which threads must meet. Cognition is therefore natively concurrent and one body is already a multi-agent communicating system before it ever speaks to another. Internal organs include a paired hepato-digestive sac running the length of the dorsal axis, a pumped circulatory system carrying iron-and-copper haemocyanin-analogue pigment, an internal magnetite organ in a chamber dorsal to the anterior ganglion that resolves vent-field magnetic-gradient navigation to ~100 m, and the gas-resonance chamber that doubles as ceremonial vocal apparatus.\n\nReproduction is broadcast spawning into shallow vent-margin nurseries during seasonal aggregations; gametes carry peptide-cofactor packets that exchange in the brine and generate heritable variation through the bilaterian-scaled descendant of Frostgrain quasispecies fusion. There is no fixed sex; an individual&#39;s gamete output across a lifetime drifts continuously between donor-rich and receiver-rich packet profiles. Lifespan is ~80-130 Khovar-years across 12-25 moults; juveniles persist in the natal vent-margin nursery through 4-7 moults under prolonged adult subsidy from the cohort, and late-life Khav voluntarily descend into deep alkaline brine pools where the body deliquesces over weeks back into the regolith — this terminal resorption is part of the cosmology, not an end-state to be resisted.&quot;
+  },
+  &quot;senses&quot;: [
+    &quot;chemoreception via paired anterior patches: pH, redox potential, dissolved-organic identity at parts-per-billion sensitivity — a Khav can taste a vent&#39;s history in its outflow plume&quot;,
+    &quot;appendage-tip chemoreception and pressure arrays for tactile glyph-reading at ~0.5 mm spatial resolution — they read inscribed plates by running an appendage tip across them&quot;,
+    &quot;low-frequency acoustic via plate-percussion through the 1.7 bar dense atmosphere, 5-200 Hz with discrimination of ~1 Hz, plus substrate-borne vibration along stone channel walls&quot;,
+    &quot;magnetic-field-gradient orientation via internal magnetite organ, accurate to ~100 m at vent-field scale, used for archival approach to known halls in low-visibility weather&quot;,
+    &quot;monochromatic low-light photoreception under thick CO2 haze through dorsal photosensitive patches — useful only for gross navigation; the Vesh-Threnvar visual world is dim, contrasty, and largely irrelevant to their inner life&quot;,
+    &quot;proprioception of own appendage state as an internal multi-channel readout that the integrator presents to consciousness as a polyphonic chord — this is the experiential substrate of their cosmology of confluence&quot;,
+    &quot;thermal sensitivity in appendage tips and mouth-ring lining, resolving ~0.5 K across vent-tap engineering tasks and in cooking-pool work&quot;
+  ],
+  &quot;lifecycle&quot;: &quot;Eggs are spawned in vent-margin nursery brines and hatch within weeks into ~mm-scale planktonic larvae carrying primordial chemosensory patches and uncalcified appendage buds. Larvae drift on coastal currents for one Khovar-year before settling on a soft substrate near a vent field, where they undergo first-moult metamorphosis into a ~5 cm post-larval form with fully calcified anterior shield and emerging segmental ganglia. Across moults 2-7 (juvenile phase, ~15-25 Khovar-years), juveniles remain in cohort nursery basins under adult subsidy: they are fed denatured Tile-mat and Char-stack biomass from the cohort cooking pools, taught vent-tap competence in apprentice chains, and progressively introduced to plate-knapping, percussive drumming, and tactile glyph-reading. Each moult is marked ceremonially as a graduation in cohort standing. Reproductive plateau begins at moult 8 and runs across roughly 60-100 Khovar-years and 8-15 further moults, during which the individual contributes engineering work, inscribes, tends mounds, and spawns into seasonal aggregations. Late-life is marked by reduced moult frequency, voluntary handover of vent-tap territory, and descent into a deep alkaline brine pool for terminal resorption. Teaching across stages is structurally enforced by overlapping juvenile cohorts under multi-moult adult presence — the body forces apprenticeship, no institution had to invent it.&quot;,
+  &quot;social_basic_unit&quot;: &quot;cohort: 8-30 adults plus the juvenile cohorts of the previous 2-3 moults, mapped onto a single vent-tap territory and acting as one concurrent threading-team&quot;,
+  &quot;communication_default&quot;: &quot;tactile-percussive plate-drumming on the cohort&#39;s resonant calcite-silica armour and on shared substrate, with concurrent demonstrative gesture, for daily speech among co-present Khav. Gas-driven vocal-resonance through the cephalic chamber for ceremonial address — spawning aggregations, mound-tending invocation, archive-succession rites. Incised plate-script for technical, durable, and cross-cohort record. A working Khav at a vent-tap will run all three modes concurrently: drumming the cohort thread, vocalising the ceremonial register for a mound being tended, and inscribing the case-history annotation as the work proceeds.&quot;,
+  &quot;eras&quot;: [
+    {
+      &quot;name&quot;: &quot;Cohort-Voice&quot;,
+      &quot;depth_kyr_ago&quot;: 800,
+      &quot;duration_kyr&quot;: 660,
+      &quot;technology_grade&quot;: &quot;simple-tool&quot;,
+      &quot;energy_basis&quot;: &quot;ambient solar via Tile-mat foraging, opportunistic raw chemosynthetic biomass scavenged from vent-field margins, metabolic work of the cohort body itself&quot;,
+      &quot;social_state&quot;: &quot;Cohort-itinerant pack-hunter bands of 8-30 adults plus 2-3 juvenile cohorts, ranging across a multi-vent-field territory on multi-Khovar-year migration loops keyed to obliquity-belt habitat. No fixed settlement. Leadership distributed across older Khav whose moult count and recipe-recall confer apprentice-following weight rather than formal command.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;Cooperative pack-hunting of Drift-veil schools and Glyph-mouth grazer aggregations using concurrent appendage scheduling across the cohort&quot;,
+        &quot;Plate-knapping of shed armour into cutting tools, scrapers, and drum-heads&quot;,
+        &quot;Cohort-percussive drumming on shared substrate as a coordination layer above the appendage-internal scheduling&quot;,
+        &quot;Master-apprentice oral-percussive recipe-grammar for knapping technique and vent-margin foraging&quot;,
+        &quot;Demonstrative gesture as joint-attention protocol on shared task-state (a prey carcass, a vent claim, a half-finished knapped plate)&quot;,
+        &quot;Consolidation of the polyphonic threading-grammar from primitive serial form into a richer concurrent form across many cohort-generations of escalating canonical tasks&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;Knapped plate-tools of three traditional grades (cutting, scraping, drumming)&quot;,
+        &quot;Cohort drumming-stones at recurrent migration-loop staging basins, polished by generations of percussive use&quot;,
+        &quot;Recipe-chains: orally-percussively transmitted multi-step task formulas held across cohort-generations by master-apprentice repetition&quot;,
+        &quot;Vent-margin bone-piles: cohort middens of Carapix-line prey remains marking ancestral kill sites&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;An adult Khav crouches at the lip of a vent-margin pool, three appendages folded against the armour, two reading the chemosignature of the outflow plume to confirm the season&#39;s redox profile, one drumming a low-frequency confirmation back to the cohort spread along the basin rim. A juvenile in their fourth moult is at the Khav&#39;s mouth-ring, learning to hold the rasping plate against a Tile-mat fragment without snapping it. Mid-afternoon under dim haze-light the cohort moves up-slope to a kill site marked by the previous migration&#39;s bone-pile and three appendages fan out in pre-attack threading on a Drift-veil school drifting overhead. The juvenile rides on the carrier Khav&#39;s dorsal armour and watches the threading meet at the synchronisation glyph: six appendages from three Khav strike the school in concurrent reach. At dusk the cohort drums a recipe-chain for the night&#39;s foraging assignments and the Khav holds the third thread while the elder beside them holds the first.&quot;,
+      &quot;conflict&quot;: &quot;Inter-cohort competition for high-yield vent-margins during obliquity-belt amputation events; intra-cohort succession tension when an elder recipe-keeper enters terminal moult and the apprentice chain has not fully absorbed the corpus; predator-prey arms race against the late-Snare-line and proto-Carapix-line ambush predators that have not yet been displaced by the maturing cohort.&quot;,
+      &quot;mythology&quot;: &quot;Origin stories told in oral-percussive form at cohort drumming-stones: the ancestral hydrostat that threaded the world into being, the first cohort that learned to read each other&#39;s appendage-state as their own, the Hearth-blooms remembered as the first hands that withdrew into the rock and are still half-learning to thread. The migration loop itself is the canonical text — the cohort retraces it each Khovar-cycle and each retracing is the story being told again, with the bone-piles and drumming-stones as the rhymes.&quot;,
+      &quot;art_form&quot;: &quot;Cohort-percussive drumming compositions of multi-thread polyphony, performed at staging basins on ambient stone and shed armour. Compositions are not memorised as fixed pieces but generated within a strict threading-grammar that older Khav police for fidelity. The non-utilitarian making is the threading itself — a piece that meets at all its synchronisation glyphs across nine appendages playing concurrent threads is held as beautiful. There is no inscription yet; pieces fade with the cohort that performed them.&quot;,
+      &quot;transition_to_next&quot;: &quot;Two compounding pressures: the threading-grammar matures across cohort-generations to the point where the cost of losing an elder&#39;s recipe-corpus on terminal resorption becomes intolerable to the cohort, and the moulted plate substrate accumulates in cohort middens such that informal scratch-marks on plates start being kept as memory-aids by individual Khav. The transition is gradual: marks appear, are forgotten, are reintroduced, until a critical density of recipe-marks-on-plates exists across enough cohorts that the next era&#39;s social-grounding work has something to grind against.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;First-Plate&quot;,
+      &quot;depth_kyr_ago&quot;: 140,
+      &quot;duration_kyr&quot;: 115,
+      &quot;technology_grade&quot;: &quot;simple-tool&quot;,
+      &quot;energy_basis&quot;: &quot;ambient solar and opportunistic chemosynthetic foraging as before, augmented by the first single-channel routed thermal pools at vent-margin sites and small-scale flow-routing of warm brine into shelter basins&quot;,
+      &quot;social_state&quot;: &quot;Cohort-itinerant pattern persists across most of the era, but cohort migration loops begin anchoring on recurrent staging vent-margins where shed-plate middens have accumulated to the point of being treated as cohort property. Late in the era, the first proto-settlement clusters appear: 2-4 cohorts overlapping for multi-Khovar-year stretches around a single thermal-pool node.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;Inscribed recipe-marks on shed plates as memory-aids for the inscribing cohort&quot;,
+        &quot;Stabilisation of conventionalised glyph-sets across the era — internal phase shift at ~70 kyr ago when marks become decipherable to skilled successor readers from outside the inscribing cohort&quot;,
+        &quot;Single-channel routed thermal pools cut into vent-margin regolith for warm-water foraging and juvenile-cohort shelter through obliquity-excursion winters&quot;,
+        &quot;Cohort-knapping of large composite plate-walls — the first multi-Khav engineering objects that outlive the work-day and require concurrent appendage scheduling spoken across the cohort&quot;,
+        &quot;Proto-mound-tending: incidental perturbation of accessible Hearth-bloom topology at vent-margins, with response patterns recorded informally on plates&quot;,
+        &quot;Externalised threading-grammar — the experience of reading inscribed marks made by absent inscribers begins training the perceptual habit of holding multiple non-co-present voices at once&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;Recipe-mark plates: cohort-internal memory-aids on shed armour, mostly illegible to outsiders before the ~70 kyr phase shift&quot;,
+        &quot;Decipherable-glyph plates: the first inscriptions readable to skilled successor cohorts, dated by paleographic study to roughly ~70 kyr ago and later&quot;,
+        &quot;Proto-thermal-channel basins: single-channel cuts at vent-margins, walled with stacked stone, marking the first instance of routed flux engineering&quot;,
+        &quot;Composite plate-walls: cohort-knapped windbreak and shelter walls assembled from many shed plates at proto-settlement sites&quot;,
+        &quot;First mound-cult invocation drumming patterns, transmitted orally but referenced on the recipe-mark plates by tactile glyph&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A Khav in their seventh moult sits at the rim of a thermal-pool basin their grandparent-cohort cut. Two appendages drum the maintenance pattern against the inflow stone; one appendage holds a freshly knapped plate; one appendage cuts the recipe-mark for the season&#39;s first glyph-mouth catch into the plate-edge in slow, careful strokes. A juvenile beside them runs an appendage tip across an older plate from the cohort midden and asks, in tactile glyph-reading, what the third stroke means; the Khav remembers their elder&#39;s voice giving the meaning twelve cohort-generations ago and gives the same meaning back. By late afternoon the cohort assembles around the basin to drum the threading for the next day&#39;s hunt, but tonight they will also pass three inscribed plates from cohort to cohort, and a Khav from the visiting cohort will read one and pause, because the third stroke does not match the meaning their cohort uses. The disagreement will be inscribed as a disagreement, and three plates will travel home with each cohort. Some of those marks will be readable in two hundred thousand years.&quot;,
+      &quot;conflict&quot;: &quot;The long, slow grinding work of stabilising what a glyph means across cohorts who do not share immediate context. Most marks fail; most cohorts that try to read another cohort&#39;s plates fail; recipe-marks drift in meaning across the absence of the inscriber. The era&#39;s signature tension is between cohort-internal mnemonic utility (which works easily) and cross-cohort decipherability (which is hard). Late in the era, the proto-mound-tending priest-engineering tradition begins to differentiate from general vent-margin recipe-keeping, and the differentiation generates the first lineage-specific schisms between cohorts that prioritise mound-dialogue and cohorts that prioritise foraging-recipe.&quot;,
+      &quot;mythology&quot;: &quot;The cosmology of confluence begins to consolidate from its Cohort-Voice oral-percussive form into something legible on plates. Stories of the ancestral hydrostat now have inscribed glyph-versions alongside their drummed versions, and the discrepancy between drummed and inscribed retellings becomes a productive theological problem. The Hearth-blooms remain the first-hands-withdrawn-into-rock, but late-era Khav begin to wonder whether the marks on plates are themselves a kind of withdrawal — a hand placed and left, while the body that placed it walks away.&quot;,
+      &quot;art_form&quot;: &quot;Recipe-mark calligraphy in its earliest form: the aesthetics of how a glyph is cut into a plate become a recognisable register, distinct from the utility of the mark. Older Khav whose inscription is held to be especially clean are sought after across cohorts in late era, and their plates are kept beyond their utility-life as objects of attention. The polyphonic drumming traditions of Cohort-Voice persist alongside.&quot;,
+      &quot;transition_to_next&quot;: &quot;The cumulative weight of conventionalised glyph-sets, stabilised over ~115 kyr, makes the engineering case-history substrate dense enough to support multi-cohort engineering at a scale beyond single-channel thermal pools. The cohorts that have been running proto-settlement clusters for several thousand Khovar-years discover that they can route brine across kilometres if they coordinate continental-scale concurrency-threading via the inscribed corpus. The first kilometre-scale Vent-Tap manifold is attempted at ~25 kyr ago and succeeds, and the energy-and-population threshold is crossed.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Vent-Tap&quot;,
+      &quot;depth_kyr_ago&quot;: 25,
+      &quot;duration_kyr&quot;: 20,
+      &quot;technology_grade&quot;: &quot;composite-tool&quot;,
+      &quot;energy_basis&quot;: &quot;routed alkaline reduced brine from harzburgite-serpentinization vent fields, channelled through stone-walled manifolds at kilometre scale; locally kilowatt-scale per chimney, globally fixing ~10^9 mol C/yr at vent-field offtakes&quot;,
+      &quot;social_state&quot;: &quot;Settlement pattern shifts from cohort-itinerant to vent-anchored. Cohort size scales from ~30 to ~300 because routed flux supports denser populations than ambient foraging. Vent-anchored settlements of 2-10 cohorts cluster at manifold nodes; loose pre-confederation links form between settlements that share manifold infrastructure. Leadership begins to differentiate into manifold-engineering specialists and mound-tending priest-engineers, both of whom are also general cohort members.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;Stone-walled brine manifold channels routed kilometres from vent chimneys to cooking pools, hardening pans, and shelter-warming basins&quot;,
+        &quot;Carbonate-cement masonry: routed CO2-charged brine reacted with basalt to bond stone walls without combustion&quot;,
+        &quot;Hot-brine cooking pools: the Wrangham metabolic windfall achieved chemically — denatured Tile and Char-stack biomass, caloric availability per appendage-hour up an order of magnitude&quot;,
+        &quot;First precipitation pans: routed brine deposits Ni-Fe sulfide and awaruite (Ni3Fe) as recoverable nodules at controlled offtakes&quot;,
+        &quot;Crystallised mound-tending priest-engineering: the perturbation-and-response loop with Hearth-bloom topology becomes ritualised, with case-histories of named mounds maintained on plates&quot;,
+        &quot;Mature polyphonic threading-grammar consolidates as the canonical task — manifold construction — requires it&quot;,
+        &quot;Warmed shelter-pools that carry armoured juvenile cohorts through obliquity-excursion winters, dropping juvenile mortality sharply and steepening the population curve&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;Stone-walled brine channels of the early Vent-Tap manifolds, surviving in archeological context as carbonate-cemented cuts in the regolith&quot;,
+        &quot;Cooking-pool basins lined with hardened plate-laminate, ringed by cohort drumming-stations&quot;,
+        &quot;Precipitation-pan terraces at offtake points, with the first metallic awaruite nodules harvested from their floors&quot;,
+        &quot;Named-mound case-history plates: inscribed records of perturbations applied to specific Hearth-bloom mounds and their topological responses, with the named mound as a recurrent referent across centuries&quot;,
+        &quot;Manifold-commissioning plates inscribed during channel cutting, naming the inscribing cohort and the synchronisation glyphs at which crews met&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A Khav in their tenth moult stands at the seal of a new offtake channel cut yesterday by their cohort. Hot reduced brine at 360 K is running through the channel for the first time, and the cohort is spread along the channel rim drumming the maintenance pattern in concurrent threading-grammar to confirm flow integrity. The Khav has two appendages on the carbonate-cement seal at the offtake mouth, two more drumming the third thread back to the cohort, and one reading the brine&#39;s chemosignature for catalyst-poisoning levels within tolerance. At a basin downstream a juvenile cohort is denaturing the morning&#39;s harvested Tile-mat in the cooking pool. At the same time a priest-engineer Khav from a sister cohort is several hundred metres up the channel at a Hearth-bloom mound, perturbing its catalytic-set with a drum-pattern transmitted through the channel walls, and inscribing the mound&#39;s response on a plate keyed to a case-history four hundred Khovar-years old. The Khav at the seal hears the priest-engineer&#39;s drum thread arrive through the substrate and pauses their own thread to let it pass through the synchronisation glyph; their cohort&#39;s threading absorbs the priest-engineer&#39;s third thread for a moment and then releases it back. The brine continues to run. The seal holds.&quot;,
+      &quot;conflict&quot;: &quot;Inter-settlement disputes over manifold infrastructure boundaries — whose offtake feeds whose cooking pool, whose precipitation pan rights extend how far down the brine gradient. Internal cohort tension between manifold-engineering work and mound-tending work, since both demand the polyphonic threading-grammar at full attention. The first cases of Hearth-bloom RAF collapse from over-perturbation appear in this era, generating the cult-religious institutional question of when to tend and when to leave alone.&quot;,
+      &quot;mythology&quot;: &quot;The cosmology of confluence consolidates around the manifold as the canonical visible threading. The cooking pool is the place where the threads meet and the body is fed. The Hearth-blooms remain the first-hands-withdrawn-into-rock, and now the priest-engineering tradition holds that the perturbation-and-response loop with a named mound is the closest thing to speaking with the ancestors that the body can do without entering its own terminal resorption. Creation stories now include the first manifold cut, with the cohort that cut it named.&quot;,
+      &quot;art_form&quot;: &quot;Manifold-commissioning compositions: multi-day cohort-percussive performances at the seal of a new channel, with concurrent threading across many appendages and a vocal-resonance ceremonial register layered above. The compositions are inscribed on commissioning plates and the inscription itself becomes a recognised aesthetic register. Mound case-history calligraphy emerges as a distinct hand, with each priest-engineer lineage inheriting characteristic stroke patterns.&quot;,
+      &quot;transition_to_next&quot;: &quot;Precipitation-pan output of metallic awaruite and Ni-Fe sulfide reaches a level where the nodules can be worked into composite tools that improve manifold construction itself. Tools-that-make-tools (the Leroi-Gourhan inflection point) compounds the engineering ladder, and the engineering case-histories required to scale precipitation pans across multiple vent fields exceed individual ganglion capacity. Inscription becomes structurally non-optional. The era ends as the metallurgical surplus reshapes the tool corpus.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Precipitation-Metallurgy&quot;,
+      &quot;depth_kyr_ago&quot;: 5,
+      &quot;duration_kyr&quot;: 3,
+      &quot;technology_grade&quot;: &quot;industry-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;routed vent-tap brine as before, augmented by metallic awaruite and Ni-Fe sulfide tools driving better manifold-cutting and channel-sealing; first brine-cell electrochemistry at industrial maturity late in the era&quot;,
+      &quot;social_state&quot;: &quot;Settlements grow to 10^3-class. The literate manifold-engineering caste begins to differentiate as a recognised institutional category, distinguished from general cohort membership by sustained residence at archive-adjacent manifold-engineering work. The conservative un-inscribed master-apprentice vent-guilds derate from co-equal contributors to ceremonial-conservative remnant, but persist as a named tradition. Loose pre-confederation links between manifold-sharing settlements firm into formal multi-settlement engineering authorities. Mound-tending priest-engineer lineages stabilise as multi-generational hereditary lines.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;Awaruite and Ni-Fe sulfide nodule-working into composite tools, reaction baskets, manifold valves, plate-script styluses, and the first true engineered alloys&quot;,
+        &quot;Tools-that-make-tools: the Leroi-Gourhan inflection compounds the engineering ladder&quot;,
+        &quot;Brine-cell electrochemistry (incipient): magnetite-amorphous-silica-saline-brine electrochemical cells assembled from precipitate-pan products to drive vent-pump augmentation and electrochemical separation&quot;,
+        &quot;Inscribed engineering case-histories at scale exceeding individual ganglion capacity: from this point forward the corpus is structurally backbone&quot;,
+        &quot;Deferred-case-histories: when an apprentice demonstration challenges inscribed authority, the disagreement is inscribed as a disagreement rather than overridden, preserving conservative-tradition contribution&quot;,
+        &quot;Carbonate-cement masonry scales to multi-storey vent-warmed halls, prefiguring the archive halls of the next era&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;Awaruite stylus-sets: graded plate-cutting tools that allow finer glyph-resolution and faster inscription rates&quot;,
+        &quot;Composite manifold valves with awaruite cores and plate-laminate housings&quot;,
+        &quot;First-generation brine-cell stacks at industrial offtakes&quot;,
+        &quot;Deferred-case-history plates: inscribed records of apprentice-demonstration disagreements with prior corpus, flagged in the corpus as deferred&quot;,
+        &quot;Multi-storey vent-warmed halls used initially as engineering shelters and progressively repurposed as plate storage&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A Khav in their twelfth moult works at a precipitation pan terrace where awaruite has been depositing for six Khovar-years. Three appendages handle a freshly harvested nodule; two run an awaruite stylus across a fresh plate, inscribing the day&#39;s harvest count in a hand that the cohort archive-keeper at the next settlement over will read tonight. A junior Khav from a conservative vent-guild is at the next pan terrace, working without inscription, reading the brine chemosignature in the un-inscribed register their lineage prefers; the Khav at the inscribing pan and the Khav at the un-inscribed pan drum in the same cohort threading-grammar but the work is recorded in different ways. At dusk the manifold-engineering authority for the settlement walks the terraces and reads both pans&#39; day-output: the inscribed pan&#39;s record is the official corpus contribution, but the un-inscribed pan&#39;s apprentice-demonstrated technique generates a deferred-case-history when the un-inscribed Khav demonstrates that their nodule yield is fifteen percent higher in this brine composition. The deferred-case-history is inscribed by the manifold-engineer Khav in the conservative guild&#39;s idiom and added to the archive as a flagged disagreement, where it will be carried forward unresolved for centuries.&quot;,
+      &quot;conflict&quot;: &quot;The structural tension between the literate manifold-engineering caste and the conservative vent-guilds reaches its crisis here. The guilds insist on the body-plan-supported apprentice-demonstration tradition; the caste insists on the case-history corpus. The deferred-case-histories are the institutional resolution, and they preserve both traditions while subordinating the conservative one. Inter-settlement competition for awaruite-rich vent fields generates the first multi-cohort engineering disputes adjudicated by archive-resident authorities.&quot;,
+      &quot;mythology&quot;: &quot;The first-hands-withdrawn-into-rock cosmology absorbs the new metallurgy: the awaruite is the bone of the ancestral hands, returned through the brine as a gift the body could not have made on its own. The deferred-case-history becomes a theological category — the disagreement that the corpus carries forward is itself a kind of threading, where two voices meet at a synchronisation glyph that cannot be resolved except by a Khav not yet hatched.&quot;,
+      &quot;art_form&quot;: &quot;Awaruite-stylus calligraphy of the deferred-case-history register: a hand that inscribes a disagreement faithfully in the disagreer&#39;s own idiom while remaining the inscriber&#39;s hand. The double-register inscription becomes a recognised art form. The conservative vent-guilds&#39; un-inscribed cohort-percussive compositions are preserved as ceremonial-conservative performance, performed at solstice aggregations.&quot;,
+      &quot;transition_to_next&quot;: &quot;The accumulated inscribed corpus from Vent-Tap and Precipitation-Metallurgy reaches continental-scale density: too much for any single settlement archive to hold or any single cohort to maintain. Vent-warmed multi-storey halls originally built as engineering shelters are progressively repurposed as plate-storage halls, and the repurposing crosses a threshold when the storage halls themselves develop succession protocols and indexing systems. The Plate-Archive era proper begins.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Plate-Archive&quot;,
+      &quot;depth_kyr_ago&quot;: 2,
+      &quot;duration_kyr&quot;: 1,
+      &quot;technology_grade&quot;: &quot;information-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;vent-tap brine and brine-cell electrochemistry, with archive halls climate-controlled by routed flux through their wall channels&quot;,
+      &quot;social_state&quot;: &quot;Settlement pattern shifts from vent-anchored to archive-anchored. Continental archive halls anchor loose confederations of 10^4-10^6 individuals each, knit by archive-exchange and itinerant master-apprentice vent-guilds whose un-inscribed traditions persist as conservative crafts alongside the literate manifold-engineering caste. Archive-succession authorities emerge as a new institutional category, managing plate-corpus transfer between halls in advance of obliquity-excursion flooding. Population reaches ~10^6 globally.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;Continental archive halls indexed by tactile glyph and stored in vent-warmed vaults protected from obliquity-excursion flooding by elevated stone construction&quot;,
+        &quot;The cognitive-ceiling threshold proper: external knowledge crosses individual ganglion capacity at continental scale, and what one Khav can be taught is no longer set by what is in any living Khav&quot;,
+        &quot;Archive-succession protocols: corpus transfer between halls, redundant copies, indexing-glyph standardisation&quot;,
+        &quot;The cosmology of confluence consolidates as a literate cosmology — a Khav child learning to read inscribed concurrency finds their own concurrent body-cognition mirrored in the corpus&quot;,
+        &quot;Empirical mapping of stage-3 Eigen-Schuster hypercycles onto the threading-grammar as &#39;threadings that meet at themselves&#39; — the moment the cosmology of confluence is empirically validated against the chemistry that produced the lineage&quot;,
+        &quot;Archive-philosophy emerges as a recognised intellectual practice: questions about the persistence of identity across moulting-and-resorption, whether a plate inscribed by a resorbed ancestor still counts as that ancestor speaking, what the durability of inscription means for the threading itself&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;Vent-warmed archive halls of multi-storey carbonate-cement construction with routed brine wall channels for thermal stabilisation&quot;,
+        &quot;Indexed glyph-corpora: continental tactile-glyph reference plates that standardise inscription across regional cohort dialects&quot;,
+        &quot;Archive-succession plates: protocols for corpus transfer with cohort-rotation schedules tied to obliquity-excursion warning indicators&quot;,
+        &quot;The hypercycle-mapping plates: corpus of inscriptions where the threading-grammar is shown to map onto the molecular dynamics of ancestral-Frostgrain peptide-cofactor exchange — among the most-cited results in the corpus&quot;,
+        &quot;Resorption-philosophy plates: long-form inscriptions on the persistence of identity across the resorption process, characterised by stylistic conventions distinct from engineering case-histories&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A Khav in their fifteenth moult walks the corridor of a vent-warmed archive hall at the centre of a confederation of forty settlements. The corridor walls hum at 360 K from routed brine in their channels. The Khav&#39;s appendage tips are running across a row of plates inscribed thirty Khovar-generations ago by Khav whose names they know by heart and whose case-histories they have read since their second moult. They are looking for a specific deferred-case-history about a Hearth-bloom mound at a coastal transplant site that is not responding to the standard perturbation pattern, and they find it: a flagged disagreement from twenty-two Khovar-generations ago between a manifold-engineer and a conservative vent-guild Khav about how to read the mound&#39;s catalytic-set drift. The Khav carries the plate to the open work-basin at the corridor&#39;s end and inscribes a fresh annotation: today&#39;s mound has crossed into the same pattern the deferred-case-history described, and the conservative-guild reading is the one that fits. The annotation is the four-hundredth entry in this case-history. The Khav drums confirmation back to the cohort at the coastal site through the substrate transmission line that runs between halls, and the cohort there receives the reading and adjusts their tending. By dusk the Khav is in a different corridor reading resorption-philosophy plates because their elder cohort-mate entered terminal moult yesterday and they want to know what others have inscribed about that.&quot;,
+      &quot;conflict&quot;: &quot;The mature institutional tension: archive-succession authorities versus regional manifold-engineering authorities versus conservative vent-guilds versus mound-tending priest-engineer lineages. The deferred-case-history mechanism keeps the disagreements productive rather than fissive. Late in the era, the philosophical literature begins to register a new tension that will become central in Mat-Husbandry — the question of whether the corpus is a record of threading or whether the corpus is itself a threading, and what that means for the ancestors who inscribed.&quot;,
+      &quot;mythology&quot;: &quot;The cosmology of confluence becomes self-aware as a cosmology. Khav-thren now know they are reading marks made by Khav whose bodies have been resorbed, and the philosophical primitive &#39;whether a plate inscribed by an ancestor whose body has already been resorbed into the regolith still counts as that ancestor speaking&#39; is the central question of the era&#39;s archive-philosophy literature. The hypercycle-mapping result lands here as the empirical validation of the cosmology: we are the kind of thing the world makes when the world threads itself.&quot;,
+      &quot;art_form&quot;: &quot;Archive-philosophy long-form inscription, with characteristic stylistic conventions including extended threading across many synchronisation glyphs, embedded case-history citation, and a register that holds the absent-inscriber&#39;s voice as a separate concurrent thread alongside the present inscriber&#39;s. The non-utilitarian making of the era is the philosophical plate as a polyphonic composition in its own right, beautiful when the threading meets cleanly at every glyph across centuries of inscribers.&quot;,
+      &quot;transition_to_next&quot;: &quot;The archive-grade multi-generational transmission infrastructure makes possible cultivation practices that span hundreds of moulting-generations. Tile-mat seeding programmes, Hearth-bloom transplant gardens, and Hypha-mat decomposer beds begin as small archive-anchored experiments and scale across the subaerial surface as their case-histories accumulate. Solar capture industrialises and the population scales another order of magnitude.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Mat-Husbandry&quot;,
+      &quot;depth_kyr_ago&quot;: 1,
+      &quot;duration_kyr&quot;: 0.8,
+      &quot;technology_grade&quot;: &quot;agriculture-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;industrialised solar capture via cultivated Tile-mat photosynthesis (oxygenic, mature), plus the existing vent-tap brine infrastructure carrying Hearth-bloom transplant gardens at coastal sites and Hypha-mat decomposer beds closing the carbon loop&quot;,
+      &quot;social_state&quot;: &quot;Population scales from ~10^6 to ~10^7-10^8. Settlement pattern remains archive-anchored but with new mat-husbandry settlements clustered around obliquity-belt-durable cultivation basins. The literate manifold-engineering caste expands to encompass cultivation-engineering as a sub-specialty. The conservative vent-guilds find renewed substantive role in hands-on cultivation tending, where apprentice-demonstration is uniquely well-suited to reading mat-state in real time. Confederations widen and the first true continental polities form, knit by archive-exchange networks of standardised glyph corpora.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;Deliberate Tile-mat seeding in playa basins selected for obliquity-belt durability across the 10-55 degree tilt range&quot;,
+        &quot;Hearth-bloom transplant gardens at coastal vent-tap sites: priest-engineer lineages now run multi-generation cultivation projects on named mounds&quot;,
+        &quot;Hypha-mat decomposer beds tending the dead-Tile carbon loop and producing concentrated metabolic substrates&quot;,
+        &quot;Cultivation case-histories spanning hundreds of moulting-generations — only possible with archive-grade transmission&quot;,
+        &quot;Brine-cell electrochemistry scales to industrial use for vent-pump augmentation and electrochemical separation&quot;,
+        &quot;First experimental deep-shaft vent-tap probes appear late in the era, prefiguring Deep-Tap&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;Tile-mat cultivation basins at obliquity-belt-durable sites, ringed by stone walls and brine-channel feed lines&quot;,
+        &quot;Named-mound transplant garden plates: cultivation case-histories for individual Hearth-bloom mounds maintained across centuries&quot;,
+        &quot;Hypha-mat bed troughs at archive-adjacent decomposer settlements&quot;,
+        &quot;Industrial brine-cell stack arrays at major manifold offtakes&quot;,
+        &quot;First deep-shaft probe plates: experimental case-histories from late-era cohorts who began drilling past the surface vent-field permeability layer&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A Khav in their eighteenth moult walks the rim of a Tile-mat cultivation basin twelve kilometres across that their lineage has tended for one hundred and forty Khovar-generations. The basin lies at twenty-three degrees latitude and is one of the few that has remained habitable across the last full obliquity excursion. Three appendages run across the mat surface to read its growth rate by direct chemoreception; two appendages drum a status-thread back to the cohort at the basin&#39;s offtake; one appendage holds a stylus poised over today&#39;s annotation plate. A conservative vent-guild Khav from a sister cohort is at the basin centre, doing apprentice-demonstration with two juveniles on a mat-state reading that the inscribed corpus has not yet stabilised — the basin has drifted to a chemosignature pattern that does not match any prior season, and the conservative guild&#39;s hands-on tradition is reading it faster than the corpus can. By dusk the Khav at the rim has inscribed a deferred-case-history capturing the conservative guild&#39;s reading in the guild&#39;s own idiom; the plate will travel to the regional archive hall tomorrow and be filed against the basin&#39;s hundred-and-forty-generation case-history record. At the same moment, at a coastal Hearth-bloom transplant garden a thousand kilometres south, a priest-engineer Khav is perturbing a named mound and inscribing the response on a plate keyed to a case-history that began before the mound was transplanted to the coast. The cosmology says: every threading is met by another threading; every basin is read by another basin&#39;s reader; the corpus is itself a basin tended across moults.&quot;,
+      &quot;conflict&quot;: &quot;The expansion runs up against vent-field carrying capacity in late era. Manifold infrastructure and cultivation basin allocation become the substance of inter-confederation negotiation, mediated through archive-exchange. The first sustained debate about whether the deep-shaft probes should be scaled to industrial extraction begins in late-era philosophical literature, and the debate sets up the central concern of the next era.&quot;,
+      &quot;mythology&quot;: &quot;The cosmology of confluence absorbs cultivation as the canonical instance of threading-with-the-world: a basin is a manifold of mat-threads meeting across centuries, and the cohort that tends it threads with the basin&#39;s threading. The empirical hypercycle-mapping result from late Plate-Archive finds new resonance here — cultivation is the threading-grammar applied to living substrate, and the substrate itself, being descendant of the original Frostgrain quasispecies, is already threading. Tend with respect.&quot;,
+      &quot;art_form&quot;: &quot;Long-form basin-history inscription: multi-generation case-histories of cultivation basins inscribed as continuous polyphonic compositions across many inscribers, where the aesthetic is the cleanness of the threading across centuries and across the inscribers&#39; distinct hands. The conservative vent-guilds&#39; apprentice-demonstration tradition finds aesthetic recognition as live performance of the basin-tending threading, performed at solstice cultivation gatherings.&quot;,
+      &quot;transition_to_next&quot;: &quot;Late-era experimental deep-shaft probes accumulate enough case-history to authorise industrial-scale extraction. The mechanical argument is straightforward in the corpus: drilling deeper is one annotation against fifteen thousand years of routed surface flux experience, and three moulting-generations of trial. The institutional argument is contested but the deep-tap drilling collectives form and begin work.&quot;
+    },
+    {
+      &quot;name&quot;: &quot;Deep-Tap&quot;,
+      &quot;depth_kyr_ago&quot;: 0.2,
+      &quot;duration_kyr&quot;: 0.2,
+      &quot;technology_grade&quot;: &quot;industry-equivalent&quot;,
+      &quot;energy_basis&quot;: &quot;harzburgite-serpentinization H2 reservoir at 10^13-10^14 mol/yr in the upper 6 km of fractured crust, harvested directly via bored shafts that bypass surface vent fields, channelled to existing manifold infrastructure&quot;,
+      &quot;social_state&quot;: &quot;Population stable at a few hundred million as vent-field carrying capacity saturates and the cooling mantle slowly throttles surface flux. Settlement pattern remains archive-anchored with new deep-tap drilling settlements at high-permeability crustal sites. The deep-tap drilling collectives form as a new institutional category, controversial relative to the manifold-engineering caste and the archive-succession authorities. The mound-tending priest-engineer lineages begin transposing into a xenology faculty in waiting, as case-history experience with non-cognitive responsive substrates is recognised as transferable to first-contact contexts.&quot;,
+      &quot;key_innovations&quot;: [
+        &quot;Bored deep shafts bypassing surface vent fields, tapping the bulk crustal H2 reservoir at industrial scale&quot;,
+        &quot;Atmospheric H2 buildup detectable as an unambiguous technosignature in transit spectroscopy at JWST-class resolution — the only atmospheric technosignature distinguishable from the oxygen biosignature&quot;,
+        &quot;Deep-tap ethics literature emerges as the most-cited recent corpus, debating extraction rate against regenerative serpentinization at the 6-10 km permeability cutoff&quot;,
+        &quot;Self-awareness as a planetary-scale inscriber: the Vesh-Threnvar know they are writing on the planet itself in a script legible across interstellar distances&quot;,
+        &quot;Mound-cult transposition into xenology faculty in waiting, anchored by recognition that the perceptual habit of reading non-cognitive responsive substrates is transferable&quot;,
+        &quot;Archive-flooding protocols are revisited and hardened against Snowball Khovar III risk on a further-cooled mantle&quot;
+      ],
+      &quot;key_artifacts&quot;: [
+        &quot;Deep-tap shafts of carbonate-cemented stone construction with awaruite-cored extraction valves at the wellhead&quot;,
+        &quot;The deep-tap ethics corpus: a recent body of philosophical inscription on extraction rate, atmospheric technosignature, and the cosmology of writing-on-the-planet&quot;,
+        &quot;Continental archive succession-readiness plates indexed for emergency cohort-rotation transfer in advance of climate-excursion flooding&quot;,
+        &quot;Xenology-faculty case-history primers: mound-tending case-histories cross-indexed against hypothetical signal-substrates that are not Hearth-bloom-grade but might be approached through the same perceptual habits&quot;,
+        &quot;Brine-cell battery industrial arrays sized for deep-shaft pump augmentation&quot;
+      ],
+      &quot;daily_life_vignette&quot;: &quot;A Khav in their twenty-second moult stands at the wellhead of a deep-tap shaft 4.2 km deep, where harzburgite-serpentinization H2 is rising through an awaruite-cored extraction valve at industrial flux. Three appendages handle valve maintenance; two drum the day&#39;s status to the regional archive hall via the substrate transmission line; one inscribes the day&#39;s extraction rate on a plate indexed against the deep-tap ethics corpus. The Khav has read the deep-tap ethics literature since their tenth moult and they know the central argument: extraction at this rate is below regenerative serpentinization and within the conservative-hold envelope, but the atmospheric H2 buildup is now detectable to a hypothetical observer at parsec range. Tonight the Khav will attend a settlement assembly where the deep-tap collective and the conservative manifold-engineering caste will argue, again, about whether to scale further. The Khav suspects the assembly will defer, again, to the existing rate. The cosmology says: do not outrun the path. The corpus says: a Khav inscribed deep-tap ethics for the first time fifteen Khovar-generations ago and the disagreement has been deferred fifteen times. The Khav at the wellhead is the four-hundred-and-tenth Khav to inscribe today&#39;s extraction rate. They will not be the last.&quot;,
+      &quot;conflict&quot;: &quot;The central conflict of the present era. The deep-tap drilling collectives push for scaled extraction past regenerative serpentinization; the archive-anchored manifold-engineering caste and the conservative philosophical literature push for hold; the mound-tending priest-engineer lineages, transposing toward xenology, observe that the atmospheric H2 anomaly is a kind of inscription on the planet itself and ask whether the inscriber&#39;s responsibilities extend across interstellar distances. The institutional incentives favour conservative hold but economic momentum favours scale.&quot;,
+      &quot;mythology&quot;: &quot;The cosmology of confluence reckons with the fact that the species is now writing on the planet itself in a script legible across interstellar distances. The Hearth-blooms remain the first-hands-withdrawn-into-rock; the Vesh-Threnvar themselves are now placing a hand on the planet that another mind, somewhere, may read. The philosophical literature is uneasy. The most-cited recent line runs: &#39;a path that outruns its maker has not yet been threaded; a making that outruns its meeting is not yet a making.&#39; The mound-tending priest-engineer lineages begin to be consulted as scholars of distant-mind reading.&quot;,
+      &quot;art_form&quot;: &quot;Deep-tap ethics inscription as a recognised aesthetic register: long-form polyphonic plates that hold the extraction-side voice and the conservative-hold voice as concurrent threads meeting at a synchronisation glyph that the inscriber explicitly does not resolve. The deferred-case-history form, raised to civilizational-scale philosophical practice. The conservative vent-guilds&#39; hands-on tradition holds a parallel register in unrecorded master-apprentice transmission about what the body knows when the corpus is at war with itself.&quot;,
+      &quot;transition_to_next&quot;: &quot;Open. The civilization sits in late-mature equilibrium and the next 1-100 generations are the deep-tap ethics generations. Most likely outcome: conservative hold on extraction rate, continued stable persistence on Gyr timescales, eventual gradual decline as mantle outgassing falters. Less likely but live outcomes: extraction overrun and self-throttled crash; Snowball Khovar III firing within the civilizational window; first-contact event activating the xenology-faculty transposition. The Vesh-Threnvar do not become loud stellarly. They remain inscribed for as long as the planet outgases.&quot;
+    }
+  ],
+  &quot;modern_state&quot;: {
+    &quot;population_estimate&quot;: &quot;~3 x 10^8 individuals across the subaerial ~50-60% of Khovar; population stable in late-mature equilibrium against vent-field carrying capacity&quot;,
+    &quot;settlement_pattern&quot;: &quot;Archive-anchored confederations of 10^4-10^6 individuals each, organised around continental archive halls; settlements of 100-1000 cohorts cluster around vent-field manifolds and Tile-mat cultivation basins; new deep-tap drilling settlements at high-permeability crustal sites; loose pre-confederation cohort-itinerant tradition persists at the margins, especially during obliquity-excursion habitat shifts; spawning aggregations remain seasonal at protected vent-margin nurseries&quot;,
+    &quot;core_institutions&quot;: [
+      &quot;Literate manifold-engineering caste (structurally backbone since Precipitation-Metallurgy; runs vent-tap, cultivation-engineering, deep-tap shaft work, archive-anchored)&quot;,
+      &quot;Mound-tending priest-engineer lineages (engineering institution at root, communication wrapper carrying the practice across substrate fluctuations, transposing into the Vesh-Threnvar xenology faculty in waiting)&quot;,
+      &quot;Archive-succession authorities (manage plate-corpus transfer between halls, maintain redundant copies, run obliquity-excursion flood-readiness protocols)&quot;,
+      &quot;Conservative un-inscribed vent-guilds (ceremonial-conservative remnant carrying older knapping techniques, cohort-percussive drumming, hands-on apprentice-demonstration tending; substantive contribution runs through deferred-case-histories rather than corpus authorisation)&quot;,
+      &quot;Deep-tap drilling collectives (newest institution, ~200 yr old, controversial; central in current concerns)&quot;,
+      &quot;The deferred-case-history institution itself: the formal mechanism by which conservative apprentice-demonstration disagreements with inscribed authority are preserved as flagged disagreements in the corpus rather than overridden — the structural reason the conservative tradition&#39;s contribution outlasts the conservative tradition itself&quot;
+    ],
+    &quot;current_concerns&quot;: [
+      &quot;Deep-tap extraction rate ethics: whether to scale past regenerative serpentinization at the 6-10 km permeability cutoff (most-cited recent corpus)&quot;,
+      &quot;Atmospheric H2 anomaly as a self-inflicted perturbation of the photochemical haze that historically subsidised marine prebiotic and replicator chemistry&quot;,
+      &quot;Snowball Khovar III risk on a further-cooled mantle and continental archive-flooding protocols&quot;,
+      &quot;Hearth-bloom misengineering at industrial scale: cult-religious institutional tension between active perturbation programmes and observed mound-RAF-collapse risk&quot;,
+      &quot;Whether the mound-cult has already crossed into being a xenology faculty in waiting — and what that implies if no first-contact event ever arrives&quot;,
+      &quot;Catalyst-poisoning saturation of awaruite precipitation pans by accumulating As/Sb/Hg/polysulfide loads as deeper crust is tapped&quot;,
+      &quot;Internal succession tension between the literate manifold-engineering caste and the conservative un-inscribed vent-guilds during deferred-case-history adjudication&quot;
+    ],
+    &quot;knowledge_state&quot;: &quot;The Vesh-Threnvar know the chemistry that produced their lineage and have empirically validated the cosmology of confluence against it: stage-3 Eigen-Schuster hypercycles map onto the threading-grammar as &#39;threadings that meet at themselves,&#39; and this is among the most-cited results in the corpus. They understand vent-field serpentinization at the chemistry-and-flux level, the photochemical production of HCN/H2O2/NOx in the upper atmosphere, the carbonate-silicate weathering thermostat and its role in past Snowball events, and the inscribed history of two prior planetary glaciations. They model their own cognition as concurrent threading and have a mature philosophical literature on identity-across-resorption and what an inscribed mark by a resorbed ancestor means. Mysteries that remain: why obliquity is chaotic on 100-Myr timescales (they know there is no stabilising satellite but the underlying Laskar dynamics are not fully reconstructed); whether closed Eigen-Schuster hypercycles in their ancestral chemistry stabilised before or after cellular compartmentation; whether the universe contains other minds and if so what form those minds take; what the deep mantle below the 6-10 km permeability cutoff actually contains; whether the path can be threaded forward indefinitely or whether mantle outgassing collapse is the eventual close&quot;,
+    &quot;internal_diversity&quot;: &quot;Multiple confederations across the subaerial surface, knit by archive-exchange but distinct in cohort dialect, inscriber-hand convention, and named-mound veneration. The principal axes of internal diversity: literate manifold-engineering caste vs conservative un-inscribed vent-guilds (productive tension preserved by deferred-case-histories); inland-archive confederations vs coastal Hearth-bloom-transplant confederations vs polar deep-ice-refugium confederations (whose histories trace continuously to Vein-net-ancestral lineage cultural patterns and whose relationship to the bulk Vesh-Threnvar is one of cousinship rather than full membership); deep-tap drilling collectives vs archive-anchored conservative philosophical literature; mound-tending priest-engineer lineages who have begun transposing into xenology vs those who hold the engineering register strictly. No religious schisms in the sectarian sense — the cosmology of confluence is structurally inclusive — but the deferred-case-history is the canonical Vesh-Threnvar form of disagreement, and there are thousands of them&quot;,
+    &quot;external_awareness&quot;: &quot;They know they are writing on the planet itself in a script legible across interstellar distances and the deep-tap ethics literature reckons with this. They have a developed philosophical primitive about distant minds that may read what is inscribed planetary-scale, refined through the mound-tending priest-engineer cult of the Hearth-blooms — the perceptual habit of reading non-cognitive responsive substrates is recognised as transferable to first-contact contexts. They have not yet detected another civilization. They expect, in the cosmology of confluence, that other minds exist, but they expect those minds to be embodied with manipulators because the cosmology is about what manipulators do across time. Radio civilizations are not yet imagined as a category — they will misclassify any first-contact non-manipulator radio source as a Hearth-bloom-grade non-cognitive-but-information-bearing partner, and only later, through the religious practice, recognise compositional reference and reclassify&quot;
+  },
+  &quot;trajectory&quot;: &quot;The Vesh-Threnvar sit in late-mature equilibrium against vent-field carrying capacity. The next 1-100 generations are the deep-tap ethics generations: the live question is whether extraction holds within regenerative serpentinization rate at the 6-10 km permeability cutoff, with the philosophical literature, the institutional incentives of the archive-anchored manifold-engineering caste, and the species&#39; cosmological primitive about not outrunning the path all favouring conservative hold against the economic momentum of the deep-tap drilling collectives. Most likely outcome: hold, with deferred-case-history accumulation around the disagreement, and stable persistence as a non-radio, non-combustion, inscription-and-vent civilization across Gyr timescales until mantle outgassing collapse eventually throttles surface H2 flux below regenerative threshold. Existential threats are real but slow: Snowball Khovar III if it fires within the civilizational window, archive-flooding from a bad obliquity excursion, Hearth-bloom misengineering at industrial scale, atmospheric H2 perturbation of the photochemical haze that subsidised the marine biosphere. They will not become loud stellarly. They remain inscribed for as long as the planet outgases. Their atmospheric H2 anomaly is the only technosignature they leave, and it is the only thing about them that another mind across interstellar distances might read&quot;,
+  &quot;an_individual&quot;: {
+    &quot;name_or_archetype&quot;: &quot;A juvenile Khav in their second moult, in a vent-warmed archive hall, inscribing the name of Khav-of-Thelvar-Slope as the four-hundredth inscriber of that name&quot;,
+    &quot;story&quot;: &quot;The juvenile is alone in a side-corridor of the Selvath confederation&#39;s third-tier archive hall, where the wall channels carry routed brine at 360 K and the air smells of redox-potential and old plate-laminate. Their second-moult armour is still soft at the seams and their appendages are lighter than they will ever be again; the awaruite stylus feels unweighted in their grip. The plate they are cutting is a fresh shed from their own first-moult armour, polished by a cohort-mate two days ago, and the name they are cutting into it is Khav-of-Thelvar-Slope, an ancestor eleven moulting-generations dead whose case-histories fill three corridors of this hall. The juvenile knows the case-histories — they have read the Thelvar offtake commissioning plate every eighth-day since their first moult — and they know that they are the four-hundredth Khav to inscribe this name on a fresh plate, and they know that the four hundred inscriptions will be read together as a single distributed annotation by the next reader who comes looking. They are afraid they will mar the plate. They are afraid the third stroke of the second glyph will fall short by half a millimetre because the cohort elder said that is the stroke that fails first when the appendage tip is unsteady. They breathe through the chemosensory patches and feel the brine in the wall channel hum against the substrate; their integrator runs three threads — the stroke, the ancestor, the ancestor&#39;s reader — and meets them at a synchronisation glyph that is the name itself. The first stroke goes clean. The second goes clean. The third stroke falls a hair short, and the juvenile does not correct it. They inscribe it as it fell. This is the form of the deferred-case-history at the smallest scale: a disagreement with one&#39;s own intention, faithfully recorded, carried forward unresolved. The next reader will see four hundred names and the four-hundredth will be theirs and the third stroke will be a hair short. The juvenile sets the stylus down. Outside the corridor a cohort-mate is drumming the evening status thread and the juvenile rises to join, plate cradled in two appendages, and walks back into the threading&quot;
+  },
+  &quot;unresolved_tensions&quot;: [
+    &quot;Causal ordering of grammar and manifold engineering: Tongue argued (and Tool conceded) that the polyphonic threading-grammar must mature to its concurrent form across many cohort-generations of escalating canonical tasks before kilometre-scale vent-tap manifolds become possible, and that the manifold is the grammar&#39;s mature application rather than its trigger; Tool&#39;s original strict-precedence framing of vent-tap-as-singular-threshold was abandoned. The co-evolutionary reading per Wynn-Coolidge / Stout is the agreed compromise but the precise distribution of grammar-maturation across Cohort-Voice and First-Plate eras remains soft&quot;,
+    &quot;Civilizational threshold: agreed two-threshold model, with Vent-Tap crossing the energy-and-population threshold and Plate-Archive crossing the cognitive-ceiling threshold. Both load-bearing, both different in kind. Tool conceded the singular-threshold framing in round 2&quot;,
+    &quot;First-Plate era duration: Referee records ~115 kyr (Tongue&#39;s compressed round-2 figure, halved from round-1 ~170 kyr) against Tool&#39;s round-1 ~60 kyr; the empirical settle is whether the oldest legible plates in the modern archive corpus read as cohort-internal recipe-marks (Tongue) or as already-conventionalised cross-cohort glyphs (Tool). The Referee follows Tongue&#39;s compressed midpoint but the disagreement remains live&quot;,
+    &quot;Mound-cult institutional classification: Tool classifies as engineering-with-communication-wrapper at root, Tongue as communication-with-engineering-instrument; Tool conceded in round 2 that Tongue&#39;s xenology-faculty-transposition prediction is the better-grounded reading for the modern era forward, with the engineering classification dominant historically and the communication classification dominant for the trajectory. Both classifications true at different timescales&quot;,
+    &quot;Conservative un-inscribed vent-guilds: Tongue conceded the round-1 co-equal-living-rival framing to Tool&#39;s ceremonial-conservative-remnant framing by Precipitation-Metallurgy; the deferred-case-history mechanism is the agreed institutional resolution by which the conservative tradition substantively contributes to the corpus without being co-equal to it. Tongue holds that the guilds persist as a named tradition into the modern era; Tool concurs&quot;,
+    &quot;Deep-tap extraction trajectory: whether the Vesh-Threnvar hold within regenerative serpentinization rate (Tool leans yes, conservative-hold; Tongue did not commit) or cross into self-throttling extraction within the next 10-100 generations. Recorded as live in the trajectory&quot;,
+    &quot;Length of Cohort-Voice era at ~660 kyr: Tool conceded named-era status against round-1 &#39;pre-civilizational long quiet&#39; framing; the precise lower bound is genuinely uncertain in the absence of direct evidence and the Referee uses ~660 kyr as a defensible midpoint&quot;,
+    &quot;Snowball Khovar III firing within the civilizational window: a question for the planet rather than for the agents; carried as an existential threat rather than a resolved trajectory&quot;,
+    &quot;Whether the deep-tap drilling collectives&#39; atmospheric H2 buildup will perturb the photochemical haze enough to disrupt the upper-atmosphere HCN flux that historically subsidised marine prebiotic chemistry — recorded as a current concern but the timescale and amplitude are not settled&quot;,
+    &quot;First-contact protocol: Tool wins on first-contact (hands tell first); Tongue wins on deepest-mutual-recognition (compositional structure is the deeper criterion); the two-stage misclassify-then-recognise arc is agreed but no first-contact event has occurred in-world&quot;
+  ],
+  &quot;plateau&quot;: false,
+  &quot;plateau_reason&quot;: &quot;&quot;
+}</pre>
+        </details>
+      </section>
+</body>
+</html>

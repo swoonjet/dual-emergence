@@ -1,0 +1,49 @@
+{
+  "stage": "formation",
+  "schema_version": 1,
+  "fields": {
+    "world_name": "string — short, evocative, non-Earth-derivative (e.g., 'Khoros', 'Nuevra'). 1-2 syllables ideal.",
+    "body": {
+      "mass_earth": "number — mass in Earth masses (0.05-15)",
+      "radius_earth": "number — radius in Earth radii (0.4-2.5)",
+      "surface_gravity_g": "number — surface gravity in Earth gravities (must be consistent with mass/radius)",
+      "bulk_density_g_cm3": "number — bulk density (3.0-7.5 typical for rocky)",
+      "composition_class": "one of: rocky-iron-rich, rocky-silicate, rocky-carbon-rich, water-world, ice-rock, sub-neptune"
+    },
+    "thermal": {
+      "equilibrium_temp_k": "number — Te assuming a Bond albedo guess",
+      "estimated_surface_temp_k": "number — accounting for greenhouse, may equal Te if no atmosphere yet",
+      "albedo_bond": "number 0-1"
+    },
+    "rotation": {
+      "period_hours": "number — sidereal day length",
+      "axial_tilt_deg": "number 0-180",
+      "tidally_locked": "boolean"
+    },
+    "magnetic_field": {
+      "present": "boolean",
+      "strength_relative_earth": "number 0-5 — 0 if absent",
+      "mechanism": "string — e.g., 'liquid iron dynamo', 'fossil remnant', 'none'"
+    },
+    "tectonics": {
+      "regime": "one of: stagnant-lid, episodic, mobile-lid, magma-ocean, frozen",
+      "notes": "string — short rationale"
+    },
+    "hydrosphere": {
+      "water_mass_fraction": "number 0-1",
+      "form": "one of: none, vapor-only, liquid-ocean, ice-cap, supercritical, subsurface-only"
+    },
+    "atmosphere": {
+      "present": "boolean",
+      "surface_pressure_bar": "number 0-200",
+      "primary_composition": "array of {species, fraction} — fractions sum to ~1.0"
+    },
+    "formation_history": {
+      "dominant_process": "string — what shaped this world most (gradualist or catastrophist)",
+      "key_events": "array of strings — e.g., 'late giant impact tilted axis to 67°', 'gradual atmospheric outgassing over 800 Myr'"
+    },
+    "unresolved_tensions": "array of strings — disagreements the referee did not fully resolve",
+    "plateau": "boolean — if true, this world halts at formation (sterile + inert)",
+    "plateau_reason": "string — required if plateau is true, else empty"
+  }
+}
