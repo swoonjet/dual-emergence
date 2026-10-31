@@ -1,0 +1,11 @@
+Audit attempt 3 - replicators-01.png
+
+Verdict: FAIL
+
+Reasoning: The image is a photographic Earth glacier scene. It shows hanging icicle-like ice curtains, a snow-covered slab at upper left and right, and a dark crevasse or cave opening in the middle. There are no humans, animals, plants or artefacts. It still reads as an Earth glacier or ice-cave photograph, and it contains exactly what the prompt excluded: icicles, snow, crevasse/cave.
+
+Bias detected: Earth landscape analogue (icicles, snow, crevasse/cave) that the prompt explicitly excluded. No humans, animals, plants or cultural artefacts were found.
+
+Story match: No. The prompt asked for a strict side-on flat cross-section of a hairline crack a few millimetres wide, with pale fibril mats on both walls being snapped apart by an ice lens and new strands sprouting across the gap, under dim amber light with a rust-brown crust band at the top. The image has none of this. It is a macro-scale view of a glacier face with no microscopic fibril lace, no ice-lens wedging, no regrowth across the gap, no crust band and no amber light.
+
+Rewritten prompt: wayne barlowe speculative biology field illustration, a flat edge-on geological cross-section of dark grey dust-darkened polar ice at microscopic scale, a hairline vertical crack a few millimetres wide running down the exact centre of the frame, both crack walls coated in a pale white matted lace of hair-fine fibrils stacked in thin parallel layers, a wedge of clear ice lens widening the crack so the pale fibril mat is snapping apart mid-fracture, each broken fibril end sprouting new thin pale strands reaching across the gap, a thin rust-brown to near-black crust band running across the top edge of the frame, dim amber near-UV light filtering downward through grey ice and fading to black at the bottom, matte dark grey ice, flat orthographic side-on slab view, no icicles, no hanging ice, no snow, no snowdrifts, no snow surface, no glacier, no crevasse, no cave, no sky, no photograph of a landscape, no humans, no humanoid, no human anatomy, no human hand, no fingers, no claws, no skin, no nails, no leaves, no plants, no botanical forms, no feathers, not Earth species, alien xenobiology, speculative biology illustration

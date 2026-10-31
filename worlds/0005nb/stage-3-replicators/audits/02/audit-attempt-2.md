@@ -1,0 +1,9 @@
+Audit of replicators-02.png (attempt 2)
+
+{
+  "verdict": "FAIL",
+  "reasoning": "The image reads as a terrestrial salt-flat or dried mudcrack photograph: a white polygonal-cracked plain under a flat grey overcast sky, with one smooth rust-orange puddle. No butter-orange haze sky, no dim star, and the prompt's explicit 'no salt flat photograph' is violated. Photographic rather than painterly Barlowe style.",
+  "bias_detected": ["Earth-analogue landscape (salt flat / dried playa with polygonal desiccation cracks)"],
+  "story_match": "No: the image shows one smooth orange pool, not many dark irregular tholin film patches, no lofted grain plume drifting and settling with small new daughter patches, no hair-fine frost fibres growing inward from a crack's slush edges, and the sky is grey rather than butter-orange.",
+  "rewritten_prompt": "wayne barlowe speculative biology field illustration, a plume of fine dark tholin film grains lofted from a sublimation jet drifting downwind and settling onto clean pale ammonia-water ice, small new thin rust-brown film patches beginning where the grains land, many dark rust-brown to near-black irregular square-metre tholin film patches 0.1-1 cm thick spreading across dust-streaked grey-white ice in the midground and foreground, in the foreground a shallow crack holding refreezing ammonia-water slush with pale hair-fine frost fibres growing inward from its edges, thick butter-orange nitrile-haze sky filling the upper half, a small pale dim star low on the horizon, rugged uneven ice with low ridges and dust streaks, 150 K frozen alien surface, painterly illustration, not a photograph, no salt flat, no desert playa, no mud cracks, no polygonal desiccation pattern, no water puddle, no humans, no humanoid, no human anatomy, no human hand, no fingers, no claws, no skin, no nails, no animals, no plants, no buildings, not Earth species, alien xenobiology, speculative biology illustration"
+}

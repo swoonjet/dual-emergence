@@ -1,0 +1,9 @@
+# Audit attempt 2: replicators-01.png
+
+{
+  "verdict": "FAIL",
+  "reasoning": "The image shows a V-shaped crevasse of white snow and ice with long translucent icicles hanging from a frost shelf. It reads as an Earth glacier or ice cave and has no humans, animals or plants. It fails on story match, not on a bias category.",
+  "bias_detected": ["Earth icicle/glacier landscape (Earth-coded substrate, not alien)"],
+  "story_match": "No. The prompt asked for a side-on macro cross-section of a hairline eutectic vein with a pale fibril lace on its walls, an ice lens fracturing the mat, new strands sprouting from broken ends, and a rust-brown crust over dust-darkened grey ice fading to darkness. The image instead shows bright white snow, hanging icicles and a wide crevasse, with no cross-section, no crust layer, no fracturing mat and no regrowth.",
+  "rewritten_prompt": "wayne barlowe speculative biology field illustration, strict side-on flat cross-section slab of dark grey dust-darkened polar ice, a hairline vertical crack a few millimetres wide running down the centre of the frame, its two walls coated in a pale white matted lace of hair-fine fibrils stacked in thin layers, an ice lens wedging the crack open so the pale mat is snapping apart, each broken fibril end sprouting new thin pale strands across the gap, a thin rust-brown to near-black crust band across the top edge of the frame, dim amber near-UV light filtering downward through grey ice that fades to black at the bottom, flat geological layered section viewed edge-on, matte dark grey ice, microscopic scale, no icicles, no snow, no snowdrifts, no crevasse, no cave, no sky, no humans, no humanoid, no human anatomy, no human hand, no fingers, no claws, no skin, no nails, no leaves, no plants, no botanical forms, no feathers, no top-down frost photograph, not Earth species, alien xenobiology, speculative biology illustration"
+}
